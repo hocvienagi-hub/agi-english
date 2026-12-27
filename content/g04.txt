@@ -1,0 +1,460 @@
+@ 1|My friends|Những người bạn của mình|city|🌏 👧 👦
+~ a: Australia, Malaysia | Japan – trọng âm rơi vào âm thứ hai: jaPAN
+America|n|nước Mỹ|flag:us|I'm from America.|Mình đến từ Mỹ.
+Australia|n|nước Úc|flag:au|He's from Australia.|Bạn ấy đến từ Úc.
+Britain|n|nước Anh|flag:gb|She's from Britain.|Bạn ấy đến từ Anh.
+Japan|n|nước Nhật|flag:jp|Akiko is from Japan.|Akiko đến từ Nhật Bản.
+Malaysia|n|nước Ma-lai-xi-a|flag:my|I'm from Malaysia.|Mình đến từ Ma-lai-xi-a.
+Singapore|n|nước Xinh-ga-po|flag:sg|She's from Singapore.|Bạn ấy đến từ Xinh-ga-po.
+Thailand|n|nước Thái Lan|flag:th|He's from Thailand.|Bạn ấy đến từ Thái Lan.
+Viet Nam|n|nước Việt Nam|flag:vn|We're from Viet Nam.|Chúng mình đến từ Việt Nam.
+% Hỏi bạn đến từ đâu
+= Where are you from? → I'm from + nước.
+= Where's he / she from? → He's / She's from + nước.
++ Where are you from? - I'm from Viet Nam.|Bạn đến từ đâu? - Mình đến từ Việt Nam.
++ Where's she from? - She's from Japan.|Bạn ấy đến từ đâu? - Bạn ấy đến từ Nhật Bản.
+* from = đến từ, luôn đứng trước tên nước.
+* Tên nước luôn viết hoa.
+* you → are, he / she → is.
+? Where are you ___? - I'm from America.|from|to|in|Where are you from?
+? Where ___ he from?|is|are|do|he đi với is.
+? ___ from Singapore. (Mary)|She's|He's|They're|Mary là bạn gái: She's.
+? Where's Ken from? - He's from ___.|Japan|Japanese|a Japan|Sau from là tên nước.
+@ 2|Time and daily routines|Thời gian và việc hằng ngày|home|⏰ 🥣 🛏️
+~ t: get, eight | k: o'clock, look
+get up|ph|thức dậy|⏰|I get up at six o'clock.|Mình thức dậy lúc 6 giờ.
+have breakfast|ph|ăn sáng|🥣|I have breakfast at six thirty.|Mình ăn sáng lúc 6 giờ 30.
+go to school|ph|đi học|🏫|I go to school at seven.|Mình đi học lúc 7 giờ.
+go to bed|ph|đi ngủ|🛏️|I go to bed at nine.|Mình đi ngủ lúc 9 giờ.
+have dinner|ph|ăn tối|🍽️|We have dinner at seven.|Chúng mình ăn tối lúc 7 giờ.
+o'clock|r|giờ (đúng)|🕕|It's six o'clock.|Bây giờ là 6 giờ.
+fifteen|x|mười lăm|num:15|It's five fifteen.|Bây giờ là 5 giờ 15.
+thirty|x|ba mươi|num:30|It's six thirty.|Bây giờ là 6 giờ 30.
+% Hỏi giờ và việc hằng ngày
+= What time is it? → It's + giờ (+ phút).
+= What time do you + hoạt động? → I + hoạt động + at + giờ.
++ What time is it? - It's seven fifteen.|Mấy giờ rồi? - 7 giờ 15.
++ What time do you get up? - I get up at six.|Bạn dậy lúc mấy giờ? - Mình dậy lúc 6 giờ.
+* at + giờ: at six o'clock.
+* o'clock chỉ dùng cho giờ đúng: six o'clock, nhưng six thirty.
+* Đọc giờ trước, phút sau: 6:45 = six forty-five.
+? What ___ is it? - It's nine o'clock.|time|day|colour|Hỏi giờ: What time is it?
+? I have breakfast ___ six thirty.|at|in|on|at + giờ.
+? 7:15 đọc là:|seven fifteen|fifteen seven|seven fifty|Giờ trước, phút sau.
+? What time ___ you go to bed?|do|are|is|What time do you …?
+@ 3|My week|Một tuần của mình|school|📅 📚 🎧
+~ ay: Monday, day, say | ur: Thursday
+Monday|n|thứ Hai|cal:Thứ 2|It's Monday today.|Hôm nay là thứ Hai.
+Tuesday|n|thứ Ba|cal:Thứ 3|I have English on Tuesday.|Mình có môn Tiếng Anh vào thứ Ba.
+Wednesday|n|thứ Tư|cal:Thứ 4|Today is Wednesday.|Hôm nay là thứ Tư.
+Friday|n|thứ Sáu|cal:Thứ 6|We play football on Fridays.|Chúng mình đá bóng vào các thứ Sáu.
+Saturday|n|thứ Bảy|cal:Thứ 7|I do housework on Saturdays.|Mình làm việc nhà vào các thứ Bảy.
+Sunday|n|Chủ nhật|cal:Chủ nhật|I stay at home on Sundays.|Mình ở nhà vào các Chủ nhật.
+study at school|ph|học ở trường|🏫|I study at school on Mondays.|Mình học ở trường vào các thứ Hai.
+do housework|ph|làm việc nhà|🧹|I do housework with my mum.|Mình làm việc nhà cùng mẹ.
+% Hỏi thứ và hoạt động trong tuần
+= What day is it today? → It's + thứ.
+= What do you do on + thứ thêm S? → I + hoạt động.
++ What day is it today? - It's Thursday.|Hôm nay là thứ mấy? - Thứ Năm.
++ What do you do on Sundays? - I listen to music.|Bạn làm gì vào Chủ nhật? - Mình nghe nhạc.
+* on + thứ: on Monday. at + giờ: at seven.
+* on Sundays (có s) = vào các Chủ nhật.
+* Tên các thứ luôn viết hoa.
+? What ___ is it today? - It's Monday.|day|time|month|Hỏi thứ: What day.
+? I study at school ___ Mondays.|on|at|in|on + thứ.
+? Sau Tuesday là:|Wednesday|Thursday|Monday|Thứ Ba → thứ Tư.
+? What do you ___ on Sundays?|do|does|doing|What do you do …?
+@ 4|My birthday party|Tiệc sinh nhật của mình|party|🎂 🍇 🍟
+~ ar: March, party | ch: chips, March
+January|n|tháng Một|cal:Tháng 1|My birthday is in January.|Sinh nhật mình vào tháng Một.
+February|n|tháng Hai|cal:Tháng 2|It's in February.|Vào tháng Hai.
+March|n|tháng Ba|cal:Tháng 3|Her birthday is in March.|Sinh nhật bạn ấy vào tháng Ba.
+May|n|tháng Năm|cal:Tháng 5|My birthday is in May.|Sinh nhật mình vào tháng Năm.
+party|n|bữa tiệc|🎉|Welcome to my party!|Chào mừng đến bữa tiệc của mình!
+chips|n|khoai tây chiên|🍟|I want some chips.|Mình muốn ít khoai tây chiên.
+grapes|n|quả nho|🍇|I want some grapes.|Mình muốn ít nho.
+lemonade|n|nước chanh|🍋|I want some lemonade.|Mình muốn ít nước chanh.
+% Hỏi tháng sinh nhật và món muốn ăn
+= When's your birthday? → It's in + tháng.
+= What do you want to eat / drink? → I want some + món.
++ When's your birthday? - It's in April.|Sinh nhật bạn khi nào? - Vào tháng Tư.
++ What do you want to drink? - I want some juice.|Bạn muốn uống gì? - Mình muốn nước ép.
+* in + tháng: in January.
+* January 1, February 2, March 3, April 4, May 5.
+* Tên tháng luôn viết hoa.
+? When's your birthday? - It's ___ May.|in|on|at|in + tháng.
+? What do you want to ___? - I want some lemonade.|drink|eat|play|Nước chanh thì uống.
+? ___ your birthday? - It's in March.|When's|What's|Who's|Hỏi khi nào: When.
+? Tháng đầu tiên trong năm là:|January|February|March|January = tháng Một.
+@ 5|Things we can do|Những việc mình làm được|stage|🎹 🎸 🏊
+~ i: ride, bike | i: swim, sing
+ride a bike|ph|đi xe đạp|🚲|I can ride a bike.|Mình biết đi xe đạp.
+ride a horse|ph|cưỡi ngựa|🏇|He can ride a horse.|Bạn ấy biết cưỡi ngựa.
+play the guitar|ph|chơi đàn ghi-ta|🎸|She can play the guitar.|Bạn ấy biết chơi ghi-ta.
+play the piano|ph|chơi đàn piano|🎹|Can you play the piano?|Bạn biết chơi piano không?
+roller skate|v|trượt patin|🛼|I can't roller skate.|Mình không biết trượt patin.
+swim|v|bơi|🏊|Can she swim?|Bạn ấy biết bơi không?
+cook|v|nấu ăn|🍳|My brother can cook.|Anh mình biết nấu ăn.
+draw|v|vẽ|🎨|I can draw a cat.|Mình vẽ được con mèo.
+% Hỏi khả năng
+= Can you + động từ? → Yes, I can. / No, I can't.
+= Can he / she + động từ? → Yes, he / she can. / No, … can't, but he / she can …
++ Can you swim? - Yes, I can.|Bạn biết bơi không? - Có.
++ Can he cook? - No, he can't, but he can draw.|Bạn ấy biết nấu ăn không? - Không, nhưng bạn ấy biết vẽ.
+* Sau can luôn là động từ nguyên mẫu, kể cả he / she.
+* Nhạc cụ có "the": play the piano. Thể thao không có: play football.
+* but = nhưng.
+? She can ___ the guitar.|play|plays|playing|Sau can giữ nguyên động từ.
+? ___ he ride a horse?|Can|Is|Does he|Hỏi khả năng dùng Can.
+? No, he can't, ___ he can swim.|but|and|or|but = nhưng.
+? I can play ___ piano.|the|a|x|Nhạc cụ: play the piano.
+@ 6|Our school facilities|Cơ sở vật chất trường mình|school|🏫 🌳 ⛰️
+~ t: town, mountains | b: building
+building|n|toà nhà|🏢|There are two buildings at my school.|Trường mình có hai toà nhà.
+computer room|n|phòng máy tính|💻|There is one computer room.|Có một phòng máy tính.
+garden|n|khu vườn|🌷|There are two gardens at our school.|Trường mình có hai khu vườn.
+playground|n|sân chơi|🛝|There is a big playground.|Có một sân chơi rộng.
+city|n|thành phố|🏙️|My school is in the city.|Trường mình ở thành phố.
+mountains|n|vùng núi|⛰️|His school is in the mountains.|Trường bạn ấy ở vùng núi.
+town|n|thị trấn|🏘️|My school is in the town.|Trường mình ở thị trấn.
+village|n|ngôi làng|🏡|Our school is in the village.|Trường mình ở trong làng.
+% Hỏi vị trí và số lượng phòng của trường
+= Where's your school? → It's in the + nơi chốn.
+= How many + danh từ số nhiều + are there at your school? → There is / are + số …
++ Where's your school? - It's in the village.|Trường bạn ở đâu? - Ở trong làng.
++ How many buildings are there? - There are three.|Có bao nhiêu toà nhà? - Có ba.
+* There is one … / There are two …
+* in the city, in the town, in the village, in the mountains.
+* Sau How many luôn là danh từ số nhiều.
+? How many gardens ___ there at your school?|are|is|do|Danh từ số nhiều: are there.
+? There ___ one computer room.|is|are|be|Một phòng: There is.
+? My school is ___ the city.|in|on|at a|in the city.
+? How many ___ are there?|playgrounds|playground|a playground|Sau How many là số nhiều.
+@ 7|Our timetables|Thời khoá biểu của mình|school|📅 ➗ 🎨
+~ ar: art | s: science, subject
+subject|n|môn học|📚|What subjects do you have today?|Hôm nay bạn có những môn nào?
+art|n|môn Mĩ thuật|🎨|I have art on Fridays.|Mình có môn Mĩ thuật vào thứ Sáu.
+English|n|môn Tiếng Anh|🔤|I have English today.|Hôm nay mình có môn Tiếng Anh.
+history and geography|n|môn Lịch sử và Địa lí|🗺️|I have history and geography.|Mình có môn Lịch sử và Địa lí.
+maths|n|môn Toán|➗|I have maths every day.|Ngày nào mình cũng có môn Toán.
+music|n|môn Âm nhạc|🎵|When do you have music?|Khi nào bạn có môn Âm nhạc?
+science|n|môn Khoa học|🔬|I have science on Tuesdays.|Mình có môn Khoa học vào thứ Ba.
+Vietnamese|n|môn Tiếng Việt|📖|I have Vietnamese today.|Hôm nay mình có môn Tiếng Việt.
+% Hỏi về môn học
+= What subjects do you have today? → I have + môn học.
+= When do you have + môn học? → I have it on + thứ thêm S.
++ What subjects do you have today? - I have maths and art.|Hôm nay bạn có môn gì? - Có Toán và Mĩ thuật.
++ When do you have science? - I have it on Mondays.|Khi nào bạn có môn Khoa học? - Vào các thứ Hai.
+* English và Vietnamese luôn viết hoa.
+* maths luôn có s ở cuối (cách viết Anh-Anh).
+* When = khi nào, What = gì.
+? ___ do you have music? - On Fridays.|When|What|Who|Trả lời bằng thứ nên hỏi When.
+? What ___ do you have today?|subjects|subject is|days|What subjects do you have?
+? I have it ___ Mondays.|on|in|at|on + thứ.
+? Môn học về các con số là:|maths|art|music|Maths là môn Toán.
+@ 8|My favourite subjects|Môn học yêu thích|school|🔬 💻 🏃
+~ th: maths | wh: why, what, when
+favourite|a|yêu thích|❤️|My favourite subject is IT.|Môn yêu thích của mình là Tin học.
+IT|n|môn Tin học|💻|I like IT.|Mình thích môn Tin học.
+PE|n|môn Giáo dục thể chất|🏃|My favourite subject is PE.|Môn yêu thích của mình là Thể dục.
+because|x|bởi vì|💬|I like art because I like drawing.|Mình thích Mĩ thuật vì mình thích vẽ.
+why|r|tại sao|❓|Why do you like English?|Tại sao bạn thích môn Tiếng Anh?
+painter|n|hoạ sĩ|👨‍🎨|I want to be a painter.|Mình muốn làm hoạ sĩ.
+maths teacher|n|giáo viên Toán|👨‍🏫|I want to be a maths teacher.|Mình muốn làm giáo viên Toán.
+good at|ph|giỏi về|🏅|She's good at science.|Bạn ấy giỏi môn Khoa học.
+% Hỏi môn yêu thích và lí do
+= What's your favourite subject? → It's + môn học.
+= Why do you like + môn? → Because I …
++ What's your favourite subject? - It's PE.|Môn yêu thích của bạn là gì? - Môn Thể dục.
++ Why do you like art? - Because I want to be a painter.|Sao bạn thích Mĩ thuật? - Vì mình muốn làm hoạ sĩ.
+* Hỏi Why thì trả lời Because.
+* want to be + a / an + nghề: want to be a teacher.
+* IT, PE đọc từng chữ cái.
+? ___ do you like music? - Because I like singing.|Why|What|When|Trả lời Because nên hỏi Why.
+? What's your ___ subject?|favourite|like|good|favourite subject = môn yêu thích.
+? I like IT ___ I like computers.|because|but|or|because = bởi vì.
+? I want to ___ a painter.|be|am|is|want to be + nghề.
+@ 9|Our sports day|Ngày hội thể thao|sport|🏆 🏃 📅
+~ Trọng âm: SepTEMber, OcTOber, NoVEMber, DeCEMber
+sports day|n|ngày hội thể thao|🏆|Is your sports day in October?|Ngày hội thể thao của bạn vào tháng Mười à?
+June|n|tháng Sáu|cal:Tháng 6|It's in June.|Vào tháng Sáu.
+July|n|tháng Bảy|cal:Tháng 7|Our sports day is in July.|Ngày hội thể thao vào tháng Bảy.
+August|n|tháng Tám|cal:Tháng 8|It's in August.|Vào tháng Tám.
+September|n|tháng Chín|cal:Tháng 9|We go back to school in September.|Chúng mình trở lại trường vào tháng Chín.
+October|n|tháng Mười|cal:Tháng 10|It's in October.|Vào tháng Mười.
+November|n|tháng Mười một|cal:Tháng 11|Our sports day is in November.|Ngày hội thể thao vào tháng Mười một.
+December|n|tháng Mười hai|cal:Tháng 12|Is it in December?|Vào tháng Mười hai à?
+% Hỏi về ngày hội thể thao
+= Is your sports day in + tháng? → Yes, it is. / No, it isn't.
+= When's your sports day? → It's in + tháng.
++ Is your sports day in June? - No, it isn't.|Ngày hội thể thao vào tháng Sáu à? - Không.
++ When's your sports day? - It's in November.|Khi nào có ngày hội thể thao? - Tháng Mười một.
+* June 6, July 7, August 8, September 9, October 10, November 11, December 12.
+* in + tháng.
+* Câu hỏi Is …? trả lời Yes / No.
+? When's your sports day? - It's ___ October.|in|on|at|in + tháng.
+? ___ your sports day in May? - Yes, it is.|Is|When's|Does|Trả lời Yes, it is nên hỏi Is.
+? Sau August là tháng:|September|October|July|Tháng 8 → tháng 9.
+? Is it in July? - No, it ___.|isn't|is|doesn't|No, it isn't.
+@ 10|Our summer holidays|Kì nghỉ hè|beach|🏖️ ⛺ 🌞
+~ ed: visited | ee: street; ou: countryside
+beach|n|bãi biển|🏖️|I was at the beach.|Mình đã ở bãi biển.
+campsite|n|khu cắm trại|⛺|We were at the campsite.|Chúng mình đã ở khu cắm trại.
+countryside|n|miền quê|🌾|Were you in the countryside?|Bạn đã ở quê à?
+zoo|n|sở thú|🦁|I was at the zoo yesterday.|Hôm qua mình ở sở thú.
+yesterday|r|hôm qua|⏪|I was at home yesterday.|Hôm qua mình ở nhà.
+last weekend|ph|cuối tuần trước|📆|Where were you last weekend?|Cuối tuần trước bạn ở đâu?
+summer|n|mùa hè|☀️|I was in London last summer.|Hè năm ngoái mình ở Luân Đôn.
+London|n|Luân Đôn|🎡|They were in London.|Họ đã ở Luân Đôn.
+% Hỏi về nơi đã đến (was / were)
+= Were you at / in + nơi chốn + thời gian? → Yes, I was. / No, I wasn't.
+= Where were you last summer? → I was in / at + nơi chốn.
++ Were you at the beach yesterday? - Yes, I was.|Hôm qua bạn ở biển à? - Đúng vậy.
++ Where were you last summer? - I was in Tokyo.|Hè trước bạn ở đâu? - Mình ở Tokyo.
+* am / is → was, are → were.
+* I was, you were, we were, they were.
+* wasn't = was not.
+? Where ___ you last summer?|were|was|are|you đi với were.
+? I ___ at the zoo yesterday.|was|were|am|I đi với was.
+? Were you at the campsite? - No, I ___.|wasn't|weren't|isn't|No, I wasn't.
+? Từ chỉ "hôm qua" là:|yesterday|today|summer|Yesterday = hôm qua.
+@ 11|My home|Nơi ở của mình|city|🏠 🛣️ 🏢
+~ oa: road | ee: street, green
+live|v|sống|🏠|I live in Ha Noi.|Mình sống ở Hà Nội.
+road|n|con đường|🛣️|I live in a quiet road.|Mình sống ở một con đường yên tĩnh.
+street|n|đường phố|🏙️|She lives in Hoa Street.|Bạn ấy sống ở phố Hoa.
+big|a|to, lớn|🐘|It's a big house.|Đó là ngôi nhà lớn.
+busy|a|đông đúc, bận rộn|🚦|It's a busy street.|Đó là con phố đông đúc.
+noisy|a|ồn ào|📢|The street is noisy.|Con phố ồn ào.
+quiet|a|yên tĩnh|🤫|It's a quiet village.|Đó là ngôi làng yên tĩnh.
+address|n|địa chỉ|📍|This is my address.|Đây là địa chỉ của mình.
+% Hỏi nơi ở
+= Where do you live? → I live in / at + địa chỉ.
+= What's the + nơi chốn + like? → It's a + tính từ + nơi chốn.
++ Where do you live? - I live at 32 Hoa Street.|Bạn sống ở đâu? - Mình sống ở số 32 phố Hoa.
++ What's the street like? - It's a busy street.|Con phố thế nào? - Đó là con phố đông đúc.
+* in + tên phố, thành phố. at + số nhà.
+* What's … like? hỏi đặc điểm, không phải hỏi sở thích.
+* noisy ↔ quiet.
+? I live ___ 81 Tran Hung Dao Street.|at|in|on the|Có số nhà dùng at.
+? What's the village ___?|like|do|live|What's … like? = … thế nào?
+? Where ___ you live?|do|are|is|Where do you live?
+? Trái nghĩa với noisy là:|quiet|busy|big|noisy ↔ quiet.
+@ 12|Jobs|Nghề nghiệp|city|👮 🏭 🏥
+~ er: worker, farmer | or: actor, doctor
+actor|n|diễn viên|🎭|He's an actor.|Anh ấy là diễn viên.
+farmer|n|nông dân|👩‍🌾|She works on a farm. She's a farmer.|Cô ấy làm ở nông trại. Cô ấy là nông dân.
+nurse|n|y tá|👩‍⚕️|A nurse works at a hospital.|Y tá làm việc ở bệnh viện.
+office worker|n|nhân viên văn phòng|🧑‍💼|My mother is an office worker.|Mẹ mình là nhân viên văn phòng.
+policeman|n|cảnh sát (nam)|👮|He's a policeman.|Chú ấy là cảnh sát.
+factory|n|nhà máy|🏭|My father works in a factory.|Bố mình làm ở nhà máy.
+hospital|n|bệnh viện|🏥|She works at a hospital.|Cô ấy làm ở bệnh viện.
+police station|n|đồn cảnh sát|🚓|He works at a police station.|Chú ấy làm ở đồn cảnh sát.
+% Hỏi nghề và nơi làm việc
+= What does he / she do? → He's / She's a / an + nghề.
+= Where does he / she work? → He / She works + nơi chốn.
++ What does she do? - She's a nurse.|Cô ấy làm nghề gì? - Cô ấy là y tá.
++ Where does he work? - He works in a factory.|Chú ấy làm ở đâu? - Chú ấy làm ở nhà máy.
+* he / she: câu hỏi dùng does, câu kể thêm s: He works.
+* an actor, an office worker (đứng trước nguyên âm).
+* on a farm, in a factory, at a hospital.
+? What ___ she do?|does|do|is|she dùng does.
+? He ___ at a hospital.|works|work|working|he: động từ thêm s.
+? She's ___ actor.|an|a|the an|actor bắt đầu bằng a: an.
+? Where does he ___?|work|works|working|Sau does động từ giữ nguyên.
+@ 13|Appearance|Ngoại hình|home|🧍 👀 💇
+~ or: short | ow: brown | ong: long
+tall|a|cao|🦒|My brother is tall.|Anh mình cao.
+short|a|thấp, ngắn|🐧|She has short hair.|Bạn ấy có mái tóc ngắn.
+slim|a|mảnh mai|💃|My sister is slim.|Chị mình mảnh mai.
+big|a|to|🐘|He has big eyes.|Bạn ấy có đôi mắt to.
+long|a|dài|🐍|She has long hair.|Bạn ấy có mái tóc dài.
+round|a|tròn|🌕|He has a round face.|Bạn ấy có khuôn mặt tròn.
+face|n|khuôn mặt|🙂|My mother has a round face.|Mẹ mình có khuôn mặt tròn.
+eyes|n|đôi mắt|👀|The baby has big eyes.|Em bé có đôi mắt to.
+% Tả ngoại hình
+= What does he / she look like? → He's / She's + tính từ.
+= He / She has + (a) + tính từ + bộ phận.
++ What does he look like? - He's tall.|Anh ấy trông thế nào? - Anh ấy cao.
++ She has long hair.|Bạn ấy có mái tóc dài.
+* is + tính từ: She's slim. has + bộ phận: She has big eyes.
+* a round face (một khuôn mặt), nhưng long hair, big eyes không có a.
+* tall ↔ short, long ↔ short, big ↔ small.
+? What does she ___ like?|look|looks|looking|look like = trông như thế nào.
+? He ___ a round face.|has|have|is|he đi với has.
+? My father ___ tall.|is|has|have|is + tính từ.
+? Trái nghĩa với long là:|short|tall|round|long ↔ short.
+@ 14|Daily activities|Hoạt động hằng ngày|home|🍳 🧺 📺
+~ oo: cooking, afternoon | sh: wash, dishes
+watch TV|ph|xem ti vi|📺|I watch TV in the evening.|Mình xem ti vi vào buổi tối.
+clean the floor|ph|lau sàn nhà|🧹|She cleans the floor in the morning.|Chị ấy lau sàn vào buổi sáng.
+do the cooking|ph|nấu ăn|🍳|My mother does the cooking.|Mẹ mình nấu ăn.
+wash the dishes|ph|rửa bát|🧽|He washes the dishes in the evening.|Anh ấy rửa bát vào buổi tối.
+wash the clothes|ph|giặt quần áo|🧺|She washes the clothes on Sundays.|Chị ấy giặt quần áo vào Chủ nhật.
+morning|n|buổi sáng|🌅|I get up early in the morning.|Mình dậy sớm vào buổi sáng.
+afternoon|n|buổi chiều|🌤️|We play in the afternoon.|Chúng mình chơi vào buổi chiều.
+evening|n|buổi tối|🌙|He reads in the evening.|Anh ấy đọc sách vào buổi tối.
+% Hỏi về hoạt động trong ngày
+= When do you + hoạt động? → I + hoạt động + in the morning / afternoon / evening / at noon.
+= What does he / she do in the morning? → He / She + động từ thêm S/ES.
++ When do you watch TV? - In the evening.|Khi nào bạn xem ti vi? - Vào buổi tối.
++ What does she do in the morning? - She cleans the floor.|Buổi sáng chị ấy làm gì? - Chị ấy lau sàn.
+* in the morning / afternoon / evening, nhưng at noon, at night.
+* he / she: wash → washes, do → does, watch → watches.
+* wash the dishes = rửa bát.
+? She ___ the dishes in the evening.|washes|wash|washs|wash thêm es.
+? I watch TV ___ the evening.|in|at|on|in the evening.
+? What does he ___ in the morning?|do|does|doing|Sau does dùng do.
+? My mother ___ the cooking.|does|do|makes to|do → does.
+@ 15|My family's weekends|Cuối tuần của gia đình|sport|🎬 🏊 🛍️
+~ sh: shopping | c: cinema (/s/), cook (/k/)
+cinema|n|rạp chiếu phim|🎬|He goes to the cinema on Saturdays.|Anh ấy đi xem phim vào thứ Bảy.
+shopping centre|n|trung tâm mua sắm|🛍️|She goes to the shopping centre.|Cô ấy đi trung tâm mua sắm.
+sports centre|n|trung tâm thể thao|🏟️|He goes to the sports centre.|Anh ấy đến trung tâm thể thao.
+swimming pool|n|bể bơi|🏊|We go to the swimming pool on Sundays.|Chúng mình đi bể bơi vào Chủ nhật.
+do yoga|ph|tập yoga|🧘|My mother does yoga.|Mẹ mình tập yoga.
+play tennis|ph|chơi quần vợt|🎾|My father plays tennis.|Bố mình chơi quần vợt.
+watch films|ph|xem phim|🍿|They watch films at home.|Họ xem phim ở nhà.
+cook meals|ph|nấu bữa ăn|🍲|She cooks meals at the weekend.|Cô ấy nấu ăn vào cuối tuần.
+% Hỏi về cuối tuần của người thân
+= Where does he / she go on Saturdays? → He / She goes to the + nơi chốn.
+= What does he / she do on Sundays? → He / She + động từ thêm S/ES.
++ Where does she go on Sundays? - She goes to the cinema.|Chủ nhật cô ấy đi đâu? - Đi xem phim.
++ What does he do on Saturdays? - He plays tennis.|Thứ Bảy anh ấy làm gì? - Chơi quần vợt.
+* go → goes, do → does, play → plays.
+* go to the + nơi chốn.
+* they / we: động từ giữ nguyên: They watch films.
+? He ___ to the sports centre on Sundays.|goes|go|going|he: go → goes.
+? Where ___ your mother go on Saturdays?|does|do|is|your mother = she → does.
+? They ___ films at home.|watch|watches|watching|they giữ nguyên động từ.
+? She ___ yoga on Sundays.|does|plays|goes|do yoga → does yoga.
+@ 16|Weather|Thời tiết|mountain|☀️ 🌧️ 💨
+~ ow: snowy, window | oud: cloudy
+weather|n|thời tiết|🌦️|The weather was nice.|Thời tiết đã rất đẹp.
+sunny|a|có nắng|☀️|It was sunny yesterday.|Hôm qua trời nắng.
+rainy|a|có mưa|🌧️|It was rainy last weekend.|Cuối tuần trước trời mưa.
+cloudy|a|nhiều mây|☁️|It's cloudy today.|Hôm nay trời nhiều mây.
+windy|a|có gió|💨|It was windy at the beach.|Ở biển trời có gió.
+bakery|n|tiệm bánh|🥐|Do you want to go to the bakery?|Bạn muốn đến tiệm bánh không?
+bookshop|n|hiệu sách|📚|Let's go to the bookshop.|Đến hiệu sách đi.
+water park|n|công viên nước|🎢|Do you want to go to the water park?|Bạn muốn đi công viên nước không?
+% Hỏi thời tiết và rủ bạn đi chơi
+= What was the weather like + thời gian quá khứ? → It was + tính từ.
+= Do you want to go to the + nơi chốn? → Great! Let's go. / Sorry, I can't.
++ What was the weather like last weekend? - It was sunny.|Cuối tuần trước thời tiết thế nào? - Trời nắng.
++ Do you want to go to the bookshop? - Great! Let's go.|Đến hiệu sách không? - Tuyệt! Đi thôi.
+* Thời tiết dùng It: It's sunny. / It was rainy.
+* sun → sunny, rain → rainy, cloud → cloudy, wind → windy.
+* Từ chối lịch sự: Sorry, I can't.
+? What ___ the weather like yesterday?|was|were|is|yesterday nên dùng was.
+? It was ___ last Sunday.|rainy|rain|raining it|Sau was là tính từ: rainy.
+? Do you want ___ to the bakery?|to go|go|going|want to + động từ.
+? Em mang ô khi trời:|rainy|sunny|windy|Rainy = có mưa.
+@ 17|In the city|Trong thành phố|road|🚦 🛑 ⬅️
+~ tr: straight, traffic | igh: right, lights
+stop|v|dừng lại|🛑|The sign says "stop".|Biển báo ghi "dừng lại".
+go straight|ph|đi thẳng|⬆️|Go straight.|Hãy đi thẳng.
+turn left|ph|rẽ trái|⬅️|Turn left at the bakery.|Rẽ trái ở chỗ tiệm bánh.
+turn right|ph|rẽ phải|➡️|Turn right here.|Rẽ phải ở đây.
+turn round|ph|quay lại|↩️|Turn round, please.|Mời quay lại.
+sign|n|biển báo|🚸|What does the sign say?|Biển báo ghi gì?
+get to|ph|đến (nơi nào đó)|📍|How can I get to the cinema?|Làm sao mình đến rạp phim được?
+traffic lights|n|đèn giao thông|🚦|Stop at the traffic lights.|Dừng lại ở đèn giao thông.
+% Hỏi biển báo và đường đi
+= What does it say? → It says "…".
+= How can I get to the + nơi chốn? → Go straight. / Turn left / right.
++ What does it say? - It says "turn left".|Biển ghi gì? - Ghi "rẽ trái".
++ How can I get to the bookshop? - Go straight and turn right.|Đến hiệu sách đi thế nào? - Đi thẳng rồi rẽ phải.
+* left = trái, right = phải, straight = thẳng.
+* Chỉ đường dùng câu mệnh lệnh, bắt đầu bằng động từ.
+* say → it says (thêm s).
+? How can I ___ to the cinema?|get|gets|getting|How can I get to …?
+? What does it ___? - It says "stop".|say|says|saying|Sau does dùng say.
+? ___ left at the food stall.|Turn|Go|Stop|turn left = rẽ trái.
+? Đèn đỏ thì em:|stop|go straight|turn left|Stop = dừng lại.
+@ 18|At the shopping centre|Ở trung tâm mua sắm|city|👕 👗 💵
+~ sk: skirt | ir: T-shirt, thirty
+behind|p|phía sau|🔙|The bookshop is behind the bakery.|Hiệu sách ở phía sau tiệm bánh.
+between|p|ở giữa (hai vật)|↔️|It's between the café and the gift shop.|Nó ở giữa quán cà phê và tiệm quà.
+near|p|gần|📍|The cinema is near the bakery.|Rạp phim ở gần tiệm bánh.
+opposite|p|đối diện|🆚|It's opposite the bookshop.|Nó đối diện hiệu sách.
+gift shop|n|cửa hàng quà tặng|🎁|Where's the gift shop?|Cửa hàng quà tặng ở đâu?
+skirt|n|chân váy|👗|How much is the skirt?|Chân váy bao nhiêu tiền?
+T-shirt|n|áo phông|👕|The T-shirt is nice.|Áo phông đẹp.
+thousand|x|nghìn|💵|It's eighty thousand dong.|Nó giá tám mươi nghìn đồng.
+% Hỏi vị trí và giá tiền
+= Where's the + nơi chốn? → It's + near / behind / opposite / between …
+= How much is the + đồ vật? → It's + giá tiền + dong.
++ Where's the bakery? - It's opposite the bookshop.|Tiệm bánh ở đâu? - Đối diện hiệu sách.
++ How much is the T-shirt? - It's seventy thousand dong.|Áo phông bao nhiêu? - Bảy mươi nghìn đồng.
+* between … and …: ở giữa hai vật.
+* How much hỏi giá tiền, How many hỏi số lượng.
+* 70 seventy, 80 eighty, 90 ninety.
+? How ___ is the skirt?|much|many|old|Hỏi giá: How much.
+? It's between the café ___ the cinema.|and|or|to|between … and …
+? The bookshop is ___ the bakery. (đối diện)|opposite|opposite to at|behind|opposite = đối diện.
+? 80 đọc là:|eighty|eighteen|eight|80 = eighty, 18 = eighteen.
+@ 19|The animal world|Thế giới động vật|forest|🦁 🦒 🐊
+~ -ly: beautifully, loudly, merrily, quickly
+crocodile|n|cá sấu|🐊|These are crocodiles.|Đây là những con cá sấu.
+giraffe|n|hươu cao cổ|🦒|I like giraffes.|Mình thích hươu cao cổ.
+hippo|n|hà mã|🦛|What are these animals? - They're hippos.|Đây là những con gì? - Là hà mã.
+lion|n|sư tử|🦁|The lions roar loudly.|Những con sư tử gầm to.
+dance beautifully|ph|múa rất đẹp|🦚|Peacocks dance beautifully.|Những con công múa rất đẹp.
+run quickly|ph|chạy nhanh|🐎|Horses run quickly.|Ngựa chạy nhanh.
+sing merrily|ph|hót líu lo|🐦|Birds sing merrily.|Chim hót líu lo.
+roar loudly|ph|gầm to|📢|Tigers roar loudly.|Hổ gầm to.
+% Hỏi về các loài vật
+= What are these animals? → They're + con vật thêm S.
+= Why do you like + con vật thêm S? → Because they + động từ + trạng từ.
++ What are these animals? - They're giraffes.|Đây là những con gì? - Hươu cao cổ.
++ Why do you like birds? - Because they sing merrily.|Sao bạn thích chim? - Vì chúng hót líu lo.
+* these = những … này (nhiều vật ở gần).
+* Trạng từ thường thêm -ly: quick → quickly, loud → loudly, beautiful → beautifully.
+* Trạng từ đứng sau động từ: run quickly.
+? Lions roar ___.|loudly|loud|louder|Sau động từ dùng trạng từ: loudly.
+? What are ___ animals?|these|this|that|animals số nhiều: these.
+? Why do you like peacocks? - Because they dance ___.|beautifully|beautiful|beauty|Trạng từ: beautifully.
+? Con vật nào có cổ rất dài?|giraffe|hippo|lion|Giraffe là hươu cao cổ.
+@ 20|At summer camp|Ở trại hè|mountain|⛺ 🔥 📸
+~ -ing: singing, building, playing, putting
+summer camp|n|trại hè|🏕️|We are at summer camp.|Chúng mình đang ở trại hè.
+building a campfire|ph|đang đốt lửa trại|🔥|They're building a campfire.|Các bạn ấy đang đốt lửa trại.
+putting up a tent|ph|đang dựng lều|⛺|He's putting up a tent.|Bạn ấy đang dựng lều.
+taking a photo|ph|đang chụp ảnh|📸|She's taking a photo.|Bạn ấy đang chụp ảnh.
+telling a story|ph|đang kể chuyện|📖|Ben is telling a story.|Ben đang kể chuyện.
+playing card games|ph|đang chơi bài|🃏|They're playing card games.|Các bạn ấy đang chơi bài.
+playing tug of war|ph|đang chơi kéo co|💪|They're playing tug of war.|Các bạn ấy đang chơi kéo co.
+singing songs|ph|đang hát|🎶|We're singing songs.|Chúng mình đang hát.
+% Hỏi mọi người đang làm gì
+= What's he / she doing? → He's / She's + V-ing.
+= What are they doing? → They're + V-ing.
++ What's he doing? - He's putting up a tent.|Bạn ấy đang làm gì? - Đang dựng lều.
++ What are they doing? - They're singing songs.|Các bạn ấy đang làm gì? - Đang hát.
+* Dấu hiệu việc đang xảy ra: now, at the moment.
+* put → putting (gấp đôi t), take → taking (bỏ e).
+* he / she → is, they → are.
+? They're ___ a campfire.|building|build|builds|are + V-ing.
+? What's she ___? - She's taking a photo.|doing|do|does|What's she doing?
+? He's ___ up a tent.|putting|puting|put|put gấp đôi t: putting.
+? What ___ they doing?|are|is|do|they đi với are.
+& gk1|My friend Akiko|This is my friend Akiko. She is from Japan. She gets up at six o'clock and goes to school at seven fifteen. She can play the piano, but she can't swim. Her birthday is in March.
+? Where is Akiko from?|Japan|Thailand|America|She is from Japan.
+? What time does she go to school?|7:15|6:00|7:50|seven fifteen = 7:15.
+? What can she do?|play the piano|swim|play the guitar|She can play the piano.
+? When is her birthday?|in March|in May|on Monday|Her birthday is in March.
+& ck1|Minh's school|My name is Minh. My school is in the town. There are three buildings and a big playground. Today is Monday. I have maths, English and science. My favourite subject is science because I like animals. Our sports day is in November.
+? Where is Minh's school?|in the town|in the village|in the mountains|My school is in the town.
+? How many buildings are there?|three|two|four|There are three buildings.
+? What is Minh's favourite subject?|science|maths|English|My favourite subject is science.
+? When is the sports day?|in November|in October|on Monday|Our sports day is in November.
+& gk2|Linh's mother|Linh lives in a quiet street. Her mother is a nurse. She works at a hospital. She is tall and slim. She has long hair. In the evening, she does the cooking. On Sundays, she goes to the swimming pool with Linh.
+? What does Linh's mother do?|She's a nurse.|She's a farmer.|She's an actor.|Her mother is a nurse.
+? What does she look like?|She's tall and slim.|She's short.|She has short hair.|She is tall and slim.
+? When does she do the cooking?|in the evening|in the morning|at noon|In the evening, she does the cooking.
+? Where do they go on Sundays?|to the swimming pool|to the cinema|to the hospital|She goes to the swimming pool with Linh.
+& ck2|A day in the city|Last Saturday, the weather was sunny. Nam and his mother were at the shopping centre. The bookshop was opposite the bakery. Nam likes books about animals. He likes lions because they roar loudly. The animal book was sixty thousand dong.
+? What was the weather like?|sunny|rainy|windy|the weather was sunny.
+? Where was the bookshop?|opposite the bakery|behind the bakery|near the zoo|The bookshop was opposite the bakery.
+? Why does Nam like lions?|Because they roar loudly.|Because they run quickly.|Because they are big.|they roar loudly.
+? How much was the book?|60,000 dong|16,000 dong|70,000 dong|sixty thousand = 60,000.

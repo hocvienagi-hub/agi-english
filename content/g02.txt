@@ -1,0 +1,292 @@
+@ 1|At my birthday party|Tại tiệc sinh nhật|party|🎂 🍕 🍿
+~ P p: pasta, pizza, popcorn
+pasta|n|mì Ý|🍝|The pasta is yummy.|Mì Ý rất ngon.
+pizza|n|bánh pizza|🍕|The pizza is yummy.|Bánh pizza rất ngon.
+popcorn|n|bỏng ngô|🍿|The popcorn is yummy.|Bỏng ngô rất ngon.
+yummy|a|ngon|😋|The cake is yummy.|Bánh ngọt rất ngon.
+birthday|n+|sinh nhật|🎂|Happy birthday!|Chúc mừng sinh nhật!
+% Khen món ăn ngon
+= The + món ăn + is yummy.
+- Dùng "The" khi nói về món ăn cả hai cùng thấy.
++ The pizza is yummy.|Bánh pizza rất ngon.
++ The popcorn is yummy.|Bỏng ngô rất ngon.
+* yummy = ngon tuyệt.
+* Happy birthday! = Chúc mừng sinh nhật!
+* Chữ P đọc là /p/: mím môi rồi bật hơi, không rung cổ.
+? The pasta ___ yummy.|is|am|are you|Một món ăn đi với "is".
+? Chúc bạn sinh nhật vui vẻ, em nói:|Happy birthday!|Goodbye!|Thank you!|Happy birthday! = Chúc mừng sinh nhật!
+? The pizza is ___.|yummy|birthday|party|Yummy = ngon.
+@ 2|In the backyard|Ở sân sau|park|🪁 🚲 🐱
+~ K k: kite, bike, kitten
+kite|n|con diều|🪁|She's flying a kite.|Bạn ấy đang thả diều.
+bike|n|xe đạp|🚲|She's riding a bike.|Bạn ấy đang đạp xe.
+kitten|n|mèo con|🐱|She's playing with a kitten.|Bạn ấy đang chơi với mèo con.
+fly|v|bay, thả (diều)|🕊️|I can fly a kite.|Mình biết thả diều.
+play|v+|chơi|🤾|I play in the backyard.|Mình chơi ở sân sau.
+% Hỏi có phải bạn ấy đang làm gì không
+= Is she / he + hành động thêm ING?
+= Yes, she is. / No, she isn't.
++ Is she flying a kite? - Yes, she is.|Bạn ấy đang thả diều à? - Đúng vậy.
++ Is he riding a bike? - No, he isn't.|Bạn ấy đang đạp xe à? - Không phải.
+* Câu hỏi: đưa "Is" lên đầu câu.
+* isn't = is not.
+* fly a kite = thả diều, ride a bike = đạp xe.
+? ___ she flying a kite?|Is|Are|Can|Hỏi về "she" dùng Is.
+? Is she riding a bike? - Yes, she ___.|is|isn't|can|Trả lời có: Yes, she is.
+? She's ___ a kite.|flying|riding|eating|Thả diều = fly a kite.
+@ 3|At the seaside|Ở bãi biển|beach|⛵ 🏖️ 🌊
+~ S s: sail, sand, sea
+sail|n|cánh buồm|⛵|Let's look at the sail.|Chúng mình cùng nhìn cánh buồm nhé.
+sand|n|cát|🏖️|Let's look at the sand.|Chúng mình cùng nhìn bãi cát nhé.
+sea|n|biển|🌊|Let's look at the sea.|Chúng mình cùng ngắm biển nhé.
+shell|n+|vỏ sò|🐚|This is a shell.|Đây là một vỏ sò.
+swim|v+|bơi|🏊|I can swim.|Mình biết bơi.
+% Rủ bạn cùng làm
+= Let's + hành động.
+- "Let's" = "Let us": chúng mình cùng … nhé.
++ Let's look at the sea!|Chúng mình cùng ngắm biển nhé!
++ Let's swim!|Chúng mình cùng bơi nhé!
+* Sau Let's là hành động giữ nguyên, không thêm gì.
+* sea (biển) và see (nhìn thấy) đọc giống nhau.
+* Chữ S đọc là /s/: xì hơi nhẹ như tiếng rắn.
+? ___ look at the sea.|Let's|Is|Can you|Let's dùng để rủ bạn.
+? Let's ___ at the sand.|look|looking|looks|Sau Let's giữ nguyên động từ.
+? Em xây lâu đài bằng gì ở biển?|sand|sail|sea|Sand là cát.
+@ 4|In the countryside|Ở miền quê|farm|🌈 🏞️ 🛤️
+~ R r: rainbow, river, road
+rainbow|n|cầu vồng|🌈|I can see a rainbow.|Mình nhìn thấy cầu vồng.
+river|n|dòng sông|🏞️|I can see a river.|Mình nhìn thấy một dòng sông.
+road|n|con đường|🛣️|I can see a road.|Mình nhìn thấy một con đường.
+field|n+|cánh đồng|🌾|There's a green field.|Có một cánh đồng xanh.
+cow|n+|con bò|🐄|The cow is in the field.|Con bò ở trên cánh đồng.
+% Hỏi bạn nhìn thấy gì
+= What can you see?
+= I can see a + đồ vật / con vật.
++ What can you see? - I can see a rainbow.|Bạn nhìn thấy gì? - Mình thấy cầu vồng.
++ I can see a river.|Mình nhìn thấy một dòng sông.
+* What = cái gì, What can you see? = Bạn nhìn thấy gì?
+* Cầu vồng có 7 màu: rainbow = rain (mưa) + bow (hình cung).
+* Chữ R: cong lưỡi lên, không chạm vòm miệng.
+? ___ can you see?|What|Is|Let's|What = cái gì.
+? I can ___ a river.|see|sees|look|I can see = mình nhìn thấy.
+? Sau cơn mưa, em có thể thấy gì trên trời?|a rainbow|a road|a cow|Rainbow là cầu vồng.
+@ 5|In the classroom|Trong lớp học|school|❓ 🟦 📝
+~ Q q: question, square, quiz
+question|n|câu hỏi|❓|He's answering a question.|Bạn ấy đang trả lời câu hỏi.
+square|n|hình vuông|🟦|He's colouring a square.|Bạn ấy đang tô màu hình vuông.
+quiz|n|câu đố|📝|She's doing a quiz.|Bạn ấy đang làm câu đố.
+answer|v|trả lời|🙋|I can answer the question.|Mình trả lời được câu hỏi.
+colour|v+|tô màu|🖍️|I like colouring.|Mình thích tô màu.
+% Hỏi bạn ấy đang làm gì
+= What's he / she doing?
+= He's / She's + hành động thêm ING.
++ What's he doing? - He's colouring a square.|Bạn ấy đang làm gì? - Bạn ấy đang tô màu hình vuông.
++ She's doing a quiz.|Bạn ấy đang làm câu đố.
+* What's = What is.
+* Chữ Q luôn đi với U: question, square, quiz, đọc là /kw/.
+* Hình vuông có 4 cạnh bằng nhau: square.
+? What's he ___?|doing|do|does|What's he doing? = Bạn ấy đang làm gì?
+? She's ___ a question.|answering|answer|answers|Đang làm thì thêm -ing.
+? Hình nào có 4 cạnh bằng nhau?|square|circle|star|Square là hình vuông.
+@ 6|On the farm|Ở nông trại|farm|🦊 📦 🐂
+~ X x: box, fox, ox
+box|n|cái hộp|📦|There's a box.|Có một cái hộp.
+fox|n|con cáo|🦊|Is there a fox?|Có con cáo nào không?
+ox|n|con bò đực|🐂|There's an ox on the farm.|Có một con bò đực ở nông trại.
+farm|n|nông trại|🚜|I like the farm.|Mình thích nông trại.
+hen|n+|gà mái|🐔|The hen is in the box.|Gà mái ở trong hộp.
+% Hỏi có … không
+= Is there a / an + đồ vật?
+= Yes, there is. / No, there isn't.
+- Dùng "an" trước o, a, e, i, u: an ox.
++ Is there a fox? - Yes, there is.|Có con cáo không? - Có.
++ Is there an ox? - No, there isn't.|Có con bò đực không? - Không có.
+* a box, a fox nhưng an ox.
+* Chữ X ở cuối từ đọc là /ks/.
+* There is → câu hỏi: Is there …?
+? Is there ___ ox?|an|a|the a|Trước chữ o dùng "an".
+? Is there a fox? - Yes, there ___.|is|are|isn't|Trả lời có: Yes, there is.
+? Con vật nào có đuôi to, màu cam?|fox|ox|hen|Fox là con cáo.
+@ 7|In the kitchen|Trong nhà bếp|kitchen|🍓 🧃 🍮
+~ J j: jam, jelly, juice
+jam|n|mứt|🍓|Pass me the jam, please.|Đưa giúp mình lọ mứt với.
+jelly|n|thạch|🍮|Pass me the jelly, please.|Đưa giúp mình đĩa thạch với.
+juice|n|nước ép hoa quả|🧃|Pass me the juice, please.|Đưa giúp mình nước ép với.
+pass|v|đưa cho|🤲|Pass me the milk, please.|Đưa giúp mình sữa với.
+kitchen|n+|nhà bếp|🍳|Mum is in the kitchen.|Mẹ đang ở trong bếp.
+% Nhờ bạn đưa giúp một cách lịch sự
+= Pass me the + đồ vật, please.
+= Here you are.
+- Thêm "please" để lịch sự.
++ Pass me the jam, please. - Here you are.|Đưa giúp mình lọ mứt với. - Của bạn đây.
++ Pass me the juice, please.|Đưa giúp mình nước ép với.
+* please = làm ơn, luôn nói khi nhờ người khác.
+* Here you are. = Của bạn đây.
+* Nhận đồ xong nhớ nói: Thank you!
+? Pass me the jam, ___.|please|bye|yes|Nhờ vả lịch sự thêm "please".
+? Bạn nhờ em đưa sữa, em đưa và nói:|Here you are.|How are you?|Hello.|Here you are = Của bạn đây.
+? Pass ___ the juice, please.|me|I|my|Pass me = đưa cho mình.
+@ 8|In the village|Ở làng quê|home|🚐 🏐 🏡
+~ V v: van, village, volleyball
+van|n|xe tải nhỏ|🚐|I can draw a van.|Mình vẽ được xe tải nhỏ.
+village|n|ngôi làng|🏘️|I can draw a village.|Mình vẽ được một ngôi làng.
+volleyball|n|bóng chuyền|🏐|They can play volleyball.|Các bạn ấy chơi được bóng chuyền.
+draw|v|vẽ|🎨|Can you draw a van?|Bạn vẽ được xe tải nhỏ không?
+picture|n+|bức tranh|🖼️|This is my picture.|Đây là bức tranh của mình.
+% Hỏi bạn có làm được không
+= Can you + hành động?
+= Yes, I can. / No, I can't.
++ Can you draw a van? - Yes, I can.|Bạn vẽ được xe tải nhỏ không? - Được.
++ Can you play volleyball? - No, I can't.|Bạn chơi được bóng chuyền không? - Không.
+* can = có thể, can't = không thể.
+* Chữ V đọc là /v/: răng trên chạm môi dưới và rung.
+* Sau can, hành động giữ nguyên.
+? ___ you draw a van?|Can|Is|What|Hỏi khả năng dùng Can.
+? Can you swim? - Yes, I ___.|can|am|do can|Trả lời: Yes, I can.
+? I can ___ a village.|draw|drawing|draws|Sau can giữ nguyên động từ.
+@ 9|In the grocery store|Trong cửa hàng tạp hoá|city|🥛 🍠 🪀
+~ Y y: yogurt, yams, yo-yos
+yogurt|n|sữa chua|🥛|I want some yogurt.|Mình muốn một ít sữa chua.
+yams|n|khoai mỡ, củ từ|🍠|I want some yams.|Mình muốn một ít khoai.
+yo-yo|n|con quay yo-yo|🪀|I want a yo-yo.|Mình muốn một cái yo-yo.
+want|v|muốn|🤩|What do you want?|Bạn muốn gì?
+store|n+|cửa hàng|🏪|This is a grocery store.|Đây là cửa hàng tạp hoá.
+% Hỏi bạn muốn gì
+= What do you want?
+= I want some + đồ vật.
+- "some" nghĩa là "một ít, một vài".
++ What do you want? - I want some yogurt.|Bạn muốn gì? - Mình muốn ít sữa chua.
++ I want some yams.|Mình muốn một ít khoai.
+* I want = Mình muốn.
+* some = một ít, một vài.
+* Chữ Y đầu từ đọc là /j/ như trong yes, you.
+? What do you ___?|want|wants|wanting|What do you want?
+? I want ___ yogurt.|some|a|an|Sữa chua không đếm được, dùng some.
+? Đồ chơi nào có dây kéo lên kéo xuống?|yo-yo|kite|ball|Yo-yo.
+@ 10|At the zoo|Ở sở thú|forest|🦓 🐂 🦁
+~ Z z: zebra, zebu, zoo
+zebra|n|ngựa vằn|🦓|I like the zebra.|Mình thích ngựa vằn.
+zebu|n|bò u|🐃|Do you like the zebu?|Bạn có thích con bò u không?
+zoo|n|sở thú|🦁|Do you like the zoo?|Bạn có thích sở thú không?
+animal|n+|động vật|🐾|The zebra is an animal.|Ngựa vằn là một loài động vật.
+big|a+|to, lớn|🐘|The zebu is big.|Con bò u rất to.
+% Hỏi bạn có thích không
+= Do you like + đồ vật / con vật?
+= Yes, I do. / No, I don't.
++ Do you like the zoo? - Yes, I do.|Bạn có thích sở thú không? - Có.
++ Do you like the zebu? - No, I don't.|Bạn có thích con bò u không? - Không.
+* Câu hỏi bắt đầu bằng "Do you …?".
+* don't = do not.
+* Chữ Z đọc là /z/: rung cổ như tiếng ong.
+? ___ you like the zoo?|Do|Is|Are|Hỏi sở thích dùng Do you like.
+? Do you like the zebra? - Yes, I ___.|do|am|like do|Trả lời: Yes, I do.
+? Con vật nào có sọc đen trắng?|zebra|zebu|fox|Zebra là ngựa vằn.
+@ 11|In the playground|Ở sân chơi|park|🛝 🚗 🚴
+~ I i: bike, drive, ride, slide
+ride|v|đi, cưỡi (xe, ngựa)|🚴|They're riding bikes.|Các bạn ấy đang đạp xe.
+drive|v|lái xe|🚗|They're driving cars.|Các bạn ấy đang lái xe ô tô.
+slide|n|cầu trượt|🛝|They're on the slide.|Các bạn ấy đang ở trên cầu trượt.
+they|x|họ, các bạn ấy|👫|They're my friends.|Họ là bạn của mình.
+happy|a+|vui vẻ|😄|They're happy.|Các bạn ấy rất vui.
+% Nói các bạn đang làm gì
+= What are they doing?
+= They're + hành động thêm ING.
+- "They" dùng cho hai người trở lên.
++ What are they doing? - They're riding bikes.|Các bạn ấy đang làm gì? - Đang đạp xe.
++ They're driving cars.|Các bạn ấy đang lái xe.
+* They're = They are.
+* ride → riding, drive → driving: bỏ e, thêm -ing.
+* Chữ I trong bike, ride đọc dài là /aɪ/.
+? They ___ riding bikes.|are|is|am|They đi với are.
+? What are they ___?|doing|do|does|What are they doing?
+? They're ___ bikes.|riding|driving|flying|Đạp xe = ride a bike.
+@ 12|At the café|Ở quán cà phê|kitchen|🍇 🍰 🧁
+~ A a: cake, grapes, table
+grapes|n|quả nho|🍇|The grapes are on the table.|Những quả nho ở trên bàn.
+cake|n|bánh ngọt|🍰|The cake is on the table.|Bánh ngọt ở trên bàn.
+table|n|cái bàn|🍽️|The juice is on the table.|Nước ép ở trên bàn.
+on|p|ở trên|🔛|The cup is on the table.|Cái cốc ở trên bàn.
+tea|n+|trà|🍵|Dad likes tea.|Bố thích trà.
+% Nói đồ vật ở trên bàn
+= The + một đồ vật + is on the table.
+= The + nhiều đồ vật + are on the table.
++ The cake is on the table.|Bánh ngọt ở trên bàn.
++ The grapes are on the table.|Những quả nho ở trên bàn.
+* Một thứ dùng is, nhiều thứ dùng are.
+* on = ở trên mặt.
+* Chữ A trong cake, grapes, table đọc là /eɪ/.
+? The grapes ___ on the table.|are|is|am|Nhiều quả nho dùng are.
+? The cake is ___ the table.|on|to|at a|on the table = ở trên bàn.
+? Quả nào mọc thành chùm?|grapes|mango|apple|Grapes là quả nho.
+@ 13|In the maths class|Trong giờ học Toán|school|🔢 ➕ 📐
+~ E e: eleven, thirteen, fourteen, fifteen
+eleven|x|số 11|num:11|It's number eleven.|Đó là số 11.
+twelve|x|số 12|num:12|It's number twelve.|Đó là số 12.
+thirteen|x|số 13|num:13|It's number thirteen.|Đó là số 13.
+fourteen|x|số 14|num:14|It's number fourteen.|Đó là số 14.
+fifteen|x|số 15|num:15|It's number fifteen.|Đó là số 15.
+% Hỏi đây là số mấy
+= What number is it?
+= It's + số.
++ What number is it? - It's eleven.|Đó là số mấy? - Số 11.
++ It's fifteen.|Đó là số 15.
+* Từ 13 đến 19 kết thúc bằng -teen.
+* 13 thirteen, 15 fifteen viết hơi khác three, five.
+* number = con số.
+? What ___ is it?|number|colour|name|Hỏi số: What number is it?
+? 11 đọc là gì?|eleven|twelve|thirteen|11 = eleven.
+? five + ten = ___|fifteen|fourteen|twelve|5 + 10 = 15 = fifteen.
+@ 14|At home|Ở nhà|home|👵 👧 👦
+~ er: brother, sister, grandmother
+brother|n|anh trai, em trai|👦|My brother is sixteen.|Anh trai mình 16 tuổi.
+sister|n|chị gái, em gái|👧|My sister is eighteen.|Chị gái mình 18 tuổi.
+grandmother|n|bà|👵|This is my grandmother.|Đây là bà của mình.
+old|a|già, … tuổi|🎂|How old is your brother?|Anh trai bạn bao nhiêu tuổi?
+nineteen|x+|số 19|num:19|She's nineteen.|Chị ấy 19 tuổi.
+% Hỏi tuổi người thân
+= How old is your + người thân?
+= He's / She's + số tuổi.
++ How old is your brother? - He's sixteen.|Anh trai bạn mấy tuổi? - Anh ấy 16 tuổi.
++ How old is your sister? - She's eighteen.|Chị gái bạn mấy tuổi? - Chị ấy 18 tuổi.
+* How old = bao nhiêu tuổi.
+* brother → he, sister → she.
+* 16 sixteen, 17 seventeen, 18 eighteen, 19 nineteen.
+? ___ old is your sister?|How|What|Who|Hỏi tuổi: How old.
+? How old is your brother? - ___ sixteen.|He's|She's|It's|Brother là nam, dùng He's.
+? Mẹ của mẹ em là:|grandmother|sister|brother|Grandmother là bà.
+@ 15|In the clothes shop|Trong cửa hàng quần áo|city|👕 👟 🩳
+~ Sh sh: shirts, shoes, shorts
+shirt|n|áo sơ mi|👔|The shirts are over there.|Những chiếc áo sơ mi ở đằng kia.
+shoes|n|đôi giày|👟|Where are the shoes?|Đôi giày ở đâu?
+shorts|n|quần đùi|🩳|Where are the shorts?|Quần đùi ở đâu?
+over there|r|ở đằng kia|👉|They're over there.|Chúng ở đằng kia.
+dress|n+|váy liền|👗|I like the dress.|Mình thích chiếc váy.
+% Hỏi đồ vật ở đâu
+= Where are the + đồ vật (nhiều)?
+= Over there.
++ Where are the shoes? - Over there.|Đôi giày ở đâu? - Ở đằng kia.
++ Where are the shorts?|Quần đùi ở đâu?
+* Where = ở đâu.
+* shoes, shorts luôn có "s" và đi với are.
+* Sh đọc là /ʃ/ như khi bảo bạn giữ im lặng: "Suỵt!".
+? ___ are the shoes?|Where|What|Who|Hỏi ở đâu dùng Where.
+? Where ___ the shorts?|are|is|am|Shorts là số nhiều, dùng are.
+? Em đi gì vào chân?|shoes|shirt|dress|Shoes là đôi giày.
+@ 16|At the campsite|Ở khu cắm trại|mountain|⛺ 🔥 🫖
+~ T t: tent, teapot, blanket
+tent|n|cái lều|⛺|Is he near the tent?|Bạn ấy có ở gần cái lều không?
+teapot|n|ấm trà|🫖|She's near the teapot.|Bạn ấy ở gần ấm trà.
+blanket|n|cái chăn|🛏️|He's near the blanket.|Bạn ấy ở gần cái chăn.
+near|p|ở gần|📍|The dog is near the tent.|Con chó ở gần cái lều.
+campfire|n+|lửa trại|🔥|Look at the campfire!|Nhìn lửa trại kìa!
+% Hỏi có phải bạn ấy ở gần … không
+= Is he / she near the + đồ vật?
+= Yes, he is. / No, he isn't.
++ Is he near the tent? - Yes, he is.|Bạn ấy ở gần lều à? - Đúng vậy.
++ Is she near the campfire? - No, she isn't.|Bạn ấy ở gần lửa trại à? - Không.
+* near = ở gần, on = ở trên, in = ở trong.
+* Is he …? trả lời Yes, he is. / No, he isn't.
+* Không đến quá gần lửa trại: Be careful!
+? Is he ___ the tent?|near|nearing|next|near = ở gần.
+? Is she near the tent? - No, she ___.|isn't|is|can|Trả lời không: No, she isn't.
+? Em ngủ trong gì khi đi cắm trại?|a tent|a teapot|a box|Tent là cái lều.

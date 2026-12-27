@@ -1,0 +1,291 @@
+@ 1|In the school playground|Trên sân trường|park|⚽ 🚲 👦
+~ B b: ball, bike, book
+ball|n|quả bóng|⚽|This is my ball.|Đây là quả bóng của mình.
+bike|n|xe đạp|🚲|I have a bike.|Mình có một chiếc xe đạp.
+book|n|quyển sách|📕|It's a book.|Đó là một quyển sách.
+hi|x|xin chào|👋|Hi, I'm Bill.|Xin chào, mình là Bill.
+bye|x|tạm biệt|🙋|Bye, Bill.|Tạm biệt Bill.
+% Chào hỏi và giới thiệu tên
+= Hi, I'm + tên.
+= Bye, + tên.
+- Dùng "Hi" khi gặp bạn, dùng "Bye" khi chia tay.
++ Hi, I'm Nam.|Xin chào, mình là Nam.
++ Bye, Mai.|Tạm biệt Mai.
+* "I'm" là viết gọn của "I am", nghĩa là "Mình là…".
+* Chữ B đọc là /b/: mím môi rồi bật hơi ra.
+* Tên người luôn viết hoa chữ cái đầu: Bill, Mai, Nam.
+? Hi, ___ Nam.|I'm|It's|Bye|"I'm" dùng để nói tên của mình.
+? Bạn đi về, em nói gì?|Bye!|Hi!|Book!|"Bye" là lời chào tạm biệt.
+? Từ nào bắt đầu bằng chữ B?|ball|cat|dog|Ball bắt đầu bằng chữ B.
+@ 2|In the dining room|Trong phòng ăn|kitchen|🍰 🐱 🥤
+~ C c: cake, car, cat, cup
+cake|n|bánh ngọt|🍰|I have a cake.|Mình có một cái bánh ngọt.
+car|n|ô tô|🚗|I have a car.|Mình có một chiếc ô tô.
+cat|n|con mèo|🐱|I have a cat.|Mình có một con mèo.
+cup|n|cái cốc|☕|I have a cup.|Mình có một cái cốc.
+table|n+|cái bàn|🍽️|The cup is on the table.|Cái cốc ở trên bàn.
+% Nói mình có gì
+= I have a + đồ vật / con vật.
+- "a" nghĩa là "một", đứng trước tên một đồ vật.
++ I have a car.|Mình có một chiếc ô tô.
++ I have a cat.|Mình có một con mèo.
+* I have a … = Mình có một …
+* Chữ C trong cake, car, cat, cup đọc là /k/.
+* Nhớ thêm "a" trước một đồ vật: a cake, a cup.
+? I ___ a cake.|have|am|bye|"I have" nghĩa là "mình có".
+? I have ___ car.|a|I|hi|Thêm "a" trước tên một đồ vật.
+? Từ nào là con vật?|cat|cup|cake|Cat là con mèo.
+@ 3|At the street market|Ở chợ|city|🍎 👜 🧢
+~ A a: apple, bag, can, hat
+apple|n|quả táo|🍎|This is my apple.|Đây là quả táo của mình.
+bag|n|cái túi|👜|This is my bag.|Đây là cái túi của mình.
+can|n|cái lon, hộp|🥫|This is my can.|Đây là cái lon của mình.
+hat|n|cái mũ|👒|This is my hat.|Đây là cái mũ của mình.
+market|n+|cái chợ|🏪|I'm at the market.|Mình đang ở chợ.
+% Giới thiệu đồ vật của mình
+= This is my + đồ vật.
+- "This" chỉ vật ở gần. "my" nghĩa là "của mình".
++ This is my hat.|Đây là cái mũ của mình.
++ This is my bag.|Đây là cái túi của mình.
+* This is my … = Đây là … của mình.
+* Chữ A trong apple, bag, hat đọc là /æ/: mở miệng rộng.
+* Chỉ tay vào đồ vật ở gần khi nói "This is".
+? This is ___ bag.|my|I|have|"my" nghĩa là "của mình".
+? ___ is my hat.|This|Hi|I|"This is" dùng để giới thiệu đồ vật ở gần.
+? Từ nào ăn được?|apple|hat|bag|Apple là quả táo.
+@ 4|In the bedroom|Trong phòng ngủ|home|🐶 🚪 🦆
+~ D d: desk, dog, door, duck
+desk|n|bàn học|📚|This is a desk.|Đây là cái bàn học.
+dog|n|con chó|🐶|This is a dog.|Đây là con chó.
+door|n|cánh cửa|🚪|That's a door.|Kia là cánh cửa.
+duck|n|con vịt|🦆|That's a duck.|Kia là con vịt.
+bed|n+|cái giường|🛏️|This is my bed.|Đây là cái giường của mình.
+% Chỉ vật ở gần và ở xa
+= This is a + đồ vật.
+= That's a + đồ vật.
+- "This" chỉ vật ở gần, "That" chỉ vật ở xa.
++ This is a dog.|Đây là con chó.
++ That's a door.|Kia là cánh cửa.
+* Gần thì dùng This, xa thì dùng That.
+* That's = That is.
+* Chữ D đọc là /d/: đặt đầu lưỡi sau răng trên rồi bật ra.
+? Vật ở xa, em nói: ___ a door.|That's|This|Hi|Vật ở xa dùng "That's".
+? This ___ a desk.|is|am|have|This is a … = Đây là một …
+? Con vật nào kêu "quack quack"?|duck|dog|cat|Duck là con vịt.
+@ 5|At the fish and chip shop|Ở quán cá và khoai tây chiên|kitchen|🍟 🐟 🥛
+~ I i: chips, fish, chicken, milk
+chicken|n|thịt gà|🍗|I like chicken.|Mình thích thịt gà.
+chips|n|khoai tây chiên|🍟|I like chips.|Mình thích khoai tây chiên.
+fish|n|cá|🐟|I like fish.|Mình thích cá.
+milk|n|sữa|🥛|I like milk.|Mình thích sữa.
+like|v|thích|😍|I like fish and chips.|Mình thích cá và khoai tây chiên.
+% Nói món mình thích
+= I like + món ăn / đồ uống.
+- Không thêm "a" trước milk, fish, chicken khi nói về món ăn.
++ I like milk.|Mình thích sữa.
++ I like chips.|Mình thích khoai tây chiên.
+* I like … = Mình thích …
+* Chữ I trong chips, fish, milk đọc ngắn là /ɪ/.
+* "and" nghĩa là "và": fish and chips.
+? I ___ milk.|like|is|a|"I like" nghĩa là "mình thích".
+? Từ nào uống được?|milk|chips|fish|Milk là sữa.
+? I like fish ___ chips.|and|a|my|"and" nghĩa là "và".
+@ 6|In the classroom|Trong lớp học|school|🔔 ✏️ 🖊️
+~ E e: bell, pen, pencil, red
+bell|n|cái chuông|🔔|It's a red bell.|Đó là cái chuông màu đỏ.
+pen|n|bút mực|🖊️|It's a red pen.|Đó là cây bút mực màu đỏ.
+pencil|n|bút chì|✏️|It's a pencil.|Đó là cây bút chì.
+red|a|màu đỏ|🔴|My pencil is red.|Bút chì của mình màu đỏ.
+teacher|n+|thầy giáo, cô giáo|👩‍🏫|This is my teacher.|Đây là cô giáo của mình.
+% Nói màu sắc của đồ vật
+= It's a + màu sắc + đồ vật.
+- Trong tiếng Anh, màu sắc đứng TRƯỚC đồ vật: a red pen.
++ It's a red pen.|Đó là cây bút mực màu đỏ.
++ It's a red bell.|Đó là cái chuông màu đỏ.
+* Màu đứng trước, đồ vật đứng sau: a red pencil.
+* It's = It is.
+* Chữ E trong pen, red, bell đọc là /e/.
+? It's a ___.|red pen|pen red|red a pen|Màu sắc đứng trước đồ vật.
+? ___ a pencil.|It's|I|Bye|It's a … = Đó là một …
+? Red là màu gì?|màu đỏ|màu xanh|màu vàng|Red nghĩa là màu đỏ.
+@ 7|In the garden|Trong vườn|farm|🌷 👧 🐐
+~ G g: garden, gate, girl, goat
+garden|n|khu vườn|🌷|There's a garden.|Có một khu vườn.
+gate|n|cái cổng|🚧|There's a gate.|Có một cái cổng.
+girl|n|bạn gái, cô bé|👧|There's a girl.|Có một bạn gái.
+goat|n|con dê|🐐|There's a goat in the garden.|Có một con dê trong vườn.
+flower|n+|bông hoa|🌸|I like the flower.|Mình thích bông hoa.
+% Nói có cái gì ở đó
+= There's a + đồ vật / con vật / người.
+- "There's" = "There is", nghĩa là "có".
++ There's a goat.|Có một con dê.
++ There's a girl.|Có một bạn gái.
+* There's a … = Có một …
+* Khác nhau: "I have a cat" (mình có mèo) và "There's a cat" (ở đó có một con mèo).
+* Chữ G trong garden, goat đọc là /ɡ/.
+? ___ a goat.|There's|I|This|"There's a" nghĩa là "có một".
+? There's a girl ___ the garden.|in|a|is|"in the garden" nghĩa là "trong vườn".
+? Từ nào là người?|girl|gate|goat|Girl là bạn gái.
+@ 8|In the park|Trong công viên|park|🐴 ✋ 💇
+~ H h: hair, hand, head, horse
+hair|n|tóc|💇‍♀️|Touch your hair.|Hãy chạm vào tóc của bạn.
+hand|n|bàn tay|✋|Touch your hand.|Hãy chạm vào tay của bạn.
+head|n|cái đầu|🧒|Touch your head.|Hãy chạm vào đầu của bạn.
+horse|n|con ngựa|🐴|There's a horse.|Có một con ngựa.
+touch|v|chạm vào|👆|Touch your nose.|Hãy chạm vào mũi của bạn.
+% Yêu cầu bạn làm theo
+= Touch your + bộ phận cơ thể.
+- "your" nghĩa là "của bạn". Câu bắt đầu ngay bằng hành động.
++ Touch your head.|Hãy chạm vào đầu của bạn.
++ Touch your hair.|Hãy chạm vào tóc của bạn.
+* my = của mình, your = của bạn.
+* Chữ H đọc là /h/: thở nhẹ hơi ra.
+* Chơi trò "Touch your…" cùng bố mẹ để nhớ từ.
+? Touch ___ head.|your|you|is|"your" nghĩa là "của bạn".
+? ___ your hand.|Touch|There's|Hi|Touch = chạm vào.
+? Từ nào là con vật?|horse|hand|head|Horse là con ngựa.
+@ 9|In the shop|Trong cửa hàng|city|⏰ 🔒 🪣
+~ O o: clocks, locks, mops, pots
+clock|n|đồng hồ treo tường|🕒|I can see two clocks.|Mình nhìn thấy hai cái đồng hồ.
+lock|n|ổ khoá|🔒|There are three locks.|Có ba ổ khoá.
+mop|n|cây lau nhà|🧹|How many mops?|Có bao nhiêu cây lau nhà?
+pot|n|cái nồi|🍲|There are four pots.|Có bốn cái nồi.
+shop|n+|cửa hàng|🏬|This is a shop.|Đây là một cửa hàng.
+% Hỏi số lượng
+= How many + đồ vật thêm S?
+= Số đếm. (Two. / Three.)
+- Có từ hai đồ vật trở lên thì thêm "s": one clock, two clocks.
++ How many clocks? - Two.|Có bao nhiêu cái đồng hồ? - Hai.
++ How many pots? - Four.|Có bao nhiêu cái nồi? - Bốn.
+* How many = bao nhiêu.
+* Nhiều hơn một thì thêm S: clocks, locks, mops, pots.
+* one 1, two 2, three 3, four 4, five 5.
+? How ___ clocks?|many|is|a|"How many" nghĩa là "bao nhiêu".
+? two ___|pots|pot|a pot|Hai cái trở lên thì thêm "s".
+? Đồ vật nào cho em biết giờ?|clock|mop|lock|Clock là đồng hồ.
+@ 10|At the zoo|Ở sở thú|forest|🐒 🥭 🐭
+~ M m: mango, monkey, mother, mouse
+mango|n|quả xoài|🥭|That's a mango.|Kia là quả xoài.
+monkey|n|con khỉ|🐒|That's a monkey.|Kia là con khỉ.
+mother|n|mẹ|👩|That's my mother.|Kia là mẹ của mình.
+mouse|n|con chuột|🐭|That's a mouse.|Kia là con chuột.
+zoo|n+|sở thú|🦁|I like the zoo.|Mình thích sở thú.
+% Chỉ người và vật ở xa
+= That's a + con vật / đồ vật.
+= That's my + người thân.
++ That's a monkey.|Kia là con khỉ.
++ That's my mother.|Kia là mẹ của mình.
+* That's = Kia là.
+* Nói về mẹ của mình thì dùng my: my mother.
+* Chữ M đọc là /m/: ngậm môi lại, hơi đi ra mũi.
+? That's ___ mother.|my|a|I|Mẹ của mình = my mother.
+? ___ a monkey.|That's|I|How|That's a … = Kia là một …
+? Con khỉ thích ăn quả nào?|mango|pot|desk|Mango là quả xoài.
+@ 11|At the bus stop|Ở trạm xe buýt|road|🚌 🏃 🌞
+~ U u: bus, run, sun, truck
+bus|n|xe buýt|🚌|She's on the bus.|Bạn ấy ở trên xe buýt.
+run|v|chạy|🏃|She's running.|Bạn ấy đang chạy.
+sun|n|mặt trời|☀️|Look at the sun.|Hãy nhìn mặt trời kìa.
+truck|n|xe tải|🚚|That's a truck.|Kia là chiếc xe tải.
+stop|n+|trạm dừng, dừng lại|🛑|This is a bus stop.|Đây là trạm xe buýt.
+% Nói bạn ấy đang làm gì
+= She's / He's + hành động thêm ING.
+- "She" dùng cho bạn gái, "He" dùng cho bạn trai.
++ She's running.|Bạn ấy (gái) đang chạy.
++ He's running.|Bạn ấy (trai) đang chạy.
+* Việc đang làm thì thêm -ing: run → running.
+* She = bạn gái, cô ấy. He = bạn trai, anh ấy.
+* Chữ U trong bus, sun, run đọc là /ʌ/.
+? She's ___.|running|run|a run|Việc đang làm thêm -ing.
+? Nam là bạn trai. ___ running.|He's|She's|I|Bạn trai dùng "He's".
+? Xe nào chở được nhiều người?|bus|bike|truck|Bus là xe buýt.
+@ 12|At the lake|Bên hồ|mountain|🍃 🍋 🏞️
+~ L l: lake, leaf, lemon
+lake|n|cái hồ|🏞️|Look at the lake.|Hãy nhìn cái hồ kìa.
+leaf|n|chiếc lá|🍃|Look at the leaf.|Hãy nhìn chiếc lá kìa.
+lemon|n|quả chanh vàng|🍋|Look at the lemons.|Hãy nhìn những quả chanh kìa.
+look|v|nhìn|👀|Look at the duck.|Hãy nhìn con vịt kìa.
+tree|n+|cái cây|🌳|There's a tree.|Có một cái cây.
+% Bảo bạn nhìn cái gì đó
+= Look at the + đồ vật / con vật.
+- Sau "look" luôn có "at" trước vật được nhìn.
++ Look at the lake.|Hãy nhìn cái hồ kìa.
++ Look at the leaf.|Hãy nhìn chiếc lá kìa.
+* Look at … = Hãy nhìn …
+* Đừng quên "at" sau look.
+* Chữ L đọc là /l/: đầu lưỡi chạm sau răng trên.
+? Look ___ the lake.|at|a|is|Look luôn đi với at.
+? ___ at the leaf.|Look|Like|Have|Look at = nhìn.
+? Quả nào có vị chua?|lemon|leaf|lake|Lemon là quả chanh.
+@ 13|In the school canteen|Trong căng tin trường|kitchen|🍌 🍜 🥜
+~ N n: banana, noodles, nuts
+banana|n|quả chuối|🍌|She's having a banana.|Bạn ấy đang ăn chuối.
+noodles|n|mì, phở|🍜|He's having noodles.|Bạn ấy đang ăn mì.
+nuts|n|các loại hạt|🥜|He's having nuts.|Bạn ấy đang ăn hạt.
+canteen|n+|căng tin|🍱|I'm in the canteen.|Mình đang ở căng tin.
+water|n+|nước|💧|I like water.|Mình thích nước.
+% Nói bạn ấy đang ăn gì
+= He's / She's having + món ăn.
+- "having" ở đây nghĩa là "đang ăn, đang uống".
++ He's having noodles.|Bạn ấy (trai) đang ăn mì.
++ She's having a banana.|Bạn ấy (gái) đang ăn chuối.
+* have → having (bỏ chữ e rồi thêm -ing).
+* noodles và nuts luôn có "s" ở cuối.
+* Chữ N đọc là /n/, hơi đi ra mũi.
+? He's ___ noodles.|having|have|like|Đang ăn = having.
+? Lan là bạn gái. ___ having nuts.|She's|He's|It's|Bạn gái dùng "She's".
+? Quả nào màu vàng?|banana|nuts|noodles|Banana là quả chuối.
+@ 14|In the toy shop|Trong cửa hàng đồ chơi|party|🧸 🐯 🐢
+~ T t: teddy bear, tiger, top, turtle
+teddy bear|n|gấu bông|🧸|I can see a teddy bear.|Mình nhìn thấy một chú gấu bông.
+tiger|n|con hổ|🐯|I can see a tiger.|Mình nhìn thấy một con hổ.
+top|n|con quay|🪀|I can see a top.|Mình nhìn thấy một con quay.
+turtle|n|con rùa|🐢|I can see a turtle.|Mình nhìn thấy một con rùa.
+toy|n+|đồ chơi|🎁|This is my toy.|Đây là đồ chơi của mình.
+% Nói mình nhìn thấy gì
+= I can see a + đồ vật / con vật.
++ I can see a tiger.|Mình nhìn thấy một con hổ.
++ I can see a teddy bear.|Mình nhìn thấy một chú gấu bông.
+* I can see … = Mình nhìn thấy …
+* "can" nghĩa là "có thể".
+* Chữ T đọc là /t/: bật hơi mạnh ở đầu lưỡi.
+? I can ___ a tiger.|see|sea|is|see = nhìn thấy.
+? I ___ see a top.|can|a|am|can = có thể.
+? Con vật nào đi chậm?|turtle|tiger|horse|Turtle là con rùa.
+@ 15|At the football match|Ở trận bóng đá|sport|⚽ 🦶 👨
+~ F f: face, father, foot, football
+face|n|khuôn mặt|🙂|Point to your face.|Hãy chỉ vào mặt của bạn.
+father|n|bố|👨|Point to my father.|Hãy chỉ vào bố của mình.
+foot|n|bàn chân|🦶|Point to your foot.|Hãy chỉ vào bàn chân của bạn.
+football|n|bóng đá|⚽|I like football.|Mình thích bóng đá.
+point|v|chỉ tay vào|👉|Point to the ball.|Hãy chỉ vào quả bóng.
+% Bảo bạn chỉ vào thứ gì đó
+= Point to your + bộ phận cơ thể.
+= Point to the + đồ vật.
+- Sau "point" luôn có "to".
++ Point to your face.|Hãy chỉ vào mặt của bạn.
++ Point to the ball.|Hãy chỉ vào quả bóng.
+* Point to = chỉ vào, Look at = nhìn, Touch = chạm.
+* Một bàn chân là foot, hai bàn chân là feet.
+* Chữ F đọc là /f/: răng trên chạm nhẹ môi dưới.
+? Point ___ your foot.|to|at a|is|Point đi với to.
+? ___ to the ball.|Point|Look|Like|Point to = chỉ vào.
+? Môn thể thao nào dùng chân đá bóng?|football|top|bike|Football là bóng đá.
+@ 16|At home|Ở nhà|home|🏠 🪟 💧
+~ W w: wash, water, window
+wash|v|rửa|🧼|I wash my hands.|Mình rửa tay.
+water|n|nước|💧|I can see water.|Mình nhìn thấy nước.
+window|n|cửa sổ|🪟|How many windows can you see?|Bạn nhìn thấy bao nhiêu cửa sổ?
+home|n+|nhà, tổ ấm|🏠|I'm at home.|Mình đang ở nhà.
+family|n+|gia đình|👨‍👩‍👧|This is my family.|Đây là gia đình mình.
+% Hỏi bạn nhìn thấy bao nhiêu
+= How many + đồ vật thêm S + can you see?
+= I can see + số.
++ How many windows can you see?|Bạn nhìn thấy bao nhiêu cửa sổ?
++ I can see six.|Mình nhìn thấy sáu cái.
+* six 6, seven 7, eight 8, nine 9, ten 10.
+* Sau "How many" đồ vật luôn thêm S.
+* Chữ W đọc là /w/: tròn môi như sắp huýt sáo.
+? How many windows ___ you see?|can|is|a|Câu hỏi: can you see?
+? How many ___ can you see?|windows|window|a window|Sau How many thêm "s".
+? Em làm gì trước khi ăn?|wash my hands|touch the dog|run|Wash my hands = rửa tay.

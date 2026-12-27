@@ -1,0 +1,340 @@
+@ 1|Family life|Đời sống gia đình|home|👨‍👩‍👧‍👦 🧹 🍳
+~ /br/: bread, brother | /kr/: cream, crash | /tr/: track, tree
+benefit|n|lợi ích|🎁|Sharing housework has many benefits.|Chia sẻ việc nhà có nhiều lợi ích.
+bond|n|sự gắn kết|🔗|Doing chores together strengthens family bonds.|Làm việc nhà cùng nhau thắt chặt tình cảm gia đình.
+breadwinner|n|trụ cột kinh tế gia đình|💼|Her mother is the breadwinner of the family.|Mẹ bạn ấy là trụ cột kinh tế trong nhà.
+character|n|tính cách|🧠|Housework builds children's character.|Việc nhà rèn tính cách cho trẻ.
+gratitude|n|lòng biết ơn|🙏|We should show gratitude to our parents.|Chúng ta nên thể hiện lòng biết ơn với bố mẹ.
+grocery|n|hàng tạp hoá, thực phẩm|🛒|Dad shops for groceries on Sundays.|Bố đi mua thực phẩm vào Chủ nhật.
+heavy lifting|n|việc mang vác nặng|🏋️|My brother does the heavy lifting.|Anh mình làm việc mang vác nặng.
+homemaker|n|người nội trợ|🏠|My grandmother was a homemaker.|Bà mình từng là người nội trợ.
+household chore|n|việc nhà|🧹|We divide household chores equally.|Nhà mình chia đều việc nhà.
+laundry|n|quần áo cần giặt, việc giặt giũ|🧺|I do the laundry twice a week.|Mình giặt quần áo hai lần một tuần.
+responsibility|n|trách nhiệm|✅|Taking care of children is a shared responsibility.|Chăm sóc con cái là trách nhiệm chung.
+routine|n|nếp sinh hoạt|📆|Family routines bring people closer.|Nếp sinh hoạt gia đình giúp mọi người gần nhau hơn.
+support|v|hỗ trợ, ủng hộ|🤝|Family members should support one another.|Các thành viên nên hỗ trợ lẫn nhau.
+value|n|giá trị|💎|Parents teach their children family values.|Bố mẹ dạy con các giá trị gia đình.
+% Hiện tại đơn và hiện tại tiếp diễn
+= Hiện tại đơn: thói quen, sự thật, lịch trình (always, usually, every day)
+= Hiện tại tiếp diễn: việc đang xảy ra lúc nói (now, at the moment)
+- Động từ trạng thái (like, love, need, want, know, agree) thường không chia tiếp diễn.
++ Mum usually cooks dinner, but today Dad is cooking.|Mẹ thường nấu bữa tối nhưng hôm nay bố đang nấu.
+* do + chores / the laundry / the washing-up; put out the rubbish; lay the table.
+* be responsible for = take responsibility for + V-ing.
+* divide / split the housework = chia việc nhà.
+? My father ___ the washing-up every evening.|does|is doing|do|did|every evening: thói quen.
+? Be quiet! The baby ___.|is sleeping|sleeps|sleep|slept|Đang xảy ra lúc nói.
+? I ___ that sharing housework is important.|think|am thinking|thinks|thinking|think (cho rằng) là động từ trạng thái.
+? She can't come to the phone now. She ___ out the rubbish.|is putting|puts|put|has put|now → tiếp diễn.
+? Who ___ responsibility for the cooking in your family?|takes|makes|does|gets|take responsibility for.
+? The person who earns money for the family is the ___.|breadwinner|homemaker|housekeeper|gardener|breadwinner = trụ cột kinh tế.
+@ 2|Humans and the environment|Con người và môi trường|forest|🌍 ♻️ 🌱
+~ /kl/: clean, club | /pl/: play, plastic | /ɡr/: green, grow | /pr/: protect, problem
+adopt|v|áp dụng, theo (lối sống)|🌿|More people are adopting a green lifestyle.|Ngày càng nhiều người theo lối sống xanh.
+appliance|n|thiết bị gia dụng|🔌|Turn off appliances when not in use.|Tắt thiết bị khi không dùng.
+awareness|n|nhận thức|💡|The club raises awareness of green living.|Câu lạc bộ nâng cao nhận thức sống xanh.
+carbon footprint|n|dấu chân các-bon|👣|Eating local food cuts your carbon footprint.|Ăn thực phẩm địa phương giảm dấu chân các-bon.
+chemical|n|hoá chất|⚗️|Avoid products with harmful chemicals.|Tránh sản phẩm có hoá chất độc hại.
+eco-friendly|a|thân thiện với môi trường|♻️|Use eco-friendly products.|Hãy dùng sản phẩm thân thiện môi trường.
+emission|n|khí thải, sự phát thải|💨|We need to reduce carbon emissions.|Chúng ta cần giảm phát thải các-bon.
+energy-efficient|a|tiết kiệm năng lượng|🔋|They bought an energy-efficient fridge.|Họ mua tủ lạnh tiết kiệm điện.
+human activity|n|hoạt động của con người|🏭|Human activities harm the environment.|Hoạt động của con người gây hại môi trường.
+litter|n|rác vứt bừa bãi|🚯|Volunteers picked up litter in the park.|Tình nguyện viên nhặt rác trong công viên.
+natural resource|n|tài nguyên thiên nhiên|⛰️|Water is a precious natural resource.|Nước là tài nguyên quý giá.
+organic|a|hữu cơ|🥬|We buy organic vegetables.|Nhà mình mua rau hữu cơ.
+raw material|n|nguyên liệu thô|🪵|Recycling saves raw materials.|Tái chế giúp tiết kiệm nguyên liệu thô.
+sustainable|a|bền vững|🌳|We should choose a sustainable lifestyle.|Chúng ta nên chọn lối sống bền vững.
+% Tương lai với will và be going to
+= will + V: quyết định ngay lúc nói, dự đoán không có bằng chứng, lời hứa
+= am / is / are going to + V: kế hoạch đã định, dự đoán có bằng chứng
++ Look at those clouds. It's going to rain.|Nhìn mây kìa. Trời sắp mưa.
++ I'm thirsty. I'll get some water.|Khát quá. Mình sẽ đi lấy nước.
+% Câu bị động (Passive voice)
+= S + be + V3/ed (+ by + O)
+- Hiện tại đơn: am / is / are + V3 · Quá khứ đơn: was / were + V3 · Tương lai: will be + V3 · Hoàn thành: have / has been + V3.
++ Trees are planted every spring.|Cây được trồng mỗi mùa xuân.
+* Bỏ "by people / by them / by someone" khi không cần thiết.
+* Nơi chốn đứng trước by, thời gian đứng sau by.
+* raise awareness = nâng cao nhận thức.
+? A lot of trees ___ in our school last year.|were planted|planted|are planted|was planted|last year, bị động, số nhiều.
+? "The phone is ringing." - "I ___ it."|'ll answer|'m going to answer|answer|am answering|Quyết định ngay lúc nói: will.
+? We have bought the tickets. We ___ visit an eco-village.|are going to|will|shall|would|Kế hoạch đã định: be going to.
+? Plastic bags ___ in this supermarket any more.|aren't used|don't use|isn't used|not used|Bị động hiện tại đơn, số nhiều.
+? The park ___ up by students next Sunday.|will be cleaned|will clean|is cleaning|cleaned|Bị động tương lai.
+? The campaign aims to ___ awareness of climate change.|raise|rise|grow|lift up|raise awareness.
+@ 3|Music|Âm nhạc|stage|🎤 🎸 🏆
+~ Trọng âm từ hai âm tiết: danh từ, tính từ thường nhấn âm 1 (SINGer, FAmous); động từ thường nhấn âm 2 (perFORM, deCIDE)
+audience|n|khán giả|👏|The audience sang along with the band.|Khán giả hát theo ban nhạc.
+award|n|giải thưởng|🏆|She has won many music awards.|Cô ấy đã giành nhiều giải thưởng âm nhạc.
+bamboo clapper|n|phách tre|🎋|Bamboo clappers are used in folk music.|Phách tre được dùng trong nhạc dân gian.
+competition|n|cuộc thi|🥇|He won first prize in the singing competition.|Anh ấy giành giải nhất cuộc thi hát.
+concert|n|buổi hoà nhạc|🎶|The concert will take place outdoors.|Buổi hoà nhạc sẽ diễn ra ngoài trời.
+decoration|n|đồ trang trí|🎊|The stage decorations were beautiful.|Trang trí sân khấu rất đẹp.
+delay|v|trì hoãn|⏳|The show was delayed because of the rain.|Buổi diễn bị hoãn vì mưa.
+eliminate|v|loại (khỏi cuộc thi)|❌|Two singers were eliminated last night.|Hai ca sĩ bị loại tối qua.
+judge|n|giám khảo|🧑‍⚖️|The judges praised her voice.|Giám khảo khen giọng hát của cô ấy.
+live|r|trực tiếp|🔴|The final was broadcast live.|Đêm chung kết được phát trực tiếp.
+performance|n|màn trình diễn|🎭|Their performance was impressive.|Màn trình diễn của họ rất ấn tượng.
+single|n|đĩa đơn|💿|Her latest single is a big hit.|Đĩa đơn mới nhất của cô ấy rất thành công.
+talented|a|tài năng|🌟|He is a talented musician.|Anh ấy là nhạc sĩ tài năng.
+upload|v|tải lên|📤|She uploaded her song to the Internet.|Cô ấy tải bài hát lên mạng.
+% Câu ghép (Compound sentences)
+= Mệnh đề 1, + and / but / or / so + mệnh đề 2
++ I wanted to buy a ticket, but they were sold out.|Mình muốn mua vé nhưng đã hết.
+% To V và V nguyên mẫu không to
+= to V: sau want, decide, plan, agree, hope, expect, ask / tell / want + O
+= V (không to): sau make / let + O, had better, động từ khuyết thiếu
+- help + O + (to) V. Bị động của make: be made to V.
++ My parents let me go to the concert.|Bố mẹ cho mình đi xem hoà nhạc.
++ The film made her cry.|Bộ phim khiến cô ấy khóc.
+* let / make + O + V (không to); ask / want + O + to V.
+* see / hear + O + V (toàn bộ việc) hoặc V-ing (đang diễn ra).
+* Trước and / but / or / so nối hai mệnh đề có dấu phẩy.
+? The teacher let us ___ music during the break.|listen to|to listen to|listening to|listened to|let + O + V.
+? She decided ___ part in the talent show.|to take|take|taking|took|decide + to V.
+? The sad song made everyone ___.|cry|to cry|crying|cried|make + O + V.
+? He practised hard, ___ he didn't win the prize.|but|so|or|and so|Hai ý trái ngược.
+? They asked the band ___ another song.|to play|play|playing|played|ask + O + to V.
+? People who watch a show are the ___.|audience|judges|singers|awards|audience = khán giả.
+@ 4|For a better community|Vì một cộng đồng tốt đẹp hơn|park|🤝 💝 📦
+~ Trọng âm từ hai âm tiết cùng cách viết: danh từ nhấn âm 1 (REcord, PREsent), động từ nhấn âm 2 (reCORD, preSENT)
+access|n|sự tiếp cận|🔓|Poor children need access to education.|Trẻ em nghèo cần được tiếp cận giáo dục.
+announcement|n|thông báo|📢|I read an announcement about volunteer jobs.|Mình đọc thông báo về việc tình nguyện.
+boost|v|thúc đẩy, tăng|📈|Volunteering boosts your confidence.|Tình nguyện giúp tăng sự tự tin.
+cheerful|a|vui vẻ|😄|The volunteers were cheerful all day.|Các tình nguyện viên vui vẻ suốt ngày.
+community service|n|phục vụ cộng đồng|🏘️|He does community service every summer.|Hè nào anh ấy cũng phục vụ cộng đồng.
+confidence|n|sự tự tin|💪|She has gained confidence in speaking.|Cô ấy tự tin hơn khi nói.
+deliver|v|giao, phân phát|🚚|We delivered food to people in need.|Chúng mình phát thức ăn cho người cần giúp.
+donation|n|sự quyên góp|💰|The centre received many donations.|Trung tâm nhận được nhiều khoản quyên góp.
+generous|a|hào phóng|🎁|Local people are very generous.|Người dân địa phương rất hào phóng.
+involved in|ph|tham gia vào|🙋|Many students are involved in the project.|Nhiều học sinh tham gia dự án.
+life-saving|a|cứu sống, cứu người|🛟|They learnt life-saving skills.|Họ học kĩ năng cứu người.
+orphan|n|trẻ mồ côi|🧒|The house is home to twenty orphans.|Ngôi nhà là mái ấm của hai mươi trẻ mồ côi.
+remote|a|xa xôi, hẻo lánh|🏔️|They teach children in remote areas.|Họ dạy trẻ em ở vùng xa xôi.
+various|a|đa dạng|🎨|There are various ways to help.|Có nhiều cách để giúp đỡ.
+% Quá khứ đơn và quá khứ tiếp diễn với when / while
+= S + was / were + V-ing + when + S + V2/ed (đang làm thì việc khác xen vào)
+= While + S + was / were + V-ing, S + V2/ed
+= While + quá khứ tiếp diễn, quá khứ tiếp diễn (hai việc song song)
++ I was walking home when I saw an old man in need of help.|Mình đang đi bộ về thì thấy một cụ già cần giúp.
++ While we were cleaning the street, it started to rain.|Khi chúng mình đang dọn đường thì trời đổ mưa.
+* Việc dài → tiếp diễn; việc ngắn xen vào → quá khứ đơn.
+* Các việc nối tiếp nhau → đều dùng quá khứ đơn.
+* Đuôi -ful (có): careful, cheerful; -less (không có): careless, hopeless.
+? While I ___ for the bus, I met an old friend.|was waiting|waited|am waiting|wait|Việc đang diễn ra.
+? They were packing gifts when the lights ___ out.|went|were going|go|gone|Việc xen vào.
+? He opened the door, ___ in and sat down.|walked|was walking|walks|walking|Chuỗi việc nối tiếp: quá khứ đơn.
+? What ___ you doing when I called last night?|were|did|was|are|Quá khứ tiếp diễn với you.
+? She is a ___ driver. She never pays attention to the road.|careless|careful|caring|carefully|careless = bất cẩn.
+? Students are involved ___ many volunteer activities.|in|on|at|for|involved in.
+@ 5|Inventions|Phát minh|tech|💡 🖨️ 🤖
+~ Trọng âm từ ba âm tiết: DIgital, VAluable nhấn âm 1; imAgine, comPUter, disCOver nhấn âm 2
+apply|v|áp dụng|🛠️|AI is applied in many fields.|AI được áp dụng trong nhiều lĩnh vực.
+artificial intelligence|n|trí tuệ nhân tạo|🤖|Artificial intelligence can recognise faces.|Trí tuệ nhân tạo có thể nhận diện khuôn mặt.
+button|n|nút bấm|🔘|Press this button to start the machine.|Nhấn nút này để khởi động máy.
+communicate|v|giao tiếp|💬|We use smartphones to communicate.|Chúng ta dùng điện thoại thông minh để giao tiếp.
+computer science|n|khoa học máy tính|👨‍💻|She wants to study computer science.|Cô ấy muốn học khoa học máy tính.
+device|n|thiết bị|📱|This device can store thousands of photos.|Thiết bị này lưu được hàng nghìn ảnh.
+display|v|hiển thị|🖥️|The screen displays the time and date.|Màn hình hiển thị ngày giờ.
+driverless|a|không người lái|🚘|Driverless cars are being tested.|Xe không người lái đang được thử nghiệm.
+experiment|n|thí nghiệm|🧪|The experiment was a success.|Thí nghiệm đã thành công.
+hardware|n|phần cứng|🔩|We need to buy new hardware.|Chúng tôi cần mua phần cứng mới.
+laboratory|n|phòng thí nghiệm|🥼|Penicillin was discovered in a laboratory.|Penicillin được phát hiện trong phòng thí nghiệm.
+software|n|phần mềm|💾|This software helps learners practise pronunciation.|Phần mềm này giúp người học luyện phát âm.
+store|v|lưu trữ|🗃️|You can store files online.|Bạn có thể lưu tệp trực tuyến.
+valuable|a|có giá trị|💎|The computer is a valuable invention.|Máy tính là phát minh có giá trị.
+% Hiện tại hoàn thành (Present perfect)
+= S + have / has (not) + V3/ed
+- Việc bắt đầu trong quá khứ kéo dài đến hiện tại, hoặc kết quả còn ở hiện tại: since, for, just, already, yet, so far.
++ Scientists have invented many useful devices.|Các nhà khoa học đã phát minh nhiều thiết bị hữu ích.
+% Danh động từ và to V
+= V-ing làm chủ ngữ, tân ngữ, sau giới từ: be used for + V-ing
+= to V chỉ mục đích: be used to + V
++ Computers are used for storing data. = Computers are used to store data.|Máy tính được dùng để lưu dữ liệu.
+* used for + V-ing = used to + V (được dùng để); used to + V (đã từng) – phân biệt theo ngữ cảnh.
+* since + mốc, for + khoảng.
+* stop + V-ing (ngừng hẳn), stop to V (dừng để làm gì); remember / forget tương tự.
+? This app is used for ___ new words.|learning|learn|to learn|learned|used for + V-ing.
+? She ___ this laptop for five years.|has had|had|has|is having|for + khoảng, vẫn còn đến nay.
+? ___ apps is his favourite activity.|Creating|Create|Created|Creates|V-ing làm chủ ngữ.
+? The company has ___ invented a new robot.|just|yet|ago|since|just đứng giữa have và V3.
+? I turned on the computer ___ my email.|to check|checking|check|for check|to V chỉ mục đích.
+? Programs used by a computer are called ___.|software|hardware|button|laboratory|software = phần mềm.
+@ 6|Gender equality|Bình đẳng giới|city|⚖️ 👩‍✈️ 👨‍🍳
+~ Trọng âm danh từ ba âm tiết: COMpany, SURgery, VIolence nhấn âm 1; emPLOYment, enGAGEment nhấn âm 2
+cosmonaut|n|phi hành gia (Nga)|👩‍🚀|Valentina Tereshkova was the first female cosmonaut.|Valentina Tereshkova là nữ phi hành gia đầu tiên.
+discrimination|n|sự phân biệt đối xử|🚫|We must end gender discrimination.|Chúng ta phải chấm dứt phân biệt giới tính.
+domestic violence|n|bạo lực gia đình|🆘|Victims of domestic violence need support.|Nạn nhân bạo lực gia đình cần được hỗ trợ.
+equal|a|bình đẳng, bằng nhau|🟰|Men and women have equal rights.|Nam và nữ có quyền bình đẳng.
+equality|n|sự bình đẳng|⚖️|Gender equality benefits everyone.|Bình đẳng giới có lợi cho mọi người.
+eyesight|n|thị lực|👓|Pilots need perfect eyesight.|Phi công cần thị lực hoàn hảo.
+firefighter|n|lính cứu hoả|👩‍🚒|Women can be firefighters too.|Phụ nữ cũng có thể là lính cứu hoả.
+kindergarten|n|trường mẫu giáo|🧸|He works as a kindergarten teacher.|Anh ấy là giáo viên mẫu giáo.
+opportunity|n|cơ hội|🚪|Girls should have equal opportunities.|Các bạn gái nên có cơ hội bình đẳng.
+parachute|n|dù (nhảy dù)|🪂|She made over a hundred parachute jumps.|Cô ấy đã nhảy dù hơn một trăm lần.
+pilot|n|phi công|👩‍✈️|My aunt is a pilot.|Dì mình là phi công.
+skillful|a|khéo léo, có tay nghề|🎯|He is a skillful surgeon.|Anh ấy là bác sĩ phẫu thuật lành nghề.
+surgeon|n|bác sĩ phẫu thuật|🧑‍⚕️|The surgeon saved his life.|Bác sĩ phẫu thuật đã cứu sống anh ấy.
+uneducated|a|không được học hành|📕|Uneducated girls have fewer job choices.|Các bạn gái không được học có ít lựa chọn việc làm.
+% Bị động với động từ khuyết thiếu
+= S + can / could / may / might / must / should / will + be + V3/ed (+ by O)
++ Boys and girls should be given equal chances.|Nam và nữ nên được trao cơ hội như nhau.
++ This problem can be solved.|Vấn đề này có thể được giải quyết.
+* Sau động từ khuyết thiếu luôn là "be" nguyên mẫu + V3.
+* Phủ định: mustn't be + V3 (không được bị …).
+* treat sb equally; be treated equally = được đối xử bình đẳng.
+? Women ___ the same pay as men for the same job.|should be given|should give|should be giving|should given|Bị động với should.
+? Domestic violence ___ in any form.|mustn't be accepted|mustn't accept|must be accept|mustn't accepted|must not + be + V3.
+? This job can ___ by both men and women.|be done|do|done|be doing|can be + V3.
+? Girls may ___ to leave school early in some places.|be forced|force|forced|be forcing|may be + V3.
+? More schools ___ built in remote areas next year.|will be|will|are|be|will be + V3.
+? Everyone deserves equal ___ to get a job.|opportunities|discrimination|violence|eyesight|equal opportunities = cơ hội bình đẳng.
+@ 7|Viet Nam and international organisations|Việt Nam và các tổ chức quốc tế|city|🌐 🤝 🕊️
+~ Trọng âm từ trên ba âm tiết: ecoNOmic, eduCAtion, comMUnity, organiSAtion, interNAtional
+aim|v|nhằm mục đích|🎯|The project aims to reduce poverty.|Dự án nhằm giảm nghèo.
+commit|v|cam kết|🤞|Viet Nam is committed to protecting peace.|Việt Nam cam kết bảo vệ hoà bình.
+competitive|a|có tính cạnh tranh|🏁|The world market is very competitive.|Thị trường thế giới rất cạnh tranh.
+economic|a|thuộc về kinh tế|📊|The country has seen strong economic growth.|Đất nước có tăng trưởng kinh tế mạnh.
+economy|n|nền kinh tế|💹|Tourism helps the local economy.|Du lịch giúp kinh tế địa phương.
+enter|v|gia nhập, thâm nhập|🚪|Vietnamese goods have entered new markets.|Hàng Việt đã thâm nhập thị trường mới.
+essential|a|thiết yếu|❗|Clean water is essential for life.|Nước sạch thiết yếu cho cuộc sống.
+expert|n|chuyên gia|👨‍🔬|Foreign experts trained local staff.|Chuyên gia nước ngoài đào tạo nhân viên địa phương.
+invest|v|đầu tư|💵|Many companies invest in Viet Nam.|Nhiều công ty đầu tư vào Việt Nam.
+peacekeeping|n|gìn giữ hoà bình|🕊️|Vietnamese officers join UN peacekeeping activities.|Sĩ quan Việt Nam tham gia gìn giữ hoà bình của LHQ.
+poverty|n|sự nghèo đói|🏚️|Education can help end poverty.|Giáo dục có thể giúp xoá nghèo.
+promote|v|thúc đẩy|📣|The organisation promotes trade.|Tổ chức thúc đẩy thương mại.
+regional|a|thuộc khu vực|🗺️|ASEAN is a regional organisation.|ASEAN là tổ chức khu vực.
+welcome|v|đón chào|👋|Viet Nam welcomes millions of tourists every year.|Việt Nam đón hàng triệu du khách mỗi năm.
+% So sánh hơn và so sánh nhất của tính từ
+= Hơn: adj-er / more + adj + than
+= Nhất: the + adj-est / the most + adj
+- Một số tính từ hai âm tiết dùng được cả hai: clever, quiet, narrow, simple, polite.
++ Viet Nam has become more active in the region.|Việt Nam trở nên tích cực hơn trong khu vực.
++ It is one of the most popular destinations in Asia.|Đó là một trong những điểm đến được ưa thích nhất châu Á.
+* one of the + so sánh nhất + danh từ SỐ NHIỀU.
+* economic (thuộc kinh tế) khác economical (tiết kiệm).
+* aim to V; be committed to + V-ing.
+? This year's programme is ___ than last year's.|more effective|effectiver|most effective|effective|Tính từ dài + than.
+? The UN is ___ international organisation in the world.|the largest|larger|the most large|largest than|So sánh nhất của large.
+? It is one of the most important ___ of the year.|events|event|an event|the event|one of the + so sánh nhất + N số nhiều.
+? The situation is ___ than we expected.|worse|bad|badder|worst|bad → worse.
+? The project ___ to help poor farmers.|aims|commits|invests|enters|aim to V = nhằm.
+? Viet Nam is a member of many ___ organisations.|international|internationally|nation|economy|Tính từ đứng trước danh từ.
+@ 8|New ways to learn|Những cách học mới|school|💻 🎧 👩‍💻
+~ Trọng âm câu: nhấn từ mang nội dung (danh từ, động từ chính, tính từ, trạng từ, từ để hỏi)
+blended learning|n|học kết hợp|🔀|Blended learning combines online and face-to-face lessons.|Học kết hợp gồm trực tuyến và trực tiếp.
+communicate|v|giao tiếp|💬|Students can communicate with teachers online.|Học sinh có thể trao đổi với giáo viên trên mạng.
+control|n|sự kiểm soát|🎮|Online learning gives you more control.|Học trực tuyến cho bạn chủ động hơn.
+digital|a|thuộc kĩ thuật số|📲|Digital resources are easy to use.|Tài nguyên số rất dễ dùng.
+distraction|n|sự xao nhãng|📵|Turn off your phone to avoid distractions.|Tắt điện thoại để tránh xao nhãng.
+exchange|v|trao đổi|🔄|We exchange ideas in groups.|Chúng mình trao đổi ý kiến theo nhóm.
+face-to-face|a|trực tiếp|🧑‍🏫|I prefer face-to-face classes.|Mình thích lớp học trực tiếp hơn.
+flow chart|n|sơ đồ quy trình|📊|Draw a flow chart to show the steps.|Vẽ sơ đồ để thể hiện các bước.
+focus|v|tập trung|🎯|It is hard to focus at home.|Ở nhà khó tập trung.
+high-speed|a|tốc độ cao|🚀|You need a high-speed Internet connection.|Bạn cần kết nối mạng tốc độ cao.
+original|a|độc đáo, nguyên bản|💡|She has many original ideas.|Cô ấy có nhiều ý tưởng độc đáo.
+prepare|v|chuẩn bị|📝|Prepare the materials before class.|Chuẩn bị tài liệu trước giờ học.
+real-world|a|thực tế|🌍|Students solve real-world problems.|Học sinh giải quyết vấn đề thực tế.
+strategy|n|chiến lược|♟️|This is a useful learning strategy.|Đây là chiến lược học tập hữu ích.
+% Mệnh đề quan hệ xác định và không xác định
+= Xác định: danh từ + who / which / that / whose + … (không dấu phẩy)
+= Không xác định: danh từ riêng, + who / which / whose + …, (có dấu phẩy, không dùng that)
++ The app that I downloaded is free.|Ứng dụng mình tải về miễn phí.
++ My brother, who is a teacher, uses blended learning.|Anh mình, một giáo viên, dùng phương pháp học kết hợp.
+* Có dấu phẩy thì không dùng that và không bỏ đại từ.
+* whose + danh từ, dùng cho cả người và vật.
+* which cũng có thể thay cho cả một mệnh đề đứng trước (lớp 12 học kĩ).
+? Students ___ take online courses need self-discipline.|who|which|whose|whom|Chỉ người, chủ ngữ.
+? My laptop, ___ I bought last year, is very light.|which|that|who|whose|Có dấu phẩy: which.
+? The girl ___ project won the prize is my classmate.|whose|who|which|that|Sở hữu.
+? Mr Nam, ___ teaches us IT, is very friendly.|who|that|which|whose|Tên riêng, có dấu phẩy.
+? This is the website ___ gives free lessons.|that|who|whose|where|Chỉ vật, chủ ngữ.
+? Learning that combines online and classroom study is ___ learning.|blended|digital|distance|original|blended learning.
+@ 9|Protecting the environment|Bảo vệ môi trường|forest|🌳 🦏 🌡️
+~ Nhịp điệu câu: các âm tiết được nhấn cách nhau đều đặn
+balance|n|sự cân bằng|⚖️|We must keep the balance of nature.|Chúng ta phải giữ cân bằng tự nhiên.
+biodiversity|n|đa dạng sinh học|🦋|Rainforests are rich in biodiversity.|Rừng mưa giàu đa dạng sinh học.
+climate change|n|biến đổi khí hậu|🌡️|Climate change causes extreme weather.|Biến đổi khí hậu gây thời tiết cực đoan.
+consequence|n|hậu quả|➡️|Deforestation has serious consequences.|Phá rừng có hậu quả nghiêm trọng.
+deforestation|n|nạn phá rừng|🪓|Deforestation leads to floods.|Phá rừng dẫn đến lũ lụt.
+ecosystem|n|hệ sinh thái|🌿|Pollution damages the ecosystem.|Ô nhiễm phá hoại hệ sinh thái.
+endangered|a|có nguy cơ tuyệt chủng|🐼|The saola is an endangered animal.|Sao la là loài có nguy cơ tuyệt chủng.
+extreme|a|cực đoan, khắc nghiệt|🥵|We are facing extreme heat.|Chúng ta đang đối mặt nắng nóng cực đoan.
+giant|a|khổng lồ|🐋|Whales are giant sea animals.|Cá voi là động vật biển khổng lồ.
+habitat|n|môi trường sống|🏞️|Tigers are losing their habitat.|Hổ đang mất môi trường sống.
+issue|n|vấn đề|❗|Air pollution is a global issue.|Ô nhiễm không khí là vấn đề toàn cầu.
+practical|a|thiết thực|🛠️|They suggested practical solutions.|Họ đề xuất giải pháp thiết thực.
+upset|v|làm đảo lộn|🌀|Hunting upsets the balance of nature.|Săn bắn làm đảo lộn cân bằng tự nhiên.
+wildlife|n|động vật hoang dã|🦌|The law protects wildlife.|Luật pháp bảo vệ động vật hoang dã.
+% Câu tường thuật (Reported speech)
+= Câu kể: S + said (that) / told + O (that) + S + V lùi thì
+= Câu hỏi: S + asked (+ O) + if / whether / Wh-word + S + V lùi thì
++ "We are planting trees," they said. → They said that they were planting trees.|Họ nói rằng họ đang trồng cây.
++ "Why do people hunt tigers?" → He asked why people hunted tigers.|Anh ấy hỏi tại sao người ta săn hổ.
+* can → could, will → would, must → had to, may → might.
+* here → there, now → then, today → that day, yesterday → the day before, tomorrow → the following day.
+* Không lùi thì với sự thật hiển nhiên.
+? The speaker said that deforestation ___ a serious problem.|was|were|be|being|is → was.
+? "I will join the club." → She said she ___ the club.|would join|will join|joined|joins|will → would.
+? He asked me ___ I recycled plastic at home.|if|that|what|which|Câu hỏi Yes / No.
+? "Where do pandas live?" → The boy asked where ___.|pandas lived|did pandas live|do pandas live|pandas live in|Trật tự S + V, lùi thì.
+? "We visited the park yesterday." → They said they ___ the park the day before.|had visited|visited|have visited|would visit|Quá khứ đơn → quá khứ hoàn thành.
+? The natural home of an animal is its ___.|habitat|balance|issue|climate|habitat = môi trường sống.
+@ 10|Ecotourism|Du lịch sinh thái|mountain|🏕️ 🚣 🌿
+~ Ngữ điệu: câu kể và câu hỏi Wh- đi xuống ↘, câu hỏi Yes / No đi lên ↗
+aware of|ph|nhận thức về|👁️|Tourists should be aware of local customs.|Du khách nên hiểu biết phong tục địa phương.
+brochure|n|tờ quảng cáo|📖|We made a brochure for our eco-tour.|Chúng mình làm tờ giới thiệu tour sinh thái.
+craft|n|nghề thủ công|🧶|Buy local crafts as souvenirs.|Hãy mua đồ thủ công địa phương làm quà.
+crowd|n|đám đông|👥|Crowds of tourists can damage nature.|Đông du khách có thể làm hại thiên nhiên.
+culture|n|văn hoá|🎎|Ecotourism respects local culture.|Du lịch sinh thái tôn trọng văn hoá địa phương.
+ecotourism|n|du lịch sinh thái|🌿|Ecotourism is good for the environment.|Du lịch sinh thái tốt cho môi trường.
+explore|v|khám phá|🧭|We explored the cave with a guide.|Chúng mình khám phá hang cùng hướng dẫn viên.
+floating market|n|chợ nổi|🛶|Cai Rang is a famous floating market.|Cái Răng là chợ nổi nổi tiếng.
+hunt|v|săn bắt|🏹|People must not hunt wild animals.|Không được săn bắt động vật hoang dã.
+impact|n|tác động|💥|Mass tourism has a negative impact on nature.|Du lịch đại trà tác động xấu đến thiên nhiên.
+local|a|thuộc địa phương|🏘️|Local people sell fresh fruit.|Người địa phương bán hoa quả tươi.
+profit|n|lợi nhuận|💰|Part of the profit is used to protect the forest.|Một phần lợi nhuận dùng để bảo vệ rừng.
+trail|n|đường mòn|🥾|Stay on the trail when you hike.|Hãy đi đúng đường mòn khi leo núi.
+waste|n|chất thải, rác thải|🗑️|Take your waste home with you.|Hãy mang rác về nhà.
+% Câu điều kiện loại 1
+= If + S + V(s/es), S + will / can / may + V
+- Điều có thể xảy ra ở hiện tại hoặc tương lai.
++ If we go on an eco-tour, we will learn about nature.|Nếu đi tour sinh thái, chúng ta sẽ học về thiên nhiên.
+% Câu điều kiện loại 2
+= If + S + V2/ed (be → were), S + would / could + V
+- Điều không có thật hoặc khó xảy ra ở hiện tại.
++ If I were you, I would travel by train.|Nếu mình là bạn, mình sẽ đi tàu hoả.
++ If we had more time, we could visit the floating market.|Nếu có nhiều thời gian hơn, chúng ta có thể thăm chợ nổi.
+* Loại 1: có thể xảy ra; loại 2: trái với hiện tại.
+* If I were you: dùng để khuyên.
+* Không dùng will / would trong mệnh đề If.
+? If I ___ rich, I would travel around the world.|were|am|will be|be|Loại 2: were.
+? If tourists ___ litter, the beach will become dirty.|leave|left|will leave|leaving|Loại 1: hiện tại đơn.
+? If they had a car, they ___ to the national park.|would drive|will drive|drove|drive|Loại 2: would + V.
+? I would choose an eco-tour if I ___ you.|were|am|be|will be|If I were you.
+? If it doesn't rain, we ___ the trail.|will explore|would explore|explored|exploring|Loại 1: will + V.
+? Mass tourism can have a negative impact ___ the environment.|on|to|in|at|impact on.
+& gk1|Sharing the housework|In many families, housework is still considered a woman's job. However, studies show that sharing chores brings benefits to every member of the family. When fathers cook or do the laundry, mothers have more time to rest, and parents are less likely to argue. Children also gain a lot. Those who do chores from an early age often become more responsible and get on better with others. Doing housework teaches them to manage their time and to respect other people's work. Furthermore, talking while washing the dishes or folding clothes strengthens family bonds. Parents can begin by giving small tasks: a five-year-old can put toys away, while a teenager can prepare a simple meal. What matters most is not how perfectly the work is done, but that everybody takes part.
+? What is the main idea of the passage?|Sharing housework is good for the whole family.|Housework is a woman's job.|Children should not do chores.|Fathers cook better than mothers.|Toàn bài nêu lợi ích của việc chia sẻ việc nhà.
+? According to the passage, what happens when fathers help with housework?|Parents argue less.|Mothers work more.|Children become lazy.|Families earn more money.|parents are less likely to argue.
+? The word "Those" in the passage refers to ___.|children|parents|chores|fathers|Those who do chores from an early age = children.
+? Which chore is suggested for a five-year-old?|putting toys away|preparing a meal|doing the laundry|washing the dishes|a five-year-old can put toys away.
+? What is most important, according to the writer?|Everybody takes part.|The work is done perfectly.|Children finish first.|Teenagers cook every day.|What matters most is … that everybody takes part.
+& ck1|Young volunteers|Every summer, hundreds of students from cities travel to remote villages as volunteers. They repair schools, teach children computer skills and help farmers in the fields. Minh, a 17-year-old student, joined such a trip to Ky Son last July. While he was teaching a class of ten-year-olds, he noticed that they had only one old computer. When he returned home, he started an online campaign to collect used laptops. In three months, forty-two people donated devices, and his friends who were good at computer science repaired them for free. The laptops have been delivered to three village schools so far. "I thought I was going there to give," Minh said, "but in fact I received much more. I have become more confident, and I have learnt to solve problems."
+? What do volunteers NOT do in the villages?|build hospitals|repair schools|teach computer skills|help farmers|Bài không nhắc đến xây bệnh viện.
+? What problem did Minh notice?|The children had only one old computer.|The school was too small.|There were no teachers.|The village had no Internet.|they had only one old computer.
+? How many people donated devices?|42|10|17|3|forty-two people donated devices.
+? Who repaired the laptops?|Minh's friends|the villagers|a computer company|the teachers|his friends … repaired them for free.
+? What can be inferred from Minh's words?|Volunteering also benefits the volunteers.|He regretted the trip.|He wanted to earn money.|He prefers living in the village.|I received much more → bản thân cũng nhận được nhiều.
+& gk2|Learning in a new way|Three years ago, my school introduced a new way of learning called the flipped classroom. Before each lesson, students watch a short video, which is made by the teacher, and take notes at home. In class, instead of listening to a long lecture, they discuss questions, do experiments or work on projects. Teachers have more time to help students who find the lesson difficult. My classmate Hoa, whose English used to be weak, says the videos are the most useful part because she can pause and watch them again. However, this method has its problems. Not everyone has high-speed Internet at home, and some students forget to prepare for the lesson. To solve these problems, the school library now stays open until 7 p.m., and students can use its computers free of charge.
+? In a flipped classroom, what do students do before class?|watch a video and take notes|do experiments|discuss questions|listen to a lecture|watch a short video … and take notes at home.
+? Why does Hoa like the videos?|She can pause and watch them again.|They are funny.|They are in Vietnamese.|She made them herself.|she can pause and watch them again.
+? What is one problem of this method?|Some students don't have fast Internet.|Teachers have less time.|The videos are too long.|The library is closed.|Not everyone has high-speed Internet at home.
+? The word "its" in the last sentence refers to ___.|the school library|the method|the video|the Internet|computers của thư viện.
+? What has the school done to help?|kept the library open until 7 p.m.|given students laptops|stopped using videos|made lessons shorter|the school library now stays open until 7 p.m.
+& ck2|Tourism that protects the forest|Pu Mat National Park in Nghe An is home to many rare plants and endangered animals. In the past, some villagers near the park hunted animals and cut down trees to earn a living. The situation began to change when ecotourism was introduced. Local people were trained to work as guides, open homestays and cook traditional meals for visitors. A former hunter said that he now earned more from guiding tourists than he had ever earned from hunting. Tours are limited to small groups, and visitors are asked to follow three rules: stay on the trails, keep quiet and take all waste home. Part of the profit is used to plant new trees. Experts believe that if more villages followed this model, both people and wildlife would benefit. Of course, ecotourism is not a perfect solution; if too many tourists come, the forest will suffer again.
+? Why did some villagers cut down trees in the past?|to earn a living|to build a road|to plant rice|to welcome tourists|to earn a living.
+? What did the former hunter say?|He earned more as a guide.|He wanted to hunt again.|He disliked tourists.|He had never hunted.|he now earned more from guiding tourists.
+? Which is NOT a rule for visitors?|bring your own food|stay on the trails|keep quiet|take waste home|Ba quy tắc không gồm mang đồ ăn.
+? The word "suffer" is closest in meaning to ___.|be harmed|grow|improve|disappear completely|suffer = chịu tổn hại.
+? What can be inferred about ecotourism?|It needs careful management.|It is a perfect solution.|It is bad for local people.|It should be stopped.|if too many tourists come, the forest will suffer again → cần quản lí cẩn thận.

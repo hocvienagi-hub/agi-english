@@ -1,0 +1,334 @@
+@ 1|A long and healthy life|Cuộc sống khoẻ mạnh và trường thọ|sport|🏃 🥗 💪
+~ Dạng mạnh và dạng yếu của trợ động từ: Can you …? /kən/ (yếu) – Yes, I can. /kæn/ (mạnh)
+antibiotic|n|thuốc kháng sinh|💊|Antibiotics can't treat the flu.|Thuốc kháng sinh không chữa được cúm.
+bacteria|n|vi khuẩn|🦠|Some bacteria cause diseases.|Một số vi khuẩn gây bệnh.
+balanced diet|n|chế độ ăn cân bằng|🥗|A balanced diet keeps you healthy.|Chế độ ăn cân bằng giúp bạn khoẻ mạnh.
+energy|n|năng lượng|⚡|Breakfast gives you energy for the day.|Bữa sáng cho bạn năng lượng cả ngày.
+examine|v|khám, kiểm tra|🩺|The doctor examined the patient carefully.|Bác sĩ khám bệnh nhân cẩn thận.
+fitness|n|sự sung sức, thể lực|🏋️|Swimming improves your fitness.|Bơi lội cải thiện thể lực.
+give up|ph|từ bỏ|🚭|My uncle has given up smoking.|Chú mình đã bỏ thuốc lá.
+infection|n|sự nhiễm trùng|🤒|Wash your hands to prevent infection.|Rửa tay để phòng nhiễm trùng.
+life expectancy|n|tuổi thọ trung bình|📈|Life expectancy has increased in Viet Nam.|Tuổi thọ trung bình ở Việt Nam đã tăng.
+mineral|n|khoáng chất|🥦|Vegetables contain vitamins and minerals.|Rau chứa vi-ta-min và khoáng chất.
+muscle|n|cơ bắp|💪|Exercise makes your muscles stronger.|Tập thể dục giúp cơ bắp khoẻ hơn.
+nutrient|n|chất dinh dưỡng|🍎|Fast food has few nutrients.|Đồ ăn nhanh có ít dinh dưỡng.
+suffer from|ph|chịu đựng, mắc (bệnh)|😣|He suffers from headaches.|Ông ấy bị chứng đau đầu.
+treatment|n|sự điều trị|🏥|The treatment lasted two months.|Việc điều trị kéo dài hai tháng.
+% Quá khứ đơn và hiện tại hoàn thành
+= Quá khứ đơn: việc đã kết thúc, có thời điểm xác định (yesterday, in 2020, … ago)
+= Hiện tại hoàn thành: chưa kết thúc, không rõ thời điểm, kết quả ở hiện tại (since, for, just, already, yet, so far)
++ I started exercising last month.|Mình bắt đầu tập thể dục tháng trước.
++ I have exercised every day since then.|Từ đó đến nay ngày nào mình cũng tập.
+* When did you …? (hỏi thời điểm) → quá khứ đơn; How long have you …? → hiện tại hoàn thành.
+* give up + V-ing; suffer from + bệnh.
+* S + have / has + V3 + since + S + V2/ed.
+? She ___ yoga since she was 15.|has done|did|does|is doing|since + quá khứ đơn, vế chính hoàn thành.
+? My grandfather ___ smoking ten years ago.|gave up|has given up|gives up|had given up|ten years ago: quá khứ đơn.
+? ___ you ever had a serious illness?|Have|Did|Do|Were|ever + V3: hiện tại hoàn thành.
+? We ___ a talk about healthy eating last Friday.|attended|have attended|attend|has attended|last Friday: quá khứ đơn.
+? He feels better because he ___ his diet recently.|has changed|changes|changed since|was changing|recently, kết quả hiện tại.
+? Bacterial infections can be treated with ___.|antibiotics|minerals|nutrients|muscles|Kháng sinh trị nhiễm khuẩn.
+@ 2|The generation gap|Khoảng cách thế hệ|home|👵 👦 💬
+~ Dạng rút gọn: I'll, he's, don't, mustn't, shouldn't; không rút gọn ở cuối câu trả lời "Yes, I am."
+adapt to|ph|thích nghi với|🔄|It is hard for old people to adapt to new technology.|Người già khó thích nghi với công nghệ mới.
+argument|n|cuộc tranh cãi|😠|We had an argument about my clothes.|Chúng mình tranh cãi về quần áo của mình.
+belief|n|niềm tin, quan điểm|💭|Different generations have different beliefs.|Các thế hệ có quan điểm khác nhau.
+characteristic|n|đặc điểm|🏷️|Each generation has its own characteristics.|Mỗi thế hệ có đặc điểm riêng.
+conflict|n|xung đột|⚔️|Conflicts often happen in extended families.|Xung đột hay xảy ra trong gia đình nhiều thế hệ.
+curious|a|tò mò, ham hiểu biết|🧐|Gen Z are curious about new things.|Thế hệ Z tò mò về những điều mới.
+digital native|n|người lớn lên cùng công nghệ số|📱|Teenagers today are digital natives.|Thanh thiếu niên ngày nay lớn lên cùng công nghệ số.
+experience|v|trải qua|🌍|My parents experienced hard times.|Bố mẹ mình đã trải qua thời khó khăn.
+generation gap|n|khoảng cách thế hệ|↔️|Talking openly can reduce the generation gap.|Trò chuyện cởi mở có thể thu hẹp khoảng cách thế hệ.
+hire|v|thuê (người)|🤝|The company wants to hire young people.|Công ty muốn thuê người trẻ.
+individualism|n|chủ nghĩa cá nhân|🧍|Individualism is common among young people.|Chủ nghĩa cá nhân phổ biến ở người trẻ.
+influence|v|ảnh hưởng|🎯|Parents influence their children's choices.|Bố mẹ ảnh hưởng đến lựa chọn của con.
+respect|v|tôn trọng|🙇|We should respect our grandparents' opinions.|Chúng ta nên tôn trọng ý kiến ông bà.
+traditional view|n|quan điểm truyền thống|📜|My grandma has traditional views on marriage.|Bà mình có quan điểm truyền thống về hôn nhân.
+% must, have to, should
+= must + V: bắt buộc do người nói thấy cần thiết
+= have to + V: bắt buộc do luật lệ, hoàn cảnh bên ngoài
+= should + V: lời khuyên
+= mustn't + V: cấm · don't have to + V: không cần
++ I have to wear a uniform at school.|Mình phải mặc đồng phục ở trường.
++ You don't have to come home early today.|Hôm nay con không cần về sớm.
+* mustn't (cấm) ≠ don't have to (không cần).
+* must không có quá khứ → dùng had to.
+* have to chia theo chủ ngữ và mượn do / does / did.
+? You ___ use your phone in class. It's not allowed.|mustn't|don't have to|should|have to|Cấm: mustn't.
+? It's Sunday. We ___ go to school.|don't have to|mustn't|must|should|Không cần: don't have to.
+? My mother ___ work at night because she is a nurse.|has to|must to|have to|should to|Hoàn cảnh bên ngoài, ngôi ba số ít.
+? You ___ talk to your parents more often. It's good advice.|should|mustn't|have|don't have to|Lời khuyên.
+? When I was a child, I ___ go to bed at nine.|had to|must|have to|should|Quá khứ của must / have to: had to.
+? The difference in opinions between young and old people is the generation ___.|gap|conflict|belief|view|generation gap.
+@ 3|Cities of the future|Thành phố tương lai|city|🌆 🤖 🚝
+~ Nối âm: phụ âm cuối + nguyên âm đầu: live‿in‿a, an‿apple, look‿at‿it
+article|n|bài báo|📰|I read an article about smart cities.|Mình đọc một bài báo về thành phố thông minh.
+card reader|n|máy đọc thẻ|💳|Buses are equipped with card readers.|Xe buýt được trang bị máy đọc thẻ.
+city dweller|n|cư dân thành thị|🧑‍💼|City dwellers want cleaner air.|Cư dân thành thị muốn không khí sạch hơn.
+efficiently|r|một cách hiệu quả|⚙️|Smart lights use energy efficiently.|Đèn thông minh dùng năng lượng hiệu quả.
+high-rise|a|cao tầng|🏢|High-rise buildings save land.|Nhà cao tầng giúp tiết kiệm đất.
+infrastructure|n|cơ sở hạ tầng|🛣️|The city is improving its infrastructure.|Thành phố đang cải thiện hạ tầng.
+interact with|ph|tương tác với|🤝|Residents interact with local services online.|Cư dân tương tác với dịch vụ địa phương qua mạng.
+liveable|a|đáng sống|🌳|Green space makes a city more liveable.|Không gian xanh khiến thành phố đáng sống hơn.
+operate|v|vận hành|🕹️|Trains are operated by computers.|Tàu được vận hành bằng máy tính.
+pedestrian zone|n|khu phố đi bộ|🚶|Cars can't enter the pedestrian zone.|Ô tô không được vào phố đi bộ.
+privacy|n|sự riêng tư|🔒|Cameras may affect people's privacy.|Camera có thể ảnh hưởng quyền riêng tư.
+roof garden|n|vườn trên mái|🌿|Many buildings have roof gardens.|Nhiều toà nhà có vườn trên mái.
+sensor|n|cảm biến|📡|Sensors collect data about traffic.|Cảm biến thu thập dữ liệu giao thông.
+urban centre|n|trung tâm đô thị|🏙️|Urban centres are growing quickly.|Các trung tâm đô thị phát triển nhanh.
+% Động từ trạng thái dùng ở thể tiếp diễn
+= Trạng thái (không tiếp diễn): believe, know, need, belong, agree, seem …
+= think (cho rằng) / be thinking about (đang cân nhắc); have (sở hữu) / be having (đang ăn, đang trải qua); see (thấy, hiểu) / be seeing (gặp); taste, smell, look …
++ I think smart cities are great.|Mình nghĩ thành phố thông minh rất tuyệt.
++ I am thinking of moving to the city.|Mình đang cân nhắc chuyển lên thành phố.
+% Động từ nối (Linking verbs)
+= be, look, seem, appear, become, get, feel, sound, taste, smell, remain, stay + TÍNH TỪ
++ The city looks modern.|Thành phố trông hiện đại.
+* Sau linking verb dùng tính từ, không dùng trạng từ.
+* look at (nhìn vào) là động từ hành động: She looked at me sadly.
+* have a party / lunch / shower có thể dùng tiếp diễn.
+? The soup tastes ___.|delicious|deliciously|well|badly|Sau taste (linking verb) là tính từ.
+? What ___ about? You look worried.|are you thinking|do you think|you think|are you think|think about (đang suy nghĩ) dùng tiếp diễn.
+? This smart card ___ to my father.|belongs|is belonging|belong|belonging|belong là động từ trạng thái.
+? The plan sounds ___.|interesting|interestingly|interest|interestedly|sound + tính từ.
+? They ___ lunch at the moment.|are having|have|has|having|have lunch (đang ăn).
+? The area for people walking only is a ___ zone.|pedestrian|high-rise|parking|sensor|pedestrian zone.
+@ 4|ASEAN and Viet Nam|ASEAN và Việt Nam|city|🤝 🌏 🏅
+~ Lược bỏ nguyên âm yếu: int(e)resting, choc(o)late, hist(o)ry, veg(e)table
+apply for|ph|nộp đơn xin|📄|She applied for the ASEAN youth programme.|Cô ấy nộp đơn vào chương trình thanh niên ASEAN.
+awareness|n|nhận thức|💡|The event raised cultural awareness.|Sự kiện nâng cao nhận thức văn hoá.
+community|n|cộng đồng|🏘️|The ASEAN Community was formed in 2015.|Cộng đồng ASEAN hình thành năm 2015.
+compliment|n|lời khen|👏|Our team received many compliments.|Đội mình nhận nhiều lời khen.
+contribution|n|sự đóng góp|🙌|Viet Nam has made a great contribution to ASEAN.|Việt Nam đóng góp lớn cho ASEAN.
+cultural exchange|n|giao lưu văn hoá|🎎|I joined a cultural exchange in Thailand.|Mình tham gia giao lưu văn hoá ở Thái Lan.
+current issue|n|vấn đề thời sự|📰|Young leaders discussed current issues.|Các lãnh đạo trẻ bàn về vấn đề thời sự.
+eye-opening|a|mở mang tầm mắt|👀|The trip was an eye-opening experience.|Chuyến đi là trải nghiệm mở mang tầm mắt.
+leadership skill|n|kĩ năng lãnh đạo|🧑‍💼|The course develops leadership skills.|Khoá học phát triển kĩ năng lãnh đạo.
+politics|n|chính trị|🏛️|He is interested in politics.|Anh ấy quan tâm đến chính trị.
+propose|v|đề xuất|✋|They proposed a new project.|Họ đề xuất một dự án mới.
+qualification|n|trình độ, bằng cấp|🎓|What qualifications do you need?|Bạn cần những bằng cấp gì?
+represent|v|đại diện|🚩|She represented Viet Nam at the event.|Cô ấy đại diện Việt Nam tại sự kiện.
+volunteer|v|tình nguyện|🙋|He volunteered to help the organisers.|Anh ấy tình nguyện giúp ban tổ chức.
+% Danh động từ làm chủ ngữ và tân ngữ
+= V-ing làm chủ ngữ (động từ chia số ít)
+= S + V + V-ing: admit, avoid, consider, deny, enjoy, finish, mind, suggest …
+= S + V + giới từ + V-ing: look forward to, be good at, apologise for, insist on …
++ Learning about other cultures is interesting.|Tìm hiểu các nền văn hoá khác rất thú vị.
++ I am looking forward to meeting you.|Mình rất mong được gặp bạn.
+* look forward to, be used to, object to + V-ing (to ở đây là giới từ).
+* V-ing làm chủ ngữ → động từ số ít.
+* Phủ định: not + V-ing.
+? ___ in the programme helps me make new friends.|Participating|Participate|Participated|To participating|V-ing làm chủ ngữ.
+? I look forward to ___ from you.|hearing|hear|heard|be hearing|look forward to + V-ing.
+? He suggested ___ an ASEAN food festival.|organising|to organise|organise|organised|suggest + V-ing.
+? Speaking foreign languages ___ important nowadays.|is|are|be|were|Chủ ngữ V-ing chia số ít.
+? She apologised for ___ late to the meeting.|being|be|to be|been|Sau giới từ for là V-ing.
+? He was chosen to ___ our school at the conference.|represent|propose|apply|contribute|represent = đại diện.
+@ 5|Global warming|Sự nóng lên toàn cầu|forest|🌡️ 🏭 🧊
+~ Trọng âm câu và nhịp điệu: từ nội dung nhấn mạnh, từ chức năng đọc lướt
+atmosphere|n|bầu khí quyển|🌫️|Greenhouse gases trap heat in the atmosphere.|Khí nhà kính giữ nhiệt trong khí quyển.
+carbon dioxide|n|khí các-bô-níc|💨|Burning coal releases carbon dioxide.|Đốt than thải ra khí các-bô-níc.
+cut down|ph|chặt, cắt giảm|🪓|People cut down trees for farming.|Người ta chặt cây để làm nông.
+deforestation|n|nạn phá rừng|🌲|Deforestation makes global warming worse.|Phá rừng làm nóng lên toàn cầu tệ hơn.
+farming|n|việc làm nông|🚜|Farming produces large amounts of methane.|Nông nghiệp thải lượng lớn khí mê-tan.
+fossil fuel|n|nhiên liệu hoá thạch|🛢️|Oil and coal are fossil fuels.|Dầu và than là nhiên liệu hoá thạch.
+global warming|n|sự nóng lên toàn cầu|🌡️|Global warming is melting polar ice.|Trái Đất nóng lên làm tan băng ở cực.
+goal|n|mục tiêu|🎯|Our goal is to cut emissions by half.|Mục tiêu của chúng ta là giảm một nửa khí thải.
+heat-trapping|a|giữ nhiệt|🔥|Methane is a heat-trapping gas.|Mê-tan là khí giữ nhiệt.
+impact|n|tác động|💥|Rising seas have a serious impact on cities.|Nước biển dâng tác động nghiêm trọng đến các thành phố.
+methane|n|khí mê-tan|🐄|Cows produce a lot of methane.|Bò thải ra nhiều khí mê-tan.
+renewable|a|tái tạo được|🌬️|We should switch to renewable energy.|Chúng ta nên chuyển sang năng lượng tái tạo.
+soot|n|bồ hóng, muội than|⚫|Black soot comes from burning wood.|Bồ hóng đen sinh ra từ việc đốt củi.
+temperature|n|nhiệt độ|🌡️|The Earth's temperature is rising.|Nhiệt độ Trái Đất đang tăng.
+% Mệnh đề phân từ hiện tại và quá khứ
+= V-ing …, S + V: chủ ngữ CHỦ ĐỘNG thực hiện hành động
+= V3/ed …, S + V: chủ ngữ BỊ tác động
+- Rút gọn mệnh đề trạng ngữ khi hai vế cùng chủ ngữ (thời gian, lí do, điều kiện).
++ Walking in the forest, we saw many dead trees.|Đi trong rừng, chúng mình thấy nhiều cây chết.
++ Caused by human activities, global warming affects everyone.|Do con người gây ra, sự nóng lên toàn cầu ảnh hưởng tất cả.
+* Hai vế phải cùng chủ ngữ.
+* Phủ định: Not + V-ing / V3.
+* Tự hỏi: chủ ngữ "làm" hay "bị"? → V-ing hay V3.
+? ___ by the heat, the ice at the poles is getting thinner.|Affected|Affecting|Affect|To affect|Băng "bị ảnh hưởng": V3/ed.
+? ___ the news about the storm, they left the village.|Hearing|Heard|Hear|Being heard|Họ "nghe" (chủ động): V-ing.
+? ___ in 2015, the Paris Agreement aims to limit global warming.|Adopted|Adopting|Adopt|Having adopt|Hiệp định "được thông qua": V3.
+? Not ___ what to do, she asked her teacher for advice.|knowing|known|know|knew|Not + V-ing.
+? ___ trees absorb CO2, cutting them down increases global warming.|Because|Although|Despite|Unless|Lí do.
+? Coal, oil and natural gas are ___.|fossil fuels|renewable energy|soot|methane gases|fossil fuels = nhiên liệu hoá thạch.
+@ 6|Preserving our heritage|Gìn giữ di sản|mountain|🏯 🎶 🏛️
+~ Ngữ điệu câu kể, mệnh lệnh, liệt kê: các mục liệt kê đi lên ↗, mục cuối đi xuống ↘
+ancient|a|cổ|🏺|The ancient town attracts many visitors.|Phố cổ thu hút nhiều du khách.
+appreciate|v|trân trọng|💗|We should appreciate our heritage.|Chúng ta nên trân trọng di sản.
+citadel|n|thành trì|🏰|The Ho Dynasty Citadel is made of stone.|Thành nhà Hồ làm bằng đá.
+complex|n|quần thể|🏯|Trang An is a scenic landscape complex.|Tràng An là quần thể danh thắng.
+crowdfunding|n|gây quỹ cộng đồng|💰|They used crowdfunding to repair the temple.|Họ gây quỹ cộng đồng để sửa đền.
+festive|a|có không khí lễ hội|🎉|The town has a festive atmosphere.|Thị trấn có không khí lễ hội.
+fine|v|phạt tiền|💸|People who damage the site are fined.|Người làm hư hại di tích bị phạt.
+folk singing|n|hát dân ca|🎤|Vi Giam folk singing is a UNESCO heritage.|Dân ca Ví, Giặm là di sản UNESCO.
+heritage|n|di sản|📜|Our heritage must be protected.|Di sản của chúng ta phải được bảo vệ.
+imperial|a|thuộc hoàng gia, triều đình|👑|We visited the Imperial City in Hue.|Chúng mình thăm Hoàng thành Huế.
+landscape|n|phong cảnh|🏞️|The landscape has changed little.|Phong cảnh ít thay đổi.
+propose|v|đề xuất|✋|Students proposed ideas to save the temple.|Học sinh đề xuất ý tưởng cứu ngôi đền.
+restore|v|phục hồi, trùng tu|🔨|Experts are restoring the old house.|Chuyên gia đang trùng tu ngôi nhà cổ.
+valley|n|thung lũng|🏔️|The valley is full of flowers in spring.|Thung lũng ngập hoa vào mùa xuân.
+% Mệnh đề to V (To-infinitive clauses)
+= Chỉ mục đích: S + V + to V (= in order to / so as to V)
+= Bổ nghĩa cho danh từ có the first, the last, the only, the best …: the first person to V
++ They raised money to restore the temple.|Họ gây quỹ để trùng tu ngôi đền.
++ Trang An is the first mixed heritage site to be recognised in Viet Nam.|Tràng An là di sản hỗn hợp đầu tiên được công nhận ở Việt Nam.
+* Phủ định mục đích: in order not to / so as not to (không dùng "not to" một mình).
+* the first / second / last / only + N + to V = mệnh đề quan hệ rút gọn.
+* Bị động: to be + V3.
+? She was the first student ___ the heritage project.|to join|joining|joined|joins|the first + N + to V.
+? We went to Hoi An ___ the ancient houses.|to see|seeing|see|for see|Mục đích: to V.
+? He spoke quietly ___ disturb the ceremony.|so as not to|not to|so that not|in order to not be|so as not to + V.
+? Hue was the last place ___ on our trip.|to visit|visiting|visited it|visit|the last + N + to V.
+? The best way ___ our culture is to teach it to children.|to preserve|preserve|preserved|preserving it|the best way to V.
+? The old temple needs money for repairs. Locals are using ___.|crowdfunding|citadel|landscape|valley|Gây quỹ cộng đồng.
+@ 7|Education options for school-leavers|Lựa chọn sau khi tốt nghiệp|school|🎓 🛠️ 📚
+~ Ngữ điệu câu hỏi: Wh- đi xuống ↘, Yes / No đi lên ↗
+academic|a|thuộc học thuật|📖|She wants to follow an academic path.|Cô ấy muốn theo con đường học thuật.
+apprenticeship|n|học việc, học nghề|👨‍🔧|He is doing an apprenticeship at a garage.|Anh ấy đang học việc ở một ga-ra.
+bachelor's degree|n|bằng cử nhân|🎓|It takes four years to get a bachelor's degree.|Mất bốn năm để lấy bằng cử nhân.
+brochure|n|tờ giới thiệu|📄|I got a brochure from the university.|Mình nhận được tờ giới thiệu của trường đại học.
+career|n|sự nghiệp|💼|He started his career as a chef.|Anh ấy khởi nghiệp với nghề đầu bếp.
+entrance exam|n|kì thi đầu vào|📝|She passed the university entrance exam.|Cô ấy đỗ kì thi đại học.
+formal education|n|giáo dục chính quy|🏫|Formal education takes place at school.|Giáo dục chính quy diễn ra ở trường.
+graduation|n|sự tốt nghiệp|👩‍🎓|After graduation, he found a good job.|Sau tốt nghiệp, anh ấy tìm được việc tốt.
+higher education|n|giáo dục đại học|🏛️|Higher education can be expensive.|Giáo dục đại học có thể tốn kém.
+manage|v|xoay xở, quản lí|📋|She managed to finish two courses.|Cô ấy xoay xở hoàn thành hai khoá học.
+mechanic|n|thợ máy|🔧|He trained to become a car mechanic.|Anh ấy được đào tạo thành thợ sửa ô tô.
+professional|a|chuyên nghiệp|👔|They offer professional training.|Họ cung cấp đào tạo chuyên nghiệp.
+school-leaver|n|học sinh mới tốt nghiệp phổ thông|🎒|School-leavers have several options.|Học sinh tốt nghiệp phổ thông có nhiều lựa chọn.
+vocational school|n|trường nghề|🛠️|Vocational schools teach practical skills.|Trường nghề dạy kĩ năng thực hành.
+% Danh động từ hoàn thành (Perfect gerunds)
+= having + V3/ed – nhấn mạnh việc xảy ra TRƯỚC động từ chính
+- Sau: deny, admit, regret, remember, forget, thank sb for, apologise for, accuse sb of …
++ He regrets having left school early.|Anh ấy hối tiếc vì đã bỏ học sớm.
+% Mệnh đề phân từ hoàn thành (Perfect participle clauses)
+= Having + V3/ed …, S + V – việc này xong rồi mới đến việc kia, hoặc chỉ lí do
++ Having finished school, she went to a vocational college.|Học xong phổ thông, cô ấy vào trường nghề.
+* Hai vế phải cùng chủ ngữ.
+* Phủ định: not having + V3.
+* Bị động: having been + V3.
+? He denied ___ in the exam.|having cheated|to cheat|have cheated|cheat|deny + having V3.
+? ___ her degree, she applied for a job.|Having received|Have received|Received|Being receive|Việc xong trước.
+? She thanked the teacher for ___ her choose a career.|having helped|have helped|to help|helped|thank sb for + (having) V-ing.
+? ___ enough money, he couldn't pay the tuition fees.|Not having|Having not to|Not have|No having|Phủ định: Not having.
+? Having failed the entrance exam, ___.|he decided to learn a trade|a trade was learnt|learning a trade was his choice|it was a trade he learnt|Hai vế cùng chủ ngữ he.
+? Learning a job by working for a skilled person is an ___.|apprenticeship|entrance exam|academic path|graduation|apprenticeship = học việc.
+@ 8|Becoming independent|Trở nên tự lập|home|🧍 🍳 💰
+~ Ngữ điệu lời mời, gợi ý, đề nghị lịch sự: lên giọng ở cuối ↗ (Would you like to join us? ↗)
+achieve|v|đạt được|🏆|Set goals and work hard to achieve them.|Đặt mục tiêu và chăm chỉ để đạt được.
+combine|v|kết hợp|🔗|It's hard to combine study and work.|Khó kết hợp học và làm.
+come up with|ph|nghĩ ra|💡|She came up with a great idea.|Cô ấy nghĩ ra một ý tưởng hay.
+confidence|n|sự tự tin|💪|Living alone gave him confidence.|Sống một mình cho anh ấy sự tự tin.
+deal with|ph|giải quyết, đối phó|🧩|Teenagers must learn to deal with problems.|Thanh thiếu niên phải học cách giải quyết vấn đề.
+decision-making skill|n|kĩ năng ra quyết định|🤔|Decision-making skills are essential.|Kĩ năng ra quyết định rất cần thiết.
+get into the habit of|ph|tạo thói quen|🔁|Get into the habit of saving money.|Hãy tạo thói quen tiết kiệm tiền.
+independent|a|tự lập|🧍|I want to be more independent.|Mình muốn tự lập hơn.
+life skill|n|kĩ năng sống|🛟|Cooking is an important life skill.|Nấu ăn là kĩ năng sống quan trọng.
+manage|v|quản lí|📋|She manages her money well.|Cô ấy quản lí tiền tốt.
+money-management|n|quản lí tiền bạc|💰|This app teaches money-management skills.|Ứng dụng này dạy kĩ năng quản lí tiền.
+responsible|a|có trách nhiệm|✅|He is responsible for his own meals.|Anh ấy tự lo bữa ăn của mình.
+self-motivated|a|có động lực tự thân|🔥|Self-motivated students learn better.|Học sinh có động lực tự thân học tốt hơn.
+trust|n|sự tin tưởng|🤝|You must earn your parents' trust.|Bạn phải có được lòng tin của bố mẹ.
+% Câu chẻ (Cleft sentences)
+= It is / was + thành phần nhấn mạnh + that / who + phần còn lại
+- Nhấn mạnh chủ ngữ, tân ngữ hoặc trạng ngữ. Người: who / that; vật, trạng ngữ: that.
++ It was my mother who taught me to cook.|Chính mẹ là người dạy mình nấu ăn.
++ It is in the evening that I plan my next day.|Chính vào buổi tối mình lên kế hoạch cho ngày mai.
+* Quá khứ → It was …; hiện tại → It is …
+* Nhấn mạnh thời gian, nơi chốn dùng that, không dùng when / where.
+* Động từ sau who chia theo chủ ngữ được nhấn mạnh.
+? It ___ Nam who won the prize last year.|was|is|were|has|last year: It was.
+? It was in 2020 ___ she left home to study.|that|when|which|who|Nhấn mạnh thời gian: that.
+? It is my parents ___ support me the most.|who|which|whom|whose|Người làm chủ ngữ: who / that.
+? "Lan bought this bike." (nhấn mạnh this bike) →|It was this bike that Lan bought.|It was Lan who bought this bike.|It is this bike that Lan buys.|This bike was that Lan bought.|It was + tân ngữ + that.
+? It is good time management ___ helps me study better.|that|who|what|when|Vật làm chủ ngữ: that.
+? He always ___ up with creative ideas.|comes|gets|deals|takes|come up with = nghĩ ra.
+@ 9|Social issues|Các vấn đề xã hội|city|📢 🚸 💬
+~ Ngữ điệu câu hỏi lựa chọn: lựa chọn đầu lên ↗, lựa chọn cuối xuống ↘ (tea ↗ or coffee ↘?)
+admit|v|thừa nhận|🙇|He admitted bullying his classmate.|Cậu ấy thừa nhận đã bắt nạt bạn.
+alcohol|n|rượu, đồ uống có cồn|🍷|Alcohol is harmful to teenagers.|Đồ uống có cồn có hại cho thanh thiếu niên.
+anxiety|n|sự lo âu|😰|Bullying can cause anxiety.|Bắt nạt có thể gây lo âu.
+ashamed|a|xấu hổ|😳|You shouldn't feel ashamed of your body.|Bạn không nên xấu hổ về cơ thể mình.
+awareness campaign|n|chiến dịch nâng cao nhận thức|📣|Our class started an awareness campaign.|Lớp mình phát động chiến dịch nâng cao nhận thức.
+body shaming|n|miệt thị ngoại hình|🪞|Body shaming hurts people's feelings.|Miệt thị ngoại hình làm tổn thương người khác.
+crime|n|tội phạm|🚓|The crime rate has gone down.|Tỉ lệ tội phạm đã giảm.
+cyberbullying|n|bắt nạt trên mạng|📱|Report cyberbullying to an adult.|Hãy báo cho người lớn khi bị bắt nạt trên mạng.
+depression|n|trầm cảm|😞|People with depression need help.|Người bị trầm cảm cần được giúp đỡ.
+hang out|ph|đi chơi|👯|Who do you usually hang out with?|Bạn thường đi chơi với ai?
+offensive|a|xúc phạm|🤬|He deleted the offensive comments.|Anh ấy đã xoá bình luận xúc phạm.
+peer pressure|n|áp lực từ bạn bè|👥|She skipped classes because of peer pressure.|Cô ấy trốn học vì áp lực bạn bè.
+stand up to|ph|đứng lên chống lại|✊|Stand up to bullies and ask for help.|Hãy đứng lên chống bắt nạt và nhờ giúp đỡ.
+the poverty line|n|chuẩn nghèo|📉|Many families still live below the poverty line.|Nhiều gia đình vẫn sống dưới chuẩn nghèo.
+% Từ nối và cụm từ nối
+= Bổ sung: besides, in addition, moreover · Tương phản: however, although, in spite of / despite, on the other hand
+= Nguyên nhân: because (of), as, since · Kết quả: therefore, as a result, so
++ Bullying hurts people. As a result, victims may avoid school.|Bắt nạt làm tổn thương người khác. Kết quả là nạn nhân có thể sợ đến trường.
++ In spite of the pressure, she said no.|Bất chấp áp lực, cô ấy đã từ chối.
+* because, as, since, although + mệnh đề; because of, despite, in spite of + danh từ / V-ing.
+* Từ nối đầu câu (However, Therefore, In addition) có dấu phẩy theo sau.
+* despite KHÔNG đi với of; in spite đi với of.
+? ___ being afraid, he told his teacher about the bullies.|Despite|Although|Because|However|Despite + V-ing.
+? Many teens feel lonely. ___, they spend too much time online.|As a result|Because of|Although|Despite|Kết quả.
+? She couldn't sleep ___ her anxiety.|because of|because|although|therefore|because of + danh từ.
+? Smoking is bad for you. ___, it costs a lot of money.|In addition|However|Although|Because|Bổ sung ý cùng chiều.
+? ___ he apologised, she was still upset.|Although|Despite|In spite of|Because of|Mệnh đề: Although.
+? Sending hurtful messages online is a form of ___.|cyberbullying|body language|poverty|awareness|Bắt nạt trên mạng.
+@ 10|The ecosystem|Hệ sinh thái|forest|🦋 🐟 🌳
+~ Ôn ngữ điệu câu hỏi đuôi và câu lựa chọn
+abundant|a|phong phú, dồi dào|🌾|The forest has abundant wildlife.|Khu rừng có động vật hoang dã phong phú.
+biodiversity|n|đa dạng sinh học|🦋|Cuc Phuong has rich biodiversity.|Cúc Phương có đa dạng sinh học phong phú.
+conservation|n|sự bảo tồn|🛡️|He works for a conservation organisation.|Anh ấy làm cho tổ chức bảo tồn.
+coral reef|n|rạn san hô|🪸|Coral reefs are home to many fish.|Rạn san hô là nhà của nhiều loài cá.
+delta|n|đồng bằng châu thổ|🌾|The Mekong Delta has a rich ecosystem.|Đồng bằng sông Cửu Long có hệ sinh thái phong phú.
+fauna|n|hệ động vật|🦌|The park protects rare flora and fauna.|Vườn quốc gia bảo vệ động thực vật quý hiếm.
+food chain|n|chuỗi thức ăn|🐟|If one species disappears, the food chain breaks.|Nếu một loài biến mất, chuỗi thức ăn sẽ đứt gãy.
+grassland|n|đồng cỏ|🦓|Zebras live in grasslands.|Ngựa vằn sống ở đồng cỏ.
+living thing|n|sinh vật sống|🌱|All living things need water.|Mọi sinh vật sống đều cần nước.
+mammal|n|động vật có vú|🐋|The whale is the largest mammal.|Cá voi là động vật có vú lớn nhất.
+native species|n|loài bản địa|🐢|Foreign plants can harm native species.|Cây ngoại lai có thể hại loài bản địa.
+natural resource|n|tài nguyên thiên nhiên|⛰️|We use natural resources too quickly.|Chúng ta dùng tài nguyên quá nhanh.
+species|n|loài|🐾|This species lives only in Viet Nam.|Loài này chỉ sống ở Việt Nam.
+tropical forest|n|rừng nhiệt đới|🌴|Tropical forests produce a lot of oxygen.|Rừng nhiệt đới tạo ra nhiều ô-xi.
+% Danh từ ghép (Compound nouns)
+= Danh từ + danh từ: food chain, rainforest
+= Tính từ + danh từ: greenhouse, software
+= V-ing + danh từ: living thing, swimming pool · Danh từ + V-ing: global warming, sightseeing
+- Viết liền (seafood), tách rời (coral reef) hoặc có gạch nối (check-in).
++ Water pollution destroys coral reefs.|Ô nhiễm nước phá huỷ rạn san hô.
+* Trọng âm danh từ ghép thường rơi vào từ thứ nhất: GREENhouse, FOOD chain.
+* Số nhiều thường thêm vào từ cuối: food chains, coral reefs.
+* species số ít và số nhiều giống nhau.
+? The Amazon is the largest tropical ___ in the world.|rainforest|grassland|sea level|food chain|tropical rainforest.
+? Many ___ have been destroyed by rising sea temperatures.|coral reefs|corals reef|coral reeves|corals reefs|Số nhiều thêm vào từ cuối.
+? We visited a national ___ last summer.|park|garden house|forest land|parking|national park.
+? Từ nào là danh từ ghép "V-ing + danh từ"?|living room|seafood|software|sunlight|living room.
+? A ___ is a list of animals in which each one eats the one below it.|food chain|coral reef|native plant|delta|food chain = chuỗi thức ăn.
+? This rare ___ of bird is found only in Con Dao.|species|fauna|biodiversity|conservation|a species of bird.
+& gk1|Bridging the gap|Tuan, 16, and his grandfather, 74, live in the same house, but for a long time they seemed to live in different worlds. Tuan spent his evenings on his phone, while his grandfather complained that young people had forgotten how to talk. They often had arguments about small things such as clothes, music and bedtime. Things changed last year when the family doctor told the old man that he had to walk for thirty minutes a day. Tuan's parents were busy, so he offered to go with him. At first they walked in silence. Then Tuan started recording his grandfather's stories about life during the war and shared them online. Thousands of people have watched the videos since then. His grandfather, who had never used a smartphone before, now reads the comments every night. "I used to think he was old-fashioned," Tuan says. "Now I think he is the most interesting person I know."
+? What did Tuan and his grandfather often argue about?|clothes, music and bedtime|money and work|the war|food and health|small things such as clothes, music and bedtime.
+? Why did they start walking together?|The doctor said the grandfather had to walk daily.|Tuan needed exercise.|They wanted to make videos.|Tuan's parents enjoyed walking.|he had to walk for thirty minutes a day.
+? What did Tuan share online?|his grandfather's stories|photos of clothes|health advice|his arguments|recording his grandfather's stories.
+? The word "old-fashioned" is closest in meaning to ___.|not modern|very friendly|strict|unhealthy|old-fashioned = lỗi thời.
+? What is the best title for the passage?|Walking towards understanding|The dangers of smartphones|How to stay healthy|Life during the war|Đi bộ cùng nhau giúp hai ông cháu hiểu nhau.
+& ck1|A cooler planet|The last ten years have been the hottest ever recorded. Scientists agree that human activities are the main cause. When we burn fossil fuels such as coal and oil, carbon dioxide is released into the atmosphere, where it traps heat like a blanket. Cutting down forests makes the problem worse because trees absorb this gas. Another heat-trapping gas, methane, comes mainly from farming and waste. The effects can already be seen. Living in low areas, millions of people are at risk from rising seas; farmers in the Mekong Delta are losing land to salt water. Designed to deal with this challenge, some cities are planting roof gardens, building pedestrian zones and using sensors to save energy. Individuals can help too. Eating less meat, repairing things instead of throwing them away and using public transport may seem like small actions, but if millions of people did them, the result would be enormous.
+? According to the passage, what is the main cause of global warming?|human activities|the sun|volcanoes|salt water|human activities are the main cause.
+? Carbon dioxide is compared to ___.|a blanket|a forest|a sensor|a garden|traps heat like a blanket.
+? Where does methane mainly come from?|farming and waste|cars and planes|forests|the sea|comes mainly from farming and waste.
+? What is happening in the Mekong Delta?|Farmers are losing land to salt water.|People are building roof gardens.|Forests are growing quickly.|The sea is getting lower.|losing land to salt water.
+? What does the writer suggest individuals do?|use public transport|buy new things more often|eat more meat|live in low areas|using public transport.
+& gk2|A different path|When Quang told his parents that he did not want to go to university, they were shocked. He had always been a good student, and everybody expected him to study engineering. However, Quang had spent every summer helping his uncle repair boats, and it was this work that made him truly happy. Having discussed the matter for weeks, the family finally agreed to let him try a two-year course at a vocational school. The course combined theory in the morning with an apprenticeship at a shipyard in the afternoon. Quang also had to live away from home for the first time. He learnt to cook, manage his money and deal with problems on his own. Today, at 23, he leads a team of eight people. He does not regret having chosen a different path. "University is an excellent option," he says, "but it isn't the only one. What matters is knowing what you are good at and working hard at it."
+? Why were Quang's parents shocked?|He didn't want to go to university.|He failed his exams.|He wanted to study engineering.|He left home suddenly.|he did not want to go to university.
+? What made Quang truly happy?|repairing boats|studying theory|living alone|cooking|helping his uncle repair boats.
+? What did the course include?|theory and an apprenticeship|only practice|two years abroad|cooking lessons|combined theory … with an apprenticeship.
+? Which life skill is NOT mentioned?|driving|cooking|managing money|solving problems|Bài không nhắc đến lái xe.
+? What is Quang's opinion about university?|It is good but not the only option.|It is a waste of time.|Everyone should go.|It is too expensive.|excellent option … but it isn't the only one.
+& ck2|The return of the turtles|Con Dao National Park is one of the most important places for sea turtles in Viet Nam. In the 1990s, their numbers were falling quickly. People collected turtle eggs for food, plastic waste filled the beaches, and coral reefs, which provide food and shelter for hundreds of species, were being damaged. Realising that a whole food chain was in danger, the park started a conservation programme. Rangers moved the eggs to safe areas, counted the nests and released baby turtles into the sea. It was the local community, however, that made the real difference. In spite of losing some income, former egg collectors agreed to work as guides and guards. In addition, volunteers from all over the country now spend their summer holidays protecting the nests at night. As a result, more than a hundred thousand baby turtles return to the ocean each year. Only about one in a thousand will grow into an adult, which shows how much help this ancient species still needs.
+? What was NOT a reason for the fall in turtle numbers?|cold weather|egg collecting|plastic waste|damaged coral reefs|Bài không nhắc thời tiết lạnh.
+? What did rangers do to protect the eggs?|moved them to safe areas|sold them|kept them in water|gave them to volunteers|Rangers moved the eggs to safe areas.
+? Who made the real difference, according to the writer?|the local community|foreign scientists|tourists|the rangers alone|It was the local community … that made the real difference.
+? When do volunteers protect the nests?|at night|in the morning|at noon|in winter|protecting the nests at night.
+? What does the last sentence suggest?|Turtles still need protection.|Most baby turtles survive.|The programme has failed.|Turtles are no longer endangered.|how much help this ancient species still needs.
