@@ -1,7 +1,7 @@
 """Đọc content/gNN.txt -> cấu trúc Python. Dùng chung cho build.py và tts.py"""
 import os, re, sys
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-A=os.environ.get('AGI_ASSETS','/tmp/claude-0/s/652416659891/scratchpad')
+A=os.environ.get('AGI_ASSETS',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','assets'))
 def parse(g):
     units=[];passages={};cur=None;gr=None;ps=None
     for ln,line in enumerate(open(f'{ROOT}/content/g{g:02d}.txt',encoding='utf8'),1):
