@@ -25,12 +25,13 @@ const loading = {};
 A.script = src => loading[src] || (loading[src] = new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => { delete loading[src]; no(new Error(src)); }; document.head.append(s); }));
 A.grade = async g => { if (!A['g' + g]) await A.script(`data/g${g}.js`); return A['g' + g]; };
 A.all = async () => { await Promise.all(Array.from({ length: 12 }, (_, i) => A.grade(i + 1))); };
+A.extraAu = () => 'audio/so-tay.mp3?v=' + (A.extra?.v || '');
 A.extraData = async () => { if (!A.extra) await A.script('data/extra.js'); return A.extra; };
 
 /* ---------- Lưu trên máy ---------- */
 const KEY = 'agi-english-v1';
 const avatars = ['1f98a', '1f43c', '1f430', '1f42f', '1f438', '1f981', '1f428', '1f419', '1f984', '1f435', '1f436', '1f427'];
-const fresh = (name, av, grade) => ({ id: 'p' + Date.now().toString(36), name, av, grade, xp: 0, words: {}, stars: {}, exams: [], days: {}, badges: {}, last: '', games: 0, best: {} });
+const fresh = (name, av, grade) => ({ id: 'p' + Date.now().toString(36), name, av, grade, xp: 0, words: {}, stars: {}, exams: [], days: {}, badges: {}, last: '', games: 0, best: {}, ls: {}, wr: {} });
 let S;
 try { S = JSON.parse(localStorage.getItem(KEY)); } catch { }
 if (!S || !Array.isArray(S.profiles)) S = { profiles: [], cur: '', sound: true, draft: null };
@@ -62,6 +63,8 @@ A.badges = [
   ['st10', '1f31f', 'Mười ngôi sao', 'Gom đủ 10 sao Unit', p => A.starCount(p) >= 10],
   ['st30', '1f308', 'Bầu trời sao', 'Gom đủ 30 sao Unit', p => A.starCount(p) >= 30],
   ['g10', '1f3ae', 'Cao thủ trò chơi', 'Thắng 10 ván trò chơi', p => p.games >= 10],
+  ['l1', '1f4d6', 'Trọn một bài', 'Học xong mọi phần của một Unit', p => A.unitDone(p) >= 1],
+  ['l10', '1f3d4', 'Mười bài trọn vẹn', 'Học xong mọi phần của 10 Unit', p => A.unitDone(p) >= 10],
   ['e8', '1f3c5', 'Điểm giỏi', 'Đạt từ 8 điểm một bài thi', p => p.exams.some(e => e.s >= 8)],
   ['e10', '1f3c6', 'Điểm 10 tuyệt đối', 'Đạt 10 điểm một bài thi', p => p.exams.some(e => e.s >= 10)]
 ];
@@ -103,12 +106,14 @@ addEventListener('pointerdown', () => { if (unlocked) return; unlocked = true; c
 const file = src => { if (!buf.has(src)) { const pr = fetch(src).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }); pr.catch(() => buf.delete(src)); buf.set(src, pr); if (buf.size > 10) buf.delete(buf.keys().next().value); } return buf.get(src); };
 let voice; const voices = () => { try { const v = speechSynthesis.getVoices(); voice = v.find(x => /en[-_]GB/i.test(x.lang)) || v.find(x => /^en/i.test(x.lang)); } catch { } }; voices(); try { speechSynthesis.onvoiceschanged = voices; } catch { }
 const synth = (t, rate, done) => { try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'en-GB'; if (voice) u.voice = voice; u.rate = rate < 1 ? .6 : .92; u.onend = u.onerror = done; speechSynthesis.speak(u); } catch { done?.(); } };
-A.hush = () => { cur++; try { player.pause(); speechSynthesis.cancel(); } catch { } $$('.playing').forEach(e => e.classList.remove('playing')); };
+let hk = null;
+A.hush = () => { cur++; const f = hk; hk = null; f?.(); try { player.pause(); speechSynthesis.cancel(); } catch { } $$('.playing').forEach(e => e.classList.remove('playing')); };
 A.play = async (src, seg, text, { rate = 1, btn } = {}) => {
   A.hush(); const id = cur; btn?.classList.add('playing');
   const end = () => btn?.classList.remove('playing');
+  /* trả về true khi đọc hết, false khi bị ngắt giữa chừng */
   return new Promise(async res => {
-    const done = () => { end(); res(); };
+    const stop = () => { end(); res(false); }, done = () => { if (id !== cur) return stop(); hk = null; end(); res(true); }; hk = stop;
     try {
       if (!src || seg === 0) throw 0;
       const b = await file(src); if (id !== cur) return done();
@@ -116,14 +121,15 @@ A.play = async (src, seg, text, { rate = 1, btn } = {}) => {
       if (lastURL) URL.revokeObjectURL(lastURL); lastURL = url;
       player.src = url; player.playbackRate = rate; player.preservesPitch = true; player.onended = done; player.onerror = done; player.onpause = () => { if (id !== cur) done(); };
       await player.play();
-    } catch (e) { if (id === cur) { if (e && e.name === 'NotAllowedError') done(); else synth(text, rate, done); } else done(); }
+    } catch (e) { if (id === cur) { if (e && e.name === 'NotAllowedError') stop(); else synth(text, rate, done); } else done(); }
   });
 };
 const pad = n => String(n).padStart(2, '0');
-A.unitFile = (g, u) => `audio/g${pad(g)}-u${pad(u)}.mp3`;
+A.unitFile = (g, u) => `audio/g${pad(g)}-u${pad(u)}.mp3?v=${A['g' + g]?.units[u - 1].au.v || ''}`;
 /* key: "w|x|g" : từ, câu ví dụ, câu ngữ pháp */
 A.say = (g, u, kind, i, o = {}) => { const U = A['g' + g].units[u - 1], gi = String(i).split('.'); const seg = kind === 'g' ? U.au.g[gi[0]][gi[1]] : U.au[kind][i]; const tx = kind === 'w' ? U.w[i][0] : kind === 'x' ? U.w[i][5] : U.gr[gi[0]].ex[gi[1]][0]; return A.play(A.unitFile(g, u), seg, tx.replace(/→/g, '.'), o); };
-A.preload = (g, u) => { file(A.unitFile(g, u)).catch(() => { }); };
+A.preload = (g, u) => A.warm(A.unitFile(g, u));
+A.warm = src => { if (src) file(src).catch(() => { }); };
 A.spk = (g, u, k, i, big = '', label = 'Nghe') => `<button class="spk ${big}" data-say="${g}|${u}|${k}|${i}" aria-label="${label}">${A.ic('sound')}</button>`;
 
 /* ---------- Pháo giấy ---------- */
@@ -156,7 +162,7 @@ let leave = null; A.onLeave = f => { leave = f; };
 A.route = async () => {
   const h = location.hash.slice(1) || 'hoc', gm = h.match(/^lop-(\d+)/); A.gc = gm ? Math.min(12, +gm[1] || 1) : A.gc || A.p().grade; if (gm) A.pics(A.gc); A.hush(); const l = leave; leave = null; l?.();
   $$('.player').forEach(e => e.remove()); document.body.classList.remove('busy');
-  for (const [re, f, tab] of A.routes) { const m = h.match(re); if (m) { $$('[data-tab]').forEach(a => a.toggleAttribute('aria-current', a.dataset.tab === tab)); const v = document.createElement('div'); $('#view').replaceChildren(v); /* trang cũ còn đang tải sẽ ghi vào khung đã gỡ, không đè trang mới */ try { await f(v, m); } catch (e) { if (!v.isConnected) return; console.error(e); v.innerHTML = `<div class="band empty">${A.robot('sad')}<h1>Chưa mở được trang này</h1><p>Em kiểm tra mạng rồi thử lại nhé.</p><button class="btn" onclick="location.reload()">Tải lại</button></div>`; } const same = A._last && A._last.split('-').slice(0, 4).join('-') === h.split('-').slice(0, 4).join('-'); if (!same) scrollTo(0, 0); A._last = h; return; } }
+  for (const [re, f, tab] of A.routes) { const m = h.match(re); if (m) { $$('[data-tab]').forEach(a => a.toggleAttribute('aria-current', a.dataset.tab === tab)); const v = document.createElement('div'); $('#view').replaceChildren(v); /* trang cũ còn đang tải sẽ ghi vào khung đã gỡ, không đè trang mới */ try { await f(v, m); } catch (e) { if (!v.isConnected) return; console.error(e); v.innerHTML = `<div class="band empty">${A.robot('sad')}<h1>Chưa mở được trang này</h1><p>Em kiểm tra mạng rồi thử lại nhé.</p><button class="btn" onclick="location.reload()">Tải lại</button></div>`; } const same = A._last && A._last.split('-').slice(0, 4).join('-') === h.split('-').slice(0, 4).join('-'); if (!same) scrollTo(0, 0); else if (A._last !== h && /bai-hoc|khoi-dong|on-tap/.test(h)) A.lessonTop?.(); A._last = h; return; } }
   A.go('hoc');
 };
 document.addEventListener('click', e => {

@@ -1,0 +1,225 @@
+# Lớp 2
+@1
+D Tiệc sinh nhật của Linh.
+Linh: Welcome to my birthday party!|Chào mừng các bạn đến tiệc sinh nhật mình!
+Tom: Wow! Pizza and pasta!|Ồ! Có pizza và mì Ý!
+Linh: The pizza is yummy.|Pizza ngon lắm.
+Tom: Mmm! The popcorn is yummy, too.|Ừm! Bỏng ngô cũng ngon nữa.
+? Hôm nay là sinh nhật ai?|Linh|Tom|Mai|Linh nói "my birthday party".
+? Tom khen món nào ngon?|🍿|🍝|🍰|The popcorn is yummy, too.
+C Yummy, yummy|Ngon, ngon quá
+Pizza, pizza, hot, hot, hot,|Pizza, pizza, nóng, nóng, nóng,
+Popcorn popping in the pot.|Bỏng ngô nổ bụp trong nồi.
+Pasta, pasta, on my plate,|Mì Ý, mì Ý, trên đĩa mình,
+Yummy, yummy! It tastes great!|Ngon, ngon quá! Tuyệt vời ghê!
+J Tiệc sinh nhật tưởng tượng|Vẽ ba món em muốn có trong tiệc.|Mời bạn nếm thử bằng động tác.|Nói: The … is yummy!
+@2
+D Các bạn chơi ở sân sau nhà.
+Mai: Is Nam flying a kite?|Nam đang thả diều à?
+Leo: No, he isn't. He's riding a bike.|Không. Bạn ấy đang đi xe đạp.
+Mai: Is Lan playing with the kitten?|Lan đang chơi với mèo con à?
+Leo: Yes, she is.|Đúng rồi.
+? Nam đang làm gì?|Đi xe đạp|Thả diều|Chơi với mèo|He's riding a bike.
+? Lan đang chơi với con gì?|🐱|🐶|🐦|Kitten là mèo con.
+C Fly, kite, fly|Bay lên, diều ơi
+Is she flying a kite so high?|Bạn ấy thả diều cao thật cao à?
+Yes, she is! Fly, kite, fly!|Đúng rồi! Bay lên, diều ơi!
+Is he playing in the tree?|Bạn ấy chơi ở trên cây à?
+No, he isn't. He's with me!|Không phải. Bạn ấy ở cạnh mình!
+J Diều giấy|Gấp một chiếc diều nhỏ, gắn đuôi bằng dây.|Cầm diều chạy ngoài sân.|Hỏi bạn: Is he / she flying a kite?
+@3
+D Gia đình Leo ở bãi biển.
+Leo: It's sunny. Let's swim!|Trời nắng. Mình bơi đi!
+Emma: Good idea. Look at the sea!|Hay đấy. Nhìn biển kìa!
+Leo: I have a shell for you.|Mình có vỏ sò cho cậu này.
+Emma: Thank you! Let's play in the sand.|Cảm ơn cậu! Mình chơi trên cát đi.
+? Thời tiết thế nào?|☀️|🌧️|❄️|It's sunny là trời nắng.
+? Leo tặng Emma cái gì?|🐚|⛵|🪁|Shell là vỏ sò.
+C Let's go to the sea|Đi biển thôi
+Let's go, let's go to the sea,|Đi nào, đi ra biển nào,
+Let's swim and sail, you and me.|Mình bơi, mình lái thuyền nhé.
+Shells and sand and sunny sky,|Vỏ sò, cát và trời nắng,
+Wave your hand and say goodbye!|Vẫy tay chào tạm biệt nha!
+J Bãi biển trong hộp|Trải giấy vàng làm cát, giấy xanh làm biển.|Vẽ vỏ sò và thuyền buồm.|Rủ bạn: Let's swim! Let's sail!
+@4
+D Lan và bố đi về quê.
+Dad: What can you see?|Con thấy gì nào?
+Lan: I can see a river and a road.|Con thấy một dòng sông và con đường.
+Dad: Look at the sky!|Nhìn lên trời kìa!
+Lan: Wow! I can see a rainbow!|Ồ! Con thấy cầu vồng!
+? Trên trời có gì?|🌈|☀️|🪁|Rainbow là cầu vồng.
+? Lan thấy gì trước tiên?|Dòng sông và con đường|Con bò và cánh đồng|Ngôi nhà|A river and a road.
+C Rainbow, rainbow|Cầu vồng ơi
+Rainbow, rainbow in the sky,|Cầu vồng trên trời cao,
+Over the river, up so high.|Bắc qua sông, cao thật cao.
+What can you see down the road?|Bạn thấy gì dọc con đường?
+I can see a cow, and a cow says "Moo!"|Mình thấy bò, bò kêu "Um bò!"
+J Bức tranh đồng quê|Vẽ sông, đường, cánh đồng và cầu vồng.|Bạn hỏi: What can you see?|Em trả lời: I can see a …
+@5
+D Giờ đố vui trong lớp.
+Miss Hoa: What's Minh doing?|Minh đang làm gì thế?
+Mai: He's answering a question.|Bạn ấy đang trả lời câu hỏi ạ.
+Miss Hoa: And what's Lan doing?|Còn Lan đang làm gì?
+Mai: She's colouring a square.|Bạn ấy đang tô màu hình vuông ạ.
+? Minh đang làm gì?|Trả lời câu hỏi|Tô màu|Hát|He's answering a question.
+? Lan tô màu hình gì?|🟥|🔴|🔺|Square là hình vuông.
+C Quiz time|Giờ đố vui
+Quiz, quiz, it's time for a quiz,|Đố vui, đến giờ đố vui,
+What's the answer? What's this?|Đáp án là gì? Đây là gì?
+She's asking a question, he's colouring a square,|Bạn này hỏi, bạn kia tô,
+Hands up, hands up in the air!|Giơ tay, giơ tay lên nào!
+J Ai đang làm gì?|Một bạn làm động tác: tô màu, vẽ, đọc.|Cả nhóm hỏi: What's he / she doing?|Trả lời: He's … / She's …
+@6
+D Minh thăm nông trại của chú.
+Minh: Is there an ox on the farm?|Ở nông trại có bò đực không ạ?
+Uncle: Yes, there is. It's big.|Có chứ. Nó to lắm.
+Minh: Is there a fox?|Có cáo không ạ?
+Uncle: No, there isn't. But there's a hen in the box!|Không. Nhưng có gà mái ở trong hộp!
+? Nông trại có con gì to?|🐂|🦊|🐱|Ox là con bò đực.
+? Con gì ở trong hộp?|🐔|🦊|🐂|There's a hen in the box.
+C Fox in a box|Cáo trong hộp
+Is there a fox in the box?|Có con cáo ở trong hộp không?
+No, there isn't. There's an ox!|Không đâu. Có con bò đực!
+An ox in a box? Oh no, no, no!|Bò ở trong hộp? Ôi, không, không!
+Open the box and let it go!|Mở hộp ra cho nó đi thôi!
+J Trong hộp có gì?|Giấu một con thú đồ chơi vào hộp.|Bạn đoán: Is there a … in the box?|Trả lời: Yes, there is. / No, there isn't.
+@7
+D Bữa sáng trong bếp.
+Tom: Pass me the jam, please, Mum.|Mẹ đưa con lọ mứt với ạ.
+Mum: Here you are.|Của con đây.
+Tom: Thank you. Pass me the juice, please.|Con cảm ơn. Mẹ đưa con nước ép với ạ.
+Mum: Here you are. Drink up!|Của con đây. Uống hết nhé!
+? Tom xin món gì đầu tiên?|Mứt|Nước ép|Thạch|Pass me the jam, please.
+? Khi đưa đồ cho ai, em nói gì?|Here you are.|How are you?|Goodbye.|Here you are là của bạn đây.
+C Jelly on a plate|Thạch trên đĩa
+Jelly, jelly on a plate,|Thạch, thạch ở trên đĩa,
+Wibble, wobble, it can't wait!|Rung rinh, rung rinh, đợi chẳng nổi!
+Pass me the jam, pass me the bread,|Đưa mình mứt, đưa bánh mì,
+Juice for you, juice for Ted!|Nước ép cho bạn, cho Ted nữa!
+J Bàn ăn lịch sự|Bày cốc, đĩa, hộp sữa lên bàn.|Xin đồ: Pass me the …, please.|Đưa đồ: Here you are.
+@8
+D Các bạn chơi ở làng.
+Nam: Can you play volleyball?|Cậu chơi bóng chuyền được không?
+Emma: Yes, I can. It's fun.|Được chứ. Vui lắm.
+Nam: Can you draw a van?|Cậu vẽ xe tải nhỏ được không?
+Emma: No, I can't. But I can draw a cat.|Không. Nhưng mình vẽ được mèo.
+? Emma chơi được môn gì?|🏐|⚽|🏀|Volleyball là bóng chuyền.
+? Emma vẽ được gì?|🐱|🚐|🐶|I can draw a cat.
+C Can you? Can you?|Bạn làm được không?
+Can you drive a big blue van?|Bạn lái xe tải nhỏ được không?
+No, I can't. But Daddy can!|Không. Nhưng bố mình lái được!
+Can you play and can you draw?|Bạn chơi và vẽ được không?
+Yes, I can! I can do more!|Được chứ! Mình làm được nhiều hơn!
+J Tài năng của em|Viết ba hành động ra ba mảnh giấy.|Hỏi bạn: Can you …?|Bạn làm thử và nói: Yes, I can.
+@9
+D Ở cửa hàng tạp hoá.
+Shopkeeper: What do you want?|Cháu muốn mua gì?
+Linh: I want some yogurt, please.|Cháu muốn mua sữa chua ạ.
+Shopkeeper: Here you are. And you?|Của cháu đây. Còn cháu?
+Leo: I want some yams.|Cháu muốn mua khoai lang ạ.
+? Linh muốn mua gì?|Sữa chua|Khoai lang|Con quay|I want some yogurt.
+? Leo muốn mua gì?|Khoai lang|Sữa chua|Sữa tươi|I want some yams.
+C Yo-yo song|Bài vần yo-yo
+Yo-yo, yo-yo, up and down,|Yo-yo, yo-yo, lên rồi xuống,
+Yams and yogurt in the town.|Khoai và sữa chua ở phố.
+What do you want? What do you say?|Bạn muốn gì? Bạn nói sao?
+I want some yams for lunch today!|Mình muốn khoai cho bữa trưa!
+J Đi cửa hàng|Bày đồ ăn thật hoặc tranh lên bàn.|Người bán hỏi: What do you want?|Người mua nói: I want some …
+@10
+D Minh và Mai ở sở thú.
+Mai: Do you like the zoo?|Cậu thích sở thú không?
+Minh: Yes, I do. I like zebras.|Có. Mình thích ngựa vằn.
+Mai: Do you like zebus?|Cậu thích bò u không?
+Minh: No, I don't. They're so big!|Không. Chúng to quá!
+? Minh thích con gì?|🦓|🐂|🦁|I like zebras.
+? Vì sao Minh không thích bò u?|Chúng to quá|Chúng nhỏ quá|Chúng ồn quá|They're so big!
+C Zebra, zebra|Ngựa vằn ơi
+Zebra, zebra at the zoo,|Ngựa vằn, ngựa vằn ở sở thú,
+Black and white, I like you!|Trắng và đen, mình thích bạn!
+Do you like zebus? Yes, I do!|Bạn thích bò u không? Có chứ!
+Big and strong, they say "Moo!"|To và khoẻ, chúng kêu "Um bò!"
+J Phỏng vấn nhỏ|Chuẩn bị năm tranh con vật.|Hỏi ba người: Do you like …?|Đánh dấu Yes, I do. hoặc No, I don't.
+@11
+D Sân chơi giờ nghỉ.
+Emma: What are they doing?|Các bạn ấy đang làm gì thế?
+Tom: They're riding bikes.|Các bạn đang đi xe đạp.
+Emma: And what are Lan and Mai doing?|Còn Lan và Mai đang làm gì?
+Tom: They're on the slide. They're happy!|Các bạn ở cầu trượt. Các bạn vui lắm!
+? Các bạn đang đi xe gì?|🚲|🚗|🚌|Riding bikes là đi xe đạp.
+? Lan và Mai ở đâu?|Trên cầu trượt|Trên xe đạp|Trong lớp|They're on the slide.
+C Up the slide|Lên cầu trượt
+Up the ladder, down the slide,|Trèo lên thang, trượt xuống nào,
+They're riding bikes from side to side.|Các bạn đạp xe qua lại.
+What are they doing? Look at them play!|Các bạn làm gì? Nhìn kìa, chơi vui!
+They're driving toy cars every day!|Ngày nào cũng lái xe đồ chơi!
+J Tượng biết cử động|Hai bạn cùng làm một động tác.|Cả nhóm hỏi: What are they doing?|Trả lời: They're …
+@12
+D Quán của mẹ Emma.
+Emma: Where's the cake, Mum?|Bánh ngọt đâu mẹ ơi?
+Mum: The cake is on the table.|Bánh ở trên bàn.
+Emma: And the grapes?|Còn nho ạ?
+Mum: The grapes are on the table, too.|Nho cũng ở trên bàn.
+? Bánh ngọt ở đâu?|Trên bàn|Trong hộp|Dưới ghế|On the table là trên bàn.
+? Câu nào đúng?|The grapes are on the table.|The grapes is on the table.|The grapes am on the table.|Nhiều quả nho dùng are.
+C On the table|Ở trên bàn
+The cake is on the table,|Bánh ngọt ở trên bàn,
+The tea is on the table.|Trà cũng ở trên bàn.
+The grapes are on the table, too,|Nho cũng ở trên bàn nữa,
+One for me and one for you!|Một cho mình, một cho bạn!
+J Quán nhỏ của em|Bày bánh, trà, nho đồ chơi lên bàn.|Bạn hỏi: Where is … ? / Where are … ?|Nói: The … is / are on the table.
+@13
+D Giờ Toán vui.
+Miss Hoa: What number is it?|Đây là số mấy?
+Nam: It's eleven.|Số mười một ạ.
+Miss Hoa: Good. And eleven and one?|Giỏi. Vậy mười một thêm một?
+Nam: It's twelve!|Là mười hai ạ!
+? Số đầu tiên là số mấy?|11|12|13|Eleven là 11.
+? Mười một thêm một bằng mấy?|twelve|thirteen|fifteen|Twelve là 12.
+C Eleven, twelve|Mười một, mười hai
+Eleven, twelve, dig and delve,|Mười một, mười hai, cùng đào đất,
+Thirteen, fourteen, trees are green.|Mười ba, mười bốn, cây xanh tươi.
+What number is it? Look and see,|Số mấy đây? Nhìn kỹ nào,
+It's fifteen! Count with me!|Là mười lăm! Đếm cùng mình!
+J Nhảy ô số|Viết số 11 đến 15 xuống sàn bằng phấn hoặc giấy.|Bạn hỏi: What number is it?|Nhảy vào ô và nói: It's …
+@14
+D Mai kể về gia đình.
+Tom: Is this your brother?|Đây là anh cậu à?
+Mai: Yes. He's sixteen.|Ừ. Anh ấy mười sáu tuổi.
+Tom: How old is your sister?|Chị cậu mấy tuổi?
+Mai: She's nineteen.|Chị ấy mười chín tuổi.
+? Anh của Mai mấy tuổi?|16|17|19|He's sixteen.
+? Chị của Mai mấy tuổi?|19|16|20|She's nineteen.
+C How old is he?|Anh ấy mấy tuổi?
+How old is your brother? He's sixteen,|Anh bạn mấy tuổi? Mười sáu,
+How old is your sister? She's eighteen.|Chị bạn mấy tuổi? Mười tám.
+Grandmother, grandmother, how about you?|Bà ơi bà, còn bà thì sao ạ?
+I am young, I am seventy-two!|Bà còn trẻ, bà bảy mươi hai!
+J Cây gia đình|Vẽ ông bà, bố mẹ, anh chị em.|Ghi số tuổi cạnh mỗi người.|Bạn hỏi: How old is your …?
+@15
+D Leo đi mua quần áo với bố.
+Leo: Where are the shoes?|Giày ở đâu ạ?
+Dad: Over there.|Ở đằng kia.
+Leo: And where are the shorts?|Còn quần đùi ở đâu ạ?
+Dad: Over there. Near the shirts.|Ở đằng kia. Gần áo sơ mi.
+? Leo hỏi món gì đầu tiên?|👟|🩳|👕|Where are the shoes?
+? Quần đùi ở gần đâu?|Áo sơ mi|Giày|Mũ|Near the shirts.
+C Where are my shoes?|Giày của mình đâu?
+Where are my shoes? Where are my shorts?|Giày mình đâu? Quần đùi mình đâu?
+Over there, by the door!|Ở đằng kia, cạnh cái cửa!
+One shoe, two shoes, red and blue,|Một chiếc, hai chiếc, đỏ và xanh,
+Put them on and dance with you!|Xỏ vào chân, nhảy cùng bạn!
+J Tủ đồ bí ẩn|Để giày, áo, quần ở các góc phòng.|Bạn hỏi: Where are the …?|Chỉ tay và nói: Over there.
+@16
+D Buổi tối ở khu cắm trại.
+Lan: Is Minh near the tent?|Minh ở gần lều à?
+Emma: No, he isn't. He's near the campfire.|Không. Bạn ấy ở gần đống lửa trại.
+Lan: Is Mai near the fence?|Mai ở gần hàng rào à?
+Emma: Yes, she is. She has a blanket.|Đúng rồi. Bạn ấy có một cái chăn.
+? Minh ở gần đâu?|Đống lửa trại|Cái lều|Hàng rào|He's near the campfire.
+? Mai có gì?|Cái chăn|Ấm trà|Cái lều|She has a blanket.
+C Campfire night|Đêm lửa trại
+Is he near the tent? Yes, he is,|Bạn ấy gần lều à? Đúng rồi,
+Is she near the fire? Yes, she is.|Bạn ấy gần lửa à? Đúng rồi.
+Tea in the teapot, nice and hot,|Trà trong ấm, thơm và nóng,
+A warm, warm blanket, that's my spot!|Chăn ấm áp, chỗ của mình!
+J Cắm trại trong nhà|Dùng chăn và ghế dựng một cái lều.|Đứng ở gần lều, gần bàn, gần cửa.|Hỏi: Is he / she near the …?

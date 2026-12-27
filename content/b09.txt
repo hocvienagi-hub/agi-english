@@ -1,0 +1,620 @@
+# Lớp 9
+@1
+D Ann đến thăm làng gốm quê Mi.
+Ann: Your community is so lively, Mi. Is this where you grew up?|Khu cậu sống nhộn nhịp thật, Mi. Cậu lớn lên ở đây à?
+Mi: Yes. My family has lived in this craft village for generations.|Ừ. Nhà mình sống ở làng nghề này đã nhiều đời.
+Ann: What's it famous for?|Làng nổi tiếng về gì?
+Mi: Pottery. My grandfather is an artisan, and he set up the workshop fifty years ago.|Đồ gốm. Ông mình là nghệ nhân và mở xưởng từ năm mươi năm trước.
+Ann: I'd love to make a bowl, but I don't know how to use the wheel.|Mình muốn làm một cái bát quá, nhưng không biết dùng bàn xoay thế nào.
+Mi: Grandpa will show you what to do. Ask him where to put your hands.|Ông sẽ chỉ cậu phải làm gì. Cứ hỏi ông đặt tay ở đâu.
+Ann: Oh no, mine looks like a pancake!|Ôi, cái của mình trông như bánh rán!
+Mi: Perfect. We'll call it a plate and hand it down to your grandchildren!|Hoàn hảo. Gọi nó là đĩa rồi truyền lại cho cháu cậu nhé!
+? What is Mi's village famous for?|Pottery|Silk|Paper|Làng nổi tiếng về đồ gốm.
+? Who set up the workshop?|Mi's grandfather|Ann|Mi's father|He set up the workshop fifty years ago.
+E Seeking help|Nhờ giúp đỡ
+A: Excuse me, could you help me? I don't know how to get to the museum.|Xin lỗi, bạn giúp mình được không? Mình không biết đường đến bảo tàng.
+B: Of course. Go past the post office and turn left.|Tất nhiên. Đi qua bưu điện rồi rẽ trái.
+A: Could you tell me where to buy tickets, too?|Bạn chỉ giúp mình mua vé ở đâu nữa được không?
+B: At the small window next to the gate.|Ở ô cửa nhỏ cạnh cổng.
+R Two special places to visit|Hai nơi đặc biệt nên ghé thăm
+A VILLAGE THAT SMELLS OF FLOWERS. An hour from the city centre, you will find a village where people have made incense for over a century. In sunny weather, red and yellow incense sticks are left to dry in the yards, and they look like giant flowers. The fragrance follows you home on your clothes. Artisans here will show you how to roll a stick by hand. Most visitors break the first five!
+A MARKET ON THE WATER. In the Mekong Delta, some sellers go to work by boat. The floating market begins before sunrise. To let customers know what to buy, each boat hangs its goods on a long pole: a pineapple, a pumpkin or a cabbage. Try the noodle soup, a local speciality. The cook will pass it to you from her boat, and she never spills a drop. Come early, because the market is almost over by nine.
+? What do the incense sticks look like in the yards?|Giant flowers|Long poles|Boats|They look like giant flowers.
+? Why do sellers hang goods on a pole?|To show what they sell|To dry them|To decorate the boat|To let customers know what to buy.
+? When does the market nearly end?|By nine|Before sunrise|At noon|The market is almost over by nine.
+S Giới thiệu đặc sản hoặc sản phẩm quê em
+- My hometown is well known for its silk.|Quê mình nổi tiếng về lụa.
+- We're trying to preserve this handicraft.|Chúng mình đang cố gìn giữ nghề thủ công này.
+- Visitors can learn how to make it themselves.|Du khách có thể học cách tự làm.
+- It's been handed down for five generations.|Nghề được truyền lại năm thế hệ.
+L Ba bạn nói về người giúp ích cho cộng đồng.
+Speaker One: The person I admire most is our garbage collector, Mrs Thu. She starts work at ten in the evening and finishes at four in the morning. Because of her, we wake up to a clean street.
+Speaker Two: In my neighbourhood, everybody knows Mr Loc, the electrician. After the storm last year, he repaired the lights in twelve houses and didn't ask for any money. My mum gave him a chicken instead.
+Speaker Three: I'd like to thank our delivery person, Tuan. He always remembers which neighbours are old, and he carries their parcels upstairs. He says it saves him from going to the gym!
+? When does Mrs Thu finish work?|At 4 a.m.|At 10 p.m.|At noon|Finishes at four in the morning.
+? What did Mr Loc do after the storm?|Repaired lights for free|Sold chickens|Cleaned the street|He repaired the lights in twelve houses.
+? What does Tuan joke about?|Not needing a gym|Being old|Losing parcels|It saves him from going to the gym!
+W Viết khoảng 100–120 từ về một người giúp ích cho cộng đồng mà em quý mến.
+The community helper I like most is Mr Hung, a firefighter in my neighbourhood. He is about forty years old, and he has worked at the local fire station for fifteen years. His job is dangerous, but he is always calm and friendly. Last summer, a fire broke out in a small shop on our street. Mr Hung and his team arrived within ten minutes. He carried an old woman out of the building, and nobody was hurt. He also visits our school every year. He teaches us how to prevent fires and what to do in an emergency. I admire him because he looks after everyone in the community and never expects a reward. When I grow up, I hope to be as brave as him.
+/ She asked me how to make a conical hat.|Cô ấy hỏi mình cách làm nón lá.
+/ We don't know where to park the car.|Chúng mình không biết đỗ xe ở đâu.
+V firefighter|n|lính cứu hoả
+V police officer|n|cảnh sát
+V suburb|n|vùng ngoại ô
+V original|a|nguyên bản, ban đầu
+V hand down|v|truyền lại
+V look round|v|đi xem quanh
+V cut down on|v|cắt giảm
+J Người hùng thầm lặng|Chọn một người giúp ích cho khu em ở.|Phỏng vấn: công việc, giờ làm, điều vui và khó.|Làm tấm thiệp cảm ơn và gửi tặng.
+@2
+D Trang kể với Ben về việc đi lại trong thành phố.
+Ben: You're late, Trang. Bad traffic again?|Cậu đến muộn, Trang. Lại tắc đường à?
+Trang: Yes. The roads around the construction site are terribly congested.|Ừ. Đường quanh công trường tắc kinh khủng.
+Ben: Why don't you take the bus?|Sao cậu không đi xe buýt?
+Trang: It's unreliable in rush hour. The later it is, the more crowded it gets.|Giờ cao điểm xe buýt thất thường lắm. Càng muộn càng đông.
+Ben: They're building a new metro line, aren't they?|Người ta đang xây tuyến tàu điện mới mà?
+Trang: Yes, it'll come into use next year. I can't wait!|Ừ, sang năm sẽ đưa vào sử dụng. Mình mong lắm!
+Ben: At least downtown is bustling and fun.|Ít ra khu trung tâm cũng nhộn nhịp và vui.
+Trang: True, but it's so dusty that my white shirt is grey by lunchtime.|Đúng, nhưng bụi đến mức áo trắng của mình thành xám trước bữa trưa.
+? Why was Trang late?|The roads were congested.|She missed the metro.|She overslept.|Các con đường quanh công trường bị tắc.
+? When will the metro line come into use?|Next year|Next week|It's running now|It'll come into use next year.
+E Offering help and responding|Đề nghị giúp đỡ và đáp lại
+A: You look lost. Can I help you with anything?|Trông bạn như bị lạc. Mình giúp gì được không?
+B: Yes, please. I'm looking for the metro station.|Vâng, nhờ bạn. Mình đang tìm ga tàu điện.
+A: It's just round the corner. Shall I carry that bag for you?|Ngay góc phố thôi. Để mình xách túi giúp nhé?
+B: That's very kind of you, but I can manage.|Bạn tốt quá, nhưng mình tự lo được.
+R Teens with ideas for better cities|Tuổi teen và ý tưởng cho thành phố tốt hơn
+Each year, a competition called "Young Minds, Better Cities" invites teenagers to solve a problem in their hometown. Here are two of this year's winning teams.
+The Bus Buddies, from a coastal city, noticed that people didn't use buses because they never knew when one would come. They created a simple app that shows where each bus is and how full it is. The more people used it, the more accurate it became. After three months, the number of passengers on two routes had gone up by a fifth.
+The Second Life team was worried about rubbish. They placed "swap shelves" in ten public places, where people can leave books, toys and clothes for others. "On the first day, somebody took a lamp and left a fishing rod," says the team leader, Vy, laughing. "On the second day, the fishing rod was gone. We knew it was working!"
+? What does the Bus Buddies app show?|Where buses are|Ticket prices|The weather|It shows where each bus is and how full it is.
+? What are "swap shelves" for?|Exchanging used things|Selling books|Collecting plastic|People can leave things for others.
+? Which team wanted to reduce rubbish?|Second Life|Bus Buddies|Both teams|The Second Life team was worried about rubbish.
+S Bàn về vấn đề của thành phố và giải pháp
+- The noisier the street is, the worse I sleep.|Phố càng ồn, mình ngủ càng kém.
+- Public amenities should be free for everyone.|Tiện ích công cộng nên miễn phí cho mọi người.
+- We could plant trees to make it less of a concrete jungle.|Ta có thể trồng cây để thành phố bớt là "rừng bê tông".
+- What makes a city liveable?|Điều gì làm một thành phố đáng sống?
+L Ba bạn trẻ nói về cuộc sống ở thành phố.
+Speaker One: I moved to the city to study. It's exciting because something is always going on. There are concerts, book fairs and food from everywhere. The only thing I miss is the stars; the city lights are too bright.
+Speaker Two: Living here is getting more and more expensive. I share a room with two other students, and it's smaller than my mum's kitchen. Still, there are more jobs here than in my hometown.
+Speaker Three: My problem is the air. On dusty days, my eyes get itchy and I have to wear a mask. I've started going to the park by the river every morning. The earlier I go, the fresher the air is.
+? What does Speaker One miss?|The stars|The food|The concerts|The only thing I miss is the stars.
+? What problem does Speaker Two mention?|High living costs|Bad air|Noise|Living here is getting more and more expensive.
+? Why do Speaker Three's eyes get itchy?|Because of the dust|Because of the lights|Because of the river|On dusty days, my eyes get itchy.
+W Viết đoạn văn 100–120 từ về những điều em thích hoặc không thích ở cuộc sống thành phố.
+Living in a city has both good and bad sides, but there are three things I dislike most. Firstly, the streets are always congested during rush hour. It takes my mother an hour to travel seven kilometres, and she is often tired when she gets home. Secondly, city life is noisy. There are construction sites near my house, so it is hard to concentrate on my homework. Thirdly, the cost of living is high. The closer you are to downtown, the more you have to pay for a small flat. However, I believe that cities will become more liveable if we build more metro lines and parks. Until then, I will keep my headphones close to me.
+/ The bigger the city is, the busier it gets.|Thành phố càng lớn càng bận rộn.
+/ Air pollution is getting worse and worse.|Ô nhiễm không khí ngày càng tệ.
+V pricey|a|đắt đỏ
+V learning space|n|không gian học tập
+V tram|n|tàu điện mặt đất
+V underground|n|tàu điện ngầm
+V leftover|n|thức ăn thừa
+V get around|v|đi lại quanh
+V come down with|v|bị (bệnh)
+J Bản thiết kế góc phố|Chụp hoặc vẽ một chỗ chưa ổn ở nơi em sống.|Đề xuất cách cải thiện, tính vật liệu cần dùng.|Trình bày mô hình "trước và sau".
+@3
+D Mai và Phong nói chuyện trước kỳ thi.
+Mai: You didn't come to the school club again, Phong. Is everything OK?|Cậu lại không đến câu lạc bộ, Phong. Mọi chuyện ổn chứ?
+Phong: Not really. I have two deadlines and an exam this week.|Không ổn lắm. Tuần này mình có hai hạn nộp bài và một bài thi.
+Mai: That sounds stressful. Have you given priority to any of them?|Căng thật. Cậu đã ưu tiên việc nào chưa?
+Phong: No. I start everything and finish nothing.|Chưa. Việc gì mình cũng bắt đầu mà chẳng xong việc nào.
+Mai: If you want to feel better, you should make a plan and take breaks.|Nếu muốn khá hơn, cậu nên lập kế hoạch và nghỉ giải lao.
+Phong: Breaks? I don't have time for breaks!|Nghỉ á? Mình làm gì có thời gian mà nghỉ!
+Mai: And your phone? How many hours a day?|Thế còn điện thoại? Mỗi ngày mấy tiếng?
+Phong: Three … OK, I may have found some time.|Ba tiếng… Được rồi, hình như mình vừa tìm ra thời gian.
+? What does Mai suggest?|Make a plan and take breaks|Quit the exam|Buy a phone|You should make a plan and take breaks.
+? What takes three hours of Phong's day?|His phone|His club|His homework|Phong dùng điện thoại ba tiếng mỗi ngày.
+E Asking for repetition|Nhờ nhắc lại
+A: The counsellor's office is on the third floor, room 305.|Phòng tư vấn ở tầng bốn, phòng 305.
+B: Could you say that again, please?|Bạn nhắc lại giúp mình được không?
+A: Room 305, on the third floor.|Phòng 305, tầng bốn.
+B: Sorry, I didn't catch the time. When does it open?|Xin lỗi, mình chưa nghe rõ giờ. Mấy giờ mở cửa?
+R A star who learnt to slow down|Ngôi sao học cách sống chậm lại
+Linh Dan was seventeen when her first song became a hit. Suddenly, she had school in the morning, dance practice in the afternoon and shows at night. "I slept four hours a day," she remembers. "I was in a bad mood all the time. One day, I forgot the words of my own song on stage."
+Her mother took her to see a counsellor. Together, they made a list of everything Dan did in a week and coloured it: red for things she had to do, green for things she loved and grey for things that didn't matter. "There was a lot of grey," she says.
+Now her life is well-balanced. She turns off her phone at ten, has breakfast with her family and keeps Sundays free. She has fewer shows but accomplishes more. Her advice for teenagers is simple: "If you want to look after others, you must look after your mental health first. And if you forget the words, just smile and let the audience sing!"
+? What happened to Dan on stage?|She forgot the words.|She fell asleep.|She lost her phone.|I forgot the words of my own song on stage.
+? What did grey mean on her list?|Things that didn't matter|Things she loved|Things she had to do|Grey for things that didn't matter.
+? What does she keep free?|Sundays|Mornings|Evenings|Keeps Sundays free.
+S Cho lời khuyên về quản lý thời gian
+- If you have too many tasks, you should set priorities.|Nếu quá nhiều việc, bạn nên đặt thứ tự ưu tiên.
+- You can turn off notifications to avoid distractions.|Bạn có thể tắt thông báo để tránh xao nhãng.
+- If you feel anxious, you can talk to a counsellor.|Nếu lo lắng, bạn có thể nói chuyện với thầy cô tư vấn.
+- Try to stay optimistic and get enough sleep.|Cố gắng lạc quan và ngủ đủ giấc.
+L Chuyên gia nói về quản lý thời gian.
+Host: Today we're talking with Dr Lan about time management. Dr Lan, why do so many teens miss deadlines?
+Dr Lan: Because they think a big task needs a big block of time. So they wait for it, and it never comes.
+Host: What should they do?
+Dr Lan: Break the task into small steps. If a step takes less than five minutes, you should do it at once.
+Host: And distractions?
+Dr Lan: Put your phone in another room. Work for twenty-five minutes, then rest for five.
+Host: Is it OK to do nothing sometimes?
+Dr Lan: Of course! You must write "free time" in your plan. If you don't, your work will eat it.
+? Why do teens wait to start big tasks?|They think they need a lot of time.|They are lazy.|They have no phone.|They think a big task needs a big block of time.
+? How long should each work session be?|25 minutes|5 minutes|2 hours|Work for twenty-five minutes.
+? What must be in the plan?|Free time|Extra homework|Phone calls|You must write "free time" in your plan.
+W Viết đoạn văn 100–120 từ khuyên cách quản lý thời gian hiệu quả.
+Managing time well is an important skill for teenagers. Here are some tips that work for me. First of all, you should write down all the tasks for the week and give priority to the most important ones. If a task is too big, you can divide it into smaller parts. Secondly, you should avoid distractions. When I study, I put my phone in the living room and close the door. Thirdly, you must take care of yourself. If you don't sleep enough, you may feel tired and work more slowly. Finally, remember to keep some time for your hobbies and your family. A well-balanced plan helps you finish your work on time and stay in a good mood.
+/ If you want to be healthy, you must sleep enough.|Muốn khoẻ mạnh, bạn phải ngủ đủ.
+/ You can reduce stress if you exercise regularly.|Bạn có thể giảm căng thẳng nếu tập thể dục đều đặn.
+V fattening|a|gây béo
+V assignment|n|bài tập được giao
+V due date|n|hạn nộp
+V minimise|v|giảm thiểu
+V physical health|n|sức khoẻ thể chất
+V stressed out|a|căng thẳng
+V delay|v|trì hoãn
+J Thùng thư "Bạn ơi, mình lo"|Mỗi người viết ẩn danh một nỗi lo nhỏ.|Nhóm rút một lá, bàn và viết lời khuyên tử tế.|Dán các lời khuyên hay lên bảng lớp.
+@4
+D Tom hỏi Lan về chuyến thăm Cố đô.
+Tom: I called you at eight last night. What were you doing?|Tối qua tám giờ mình gọi cậu. Lúc đó cậu làm gì?
+Lan: I was watching a documentary about ancient monuments.|Mình đang xem phim tài liệu về các di tích cổ.
+Tom: You love the past, don't you?|Cậu mê quá khứ nhỉ?
+Lan: Yes. I wish I had a time machine! I'd visit the Imperial City of Hue.|Ừ. Ước gì mình có cỗ máy thời gian! Mình sẽ thăm Kinh thành Huế.
+Tom: Can't you just take a train?|Cậu đi tàu hoả là được mà?
+Lan: Ha ha, I did last week. While we were walking round the complex, it started to rain.|Ha ha, tuần trước mình đi rồi. Đang đi quanh quần thể thì trời đổ mưa.
+Tom: What a pity!|Tiếc nhỉ!
+Lan: Not at all. We walked barefoot in the old yard like children a hundred years ago.|Không hề. Bọn mình đi chân trần trong sân cổ như trẻ con trăm năm trước.
+? What was Lan doing at eight last night?|Watching a documentary|Walking in the rain|Taking a train|I was watching a documentary.
+? What does Lan wish she had?|A time machine|A camera|An umbrella|I wish I had a time machine!
+E Saying thank you and responding|Cảm ơn và đáp lại
+A: Thank you so much for showing me the old photos.|Cảm ơn bà nhiều vì cho cháu xem ảnh cũ.
+B: You're welcome. I enjoy talking about those days.|Không có gì. Bà thích kể chuyện ngày ấy.
+A: It was really kind of you to make tea, too.|Bà còn pha trà nữa, bà tốt quá.
+B: Don't mention it. Come again!|Có gì đâu. Lại đến chơi nhé!
+R Keeping heritage alive|Giữ cho di sản sống mãi
+Heritage is what one generation leaves to the next. Some of it is easy to see: temples, old streets and monuments. My Son, for example, is a complex of towers that the Cham people built over hundreds of years. Many towers were damaged, but experts from different countries are repairing them brick by brick.
+Other heritage has no walls. It lives in people: folk songs, recipes, festivals and the way we greet our elders. When an old singer dies and nobody has learnt her songs, a whole library disappears.
+So how can young people help? At a school in Bac Ninh, students take part in a Quan ho singing club. While they were preparing for a show last year, they recorded their grandparents' voices and put the songs online with English subtitles. Now people from twenty countries have listened to them. "I used to think these songs were boring," says one student. "I wish my great-grandmother could see how many fans she has now."
+? Who built My Son?|The Cham people|Students|Foreign experts|The Cham people built it over hundreds of years.
+? What does "heritage with no walls" include?|Folk songs and recipes|Temples|Old streets|Folk songs, recipes, festivals.
+? What did the students in Bac Ninh do?|Recorded their grandparents' songs|Repaired towers|Built a library|They recorded their grandparents' voices.
+S Kể về trường học ngày xưa
+- My grandma was living in a small village at that time.|Hồi ấy bà mình sống ở một ngôi làng nhỏ.
+- They walked to school barefoot.|Họ đi bộ chân đất đến trường.
+- I wish I could see her old classroom.|Ước gì mình được thấy lớp học cũ của bà.
+- Schools today have better facilities.|Trường học ngày nay cơ sở vật chất tốt hơn.
+L Cô giáo cũ kể về trường học ngày xưa.
+Mai: Grandma, what was school like when you were my age?
+Grandma: Very different, dear. We only studied for half a day because there weren't enough classrooms.
+Mai: What did your classroom look like?
+Grandma: It had mud walls and a roof of leaves. When it was raining, we moved our desks to the dry corner.
+Mai: Did you have textbooks?
+Grandma: Three students shared one. After dinner, we met at one house and studied under an oil lamp.
+Mai: That sounds hard.
+Grandma: It was, but we were happy. While the teacher was writing on the board, a chicken often walked in. Best lessons ever!
+? Why did they study for only half a day?|Not enough classrooms|They were tired|It rained|There weren't enough classrooms.
+? How many students shared a textbook?|Three|Two|Five|Three students shared one.
+? What sometimes entered the classroom?|A chicken|A dog|A cow|A chicken often walked in.
+W Viết đoạn văn 100–120 từ về cách người trẻ gìn giữ di sản.
+Young people can do many things to preserve our heritage. First, we should learn about it. When we visit a monument, we should read about its history before we take photos. Second, we can take part in traditional activities. For example, my friends and I joined a folk dance club last year, and we performed at the village festival. Third, we can use technology. We can make short videos about old crafts or record our grandparents' stories and share them online. Finally, we must protect historical places by not writing on walls or leaving rubbish. If every young person takes one small step, our heritage will be safe for the next generation.
+/ She was cooking when the lights went out.|Bà đang nấu ăn thì mất điện.
+/ I wish my grandparents lived with us.|Ước gì ông bà sống cùng nhà mình.
+V structure|n|công trình kiến trúc
+V observe|v|quan sát
+V castle|n|lâu đài
+V magnificent|a|tráng lệ
+V well preserved|a|được bảo tồn tốt
+V fortress|n|pháo đài
+V cooking pot|n|nồi nấu ăn
+J Hộp ký ức gia đình|Tìm một đồ vật cũ của ông bà.|Ghi âm câu chuyện về đồ vật ấy.|Triển lãm: đồ vật, ảnh và lời giới thiệu tiếng Anh.
+@5
+D Mi kể với Tom về chuyến lặn ngắm san hô.
+Tom: Have you ever been snorkelling, Mi?|Cậu đã bao giờ lặn ngắm san hô chưa, Mi?
+Mi: Yes, I've just come back from Nha Trang. We went on an eco-tour.|Rồi, mình vừa ở Nha Trang về. Nhà mình đi tour sinh thái.
+Tom: Lucky you! What was it like?|Sướng nhỉ! Thế nào?
+Mi: Amazing! The coral reef was full of colourful fish.|Tuyệt lắm! Rạn san hô đầy cá sặc sỡ.
+Tom: Weren't you scared?|Cậu không sợ à?
+Mi: At first I felt helpless because my mask filled with water.|Ban đầu mình thấy bất lực vì mặt nạ bị ngập nước.
+Tom: I've never tried it. The most exhilarating thing I've done is riding a buffalo.|Mình chưa thử bao giờ. Việc phấn khích nhất mình từng làm là cưỡi trâu.
+Mi: Really? Did it swim?|Thật à? Nó có bơi không?
+Tom: No, but I did. It threw me into the river!|Không, nhưng mình thì có. Nó hất mình xuống sông!
+? Where did Mi go snorkelling?|Nha Trang|Ha Long|Phu Quoc|I've just come back from Nha Trang.
+? What happened to Tom?|A buffalo threw him into the river.|He lost his mask.|He saw a shark.|It threw me into the river!
+E Making and responding to an apology|Xin lỗi và đáp lại
+A: I'm really sorry I'm late. I've missed your performance.|Mình rất xin lỗi vì đến muộn. Mình lỡ mất tiết mục của cậu rồi.
+B: Never mind. It was a bit embarrassing, actually!|Không sao. Thật ra cũng hơi xấu hổ!
+A: I apologise for not calling, too.|Mình cũng xin lỗi vì không gọi điện.
+B: That's all right. Let's get some ice cream.|Ổn mà. Mình đi ăn kem đi.
+R Five days as a soldier|Năm ngày làm chiến sĩ
+Have you ever got up at five o'clock in summer, on purpose? I have. Last July, I joined an army-like course with ninety other teenagers. My mother said it would be memorable. She was right.
+On the first morning, we had three minutes to make our beds. The leader looked at mine and asked if a cat had slept there. We marched, learnt basic first aid and cooked for the whole team. On the third day, we explored a forest and had to find our way back without phones. We walked in circles for two hours, but nobody gave up.
+The last night was the best part. We sat around a fire and each of us talked about a person we wanted to thank. Many of us cried, and it wasn't embarrassing at all.
+Since then, I have become more independent. I've made my bed every day, and the cat hasn't complained once.
+? How long did they have to make their beds?|Three minutes|Five minutes|Two hours|We had three minutes to make our beds.
+? What happened on the third day?|They explored a forest.|They sat around a fire.|They went home.|On the third day, we explored a forest.
+? How has the writer changed?|More independent|More afraid|Lazier|I have become more independent.
+S Kể về trải nghiệm đáng nhớ
+- I've been to Ba Na Hills twice.|Mình đã đến Bà Nà hai lần.
+- It was the most memorable trip I've ever had.|Đó là chuyến đi đáng nhớ nhất của mình.
+- Have you ever performed in front of the whole campus?|Bạn đã bao giờ biểu diễn trước cả trường chưa?
+- I haven't tried rock climbing yet.|Mình chưa thử leo núi đá.
+L Hai bạn nói về những trải nghiệm không vui.
+Nam: I've had the worst day, Hoa.
+Hoa: What's happened?
+Nam: I gave a presentation in front of the whole class, and I forgot everything. I just stood there for a minute.
+Hoa: Oh dear. I know that feeling. Once I sent a message about my teacher to my teacher!
+Nam: No! What did you do?
+Hoa: I apologised at once. She laughed and said that at least my grammar was correct.
+Nam: What did you learn from it?
+Hoa: To check the name before I press "send". And you?
+Nam: I should write key words on small cards. And practise in front of my dog.
+? What happened during Nam's presentation?|He forgot everything.|He was late.|He laughed.|I forgot everything.
+? Who got Hoa's message?|Her teacher|Her mother|Nam|I sent a message about my teacher to my teacher!
+? What will Nam do next time?|Write key words on cards|Stay at home|Ask Hoa to speak|I should write key words on small cards.
+W Viết đoạn văn 100–120 từ kể về một trải nghiệm đáng nhớ của em.
+The most memorable experience I have ever had was climbing Fansipan with my father last summer. We started early in the morning when it was still foggy. The path was steep, and after three hours my legs were shaking. I wanted to give up, but my father gave me some chocolate and told me funny stories. We stopped many times to look at the clouds below us. When we finally reached the top, I felt exhilarated. We were cold and tired, but the view was amazing. I have learnt from the trip that I am stronger than I think. I have climbed two other mountains since then, but that one is still my favourite.
+/ I have never seen such a beautiful reef.|Mình chưa từng thấy rạn san hô nào đẹp thế.
+/ Have you finished your presentation yet?|Bạn đã làm xong bài thuyết trình chưa?
+V bodyboarding|n|lướt ván nằm
+V rock climbing|n|leo núi đá
+V skydiving|n|nhảy dù
+V theme|n|chủ đề
+V thrilling|a|ly kỳ, hồi hộp
+V touching|a|cảm động
+V confidence|n|sự tự tin
+J Bản đồ trải nghiệm|Vẽ dòng thời gian năm trải nghiệm của em.|Hỏi bạn: Have you ever …? và ghi lại.|Trình bày trải nghiệm thú vị nhất của nhóm.
+@6
+D Trang nói chuyện với bà về lối sống xưa và nay.
+Trang: Grandma, did you live in an extended family when you were young?|Bà ơi, hồi trẻ bà sống trong gia đình nhiều thế hệ ạ?
+Grandma: Yes, fifteen people in one house! Privacy didn't exist.|Ừ, mười lăm người một nhà! Làm gì có sự riêng tư.
+Trang: Wow! And did children choose their own careers?|Ôi! Thế con cái có được tự chọn nghề không ạ?
+Grandma: No. Families were more hierarchical. My father decided everything.|Không. Gia đình ngày ấy trên dưới rõ lắm. Bố bà quyết định hết.
+Trang: Things are more democratic now. Mum and Dad promised to support my dream.|Giờ dân chủ hơn rồi ạ. Bố mẹ hứa ủng hộ ước mơ của cháu.
+Grandma: Good. I wanted to be a singer, you know.|Tốt quá. Ngày xưa bà muốn làm ca sĩ đấy.
+Trang: Really? Would you like to try karaoke tonight?|Thật ạ? Tối nay bà thử hát karaoke nhé?
+Grandma: Finally, freedom!|Cuối cùng cũng được tự do!
+? How many people lived in Grandma's house?|Fifteen|Five|Fifty|Fifteen people in one house!
+? What did Grandma want to be?|A singer|A teacher|A doctor|I wanted to be a singer.
+E Making promises|Hứa hẹn
+A: You haven't called me for two weeks.|Hai tuần rồi cháu không gọi cho bà đấy.
+B: I'm sorry, Grandma. I promise to call you every Sunday.|Cháu xin lỗi bà. Cháu hứa Chủ nhật nào cũng gọi.
+A: Every Sunday?|Chủ nhật nào cũng gọi à?
+B: Yes, I give you my word.|Vâng, cháu giữ lời ạ.
+R Three generations, three ways of learning|Ba thế hệ, ba cách học
+My grandfather, my mother and I all studied in the same town, but our school days could not be more different.
+Grandfather learnt by listening and memorising. The teacher spoke, and forty students wrote down every word. Nobody dared to ask questions. He can still recite whole poems, and he enjoys doing it at breakfast.
+My mother's generation had more books and some freedom to discuss. She remembers spending hours in the library to find one piece of information. "If the book was out, you had to wait a week," she says.
+I can find the same information in ten seconds. We learn by doing projects, working in groups and giving presentations. However, I sometimes avoid thinking hard because the answer is so easy to find.
+Last month, the internet stopped working while I was preparing for a literature test. I asked my grandfather to help me. He didn't need to look anything up.
+? How did the grandfather learn?|By memorising|By doing projects|In the library|By listening and memorising.
+? What did the mother have to do if a book was out?|Wait a week|Buy it|Ask questions|You had to wait a week.
+? What does the ending show?|Old ways are still useful.|The internet is always best.|Grandfather is lazy.|Khi mất mạng, trí nhớ của ông vẫn giúp được.
+S So sánh cuộc sống xưa và nay
+- Young people want to have more privacy.|Người trẻ muốn có nhiều sự riêng tư hơn.
+- My parents agreed to let me choose my subjects.|Bố mẹ đồng ý cho mình tự chọn môn học.
+- We enjoy eating dinner together.|Nhà mình thích ăn tối cùng nhau.
+- The nuclear family has replaced the extended family in cities.|Ở thành phố, gia đình hạt nhân đã thay thế gia đình nhiều thế hệ.
+L Tâm hỏi ông về cuộc sống gia đình ngày trước.
+Tam: Grandpa, was life hard when Dad was a boy?
+Grandpa: Yes, but we were happy. Your grandma and I worked in the fields, and your dad looked after the buffalo.
+Tam: Did he help with the cooking?
+Grandpa: He tried! Once he decided to surprise us with dinner and burned the rice. We ate it anyway.
+Tam: What did you do in the evenings?
+Grandpa: There was no TV. We sat in the yard, and I told stories about the stars. Neighbours often came to listen.
+Tam: That sounds nicer than our evenings. Everyone looks at a screen now.
+Grandpa: Then let's turn off the TV tonight. The stars are still there.
+? What did Tam's dad look after?|The buffalo|The baby|The house|Your dad looked after the buffalo.
+? What did the family do in the evenings?|Told stories in the yard|Watched TV|Worked in the fields|I told stories about the stars.
+? What does Grandpa suggest?|Turning off the TV|Buying a new TV|Cooking rice|Let's turn off the TV tonight.
+W Viết thư 100–120 từ kể cho bạn về thay đổi trong cuộc sống gia đình em.
+Dear Peter, Thanks for your email. You asked about changes in family life in my country, so here is my family's story. In the past, my father lived with his grandparents, parents, uncles and aunts. They worked in the fields and enjoyed telling stories in the evening. Nowadays, there are only four of us in our flat. My parents both go to work, and we share the housework. In the past, my great-grandfather made all the decisions, but now everyone can give opinions. My parents even let me choose my own subjects. We have more freedom and privacy, but I sometimes miss having many people around, so we try to visit my grandparents every month. How about your family? Best wishes, Tam
+/ They decided to live near their parents.|Họ quyết định sống gần bố mẹ.
+/ She doesn't mind sharing a room.|Cô ấy không ngại ở chung phòng.
+V opportunity|n|cơ hội
+V monk|n|nhà sư
+V promise|v|hứa
+V lifestyle|n|lối sống
+V conservative|a|bảo thủ, truyền thống
+V take notes|v|ghi chép
+V independent|a|độc lập
+J Phỏng vấn ba thế hệ|Chuẩn bị năm câu hỏi về ăn, ở, học, chơi.|Hỏi ông bà, bố mẹ và chính em.|Lập bảng so sánh, rút ra hai điều nên giữ lại.
+@7
+D Nick kể về buổi triển lãm ảnh thiên nhiên.
+Nick: I went to a photo exhibition on natural wonders yesterday.|Hôm qua mình đi triển lãm ảnh về kỳ quan thiên nhiên.
+Mai: How was it?|Thế nào?
+Nick: Amazing! The guide asked us if we had been to Ha Long Bay.|Tuyệt! Người hướng dẫn hỏi bọn mình đã đến vịnh Hạ Long chưa.
+Mai: What did you say?|Cậu nói gì?
+Nick: I said I had fallen off a boat there.|Mình bảo mình từng ngã khỏi thuyền ở đó.
+Mai: Ha ha! What was your favourite photo?|Ha ha! Cậu thích ảnh nào nhất?
+Nick: The Dolomites in Italy. The peaks turn pink at sunset. It's a paradise for climbers.|Dãy Dolomites ở Ý. Các đỉnh núi ửng hồng lúc hoàng hôn. Đó là thiên đường của dân leo núi.
+Mai: I asked my dad whether we could go there. He asked me whether I had a million dollars.|Mình hỏi bố xem nhà mình đi được không. Bố hỏi mình có một triệu đô không.
+? What did the guide ask Nick?|If he had been to Ha Long Bay|If he had a boat|If he was Italian|The guide asked us if we had been to Ha Long Bay.
+? When do the Dolomites turn pink?|At sunset|At noon|In winter|The peaks turn pink at sunset.
+E Asking for permission|Xin phép
+A: Excuse me, may I take a photo here?|Xin lỗi, cháu chụp ảnh ở đây được không ạ?
+B: Yes, you can, but please don't use the flash.|Được, nhưng đừng bật đèn flash nhé.
+A: Is it all right if I touch this stone?|Cháu chạm vào hòn đá này được không ạ?
+B: I'm afraid not. It's four hundred million years old.|E là không. Nó bốn trăm triệu năm tuổi rồi.
+R The Great Barrier Reef|Rạn san hô Great Barrier
+If you looked at Earth from space, you might see a thin blue-green line along the coast of Australia. It is the Great Barrier Reef, the largest living structure in the world. It stretches for more than 2,300 kilometres and is made up of nearly 3,000 smaller reefs and 900 islands.
+The reef possesses extraordinary biodiversity: about 1,500 kinds of fish, 400 types of coral, giant turtles, dolphins and even dugongs. Every year, some two million visitors come to dive, sail or simply admire it from a glass-bottomed boat.
+However, this underwater paradise is in danger. As the sea gets warmer, corals lose their colour and may die. Dirty water and careless tourists make things worse. Scientists say that urgent action is needed. Now there are strict rules: boats may stop only in certain places, and visitors must not touch the coral. A reporter once asked a guide if one touch really mattered. "One doesn't," the guide replied. "Two million do."
+? How long is the reef?|Over 2,300 km|900 km|3,000 km|More than 2,300 kilometres.
+? What happens when the sea gets warmer?|Corals lose their colour.|There are more fish.|Tourists leave.|Corals lose their colour and may die.
+? What does the guide mean?|Small actions add up.|Nobody should visit.|Touching is safe.|Hai triệu lần chạm nhỏ sẽ gây hại lớn.
+S Giới thiệu một kỳ quan thiên nhiên
+- It's an annual destination for thousands of climbers.|Đó là điểm đến hằng năm của hàng nghìn người leo núi.
+- The landscape is majestic, especially at dawn.|Phong cảnh hùng vĩ, nhất là lúc bình minh.
+- He asked me if the place was easy to access.|Anh ấy hỏi mình nơi đó có dễ đến không.
+- We need sustainable tourism to protect it.|Ta cần du lịch bền vững để bảo vệ nơi này.
+L Hướng dẫn viên giới thiệu một vườn quốc gia.
+Guide: Good morning, and welcome to Cuc Phuong, the oldest national park in Viet Nam. It was set up in 1962. The park is a home to more than two thousand kinds of plants and hundreds of animal species. The best time to visit is from December to April, when it's dry. If you come in late April, you may see thousands of white butterflies on the road. This morning, we'll walk seven kilometres to see a thousand-year-old tree. Yesterday, a boy asked me if the tree had a birthday party every year! After lunch, we'll visit the centre for endangered monkeys. Please speak softly and don't feed them. They already have a good cook.
+? When was the park set up?|In 1962|In 1982|In 1926|It was set up in 1962.
+? What can visitors see in late April?|White butterflies|Snow|Whales|Thousands of white butterflies on the road.
+? What will they do after lunch?|Visit the monkey centre|See the old tree|Go home|We'll visit the centre for endangered monkeys.
+W Viết đoạn văn 100–120 từ về một kỳ quan thiên nhiên của Việt Nam.
+Son Doong Cave is one of the most amazing natural wonders of Viet Nam. It is located in Phong Nha – Ke Bang National Park, Quang Tri Province. A local man found it by chance when he was looking for shelter from the rain in 1990 or 1991, and explorers entered it in 2009. The cave is so large that it has its own river, forest and clouds. To protect its ecosystem, only a small number of visitors can join a tour each year. Many people have asked if it is worth the trip, and those who have been there always say yes. I think we should continue to develop tourism there in a sustainable way so that future generations can admire it, too.
+/ She asked me if I had visited Phong Nha.|Cô ấy hỏi mình đã thăm Phong Nha chưa.
+/ They asked whether the mountain was dangerous.|Họ hỏi ngọn núi có nguy hiểm không.
+V admire|v|chiêm ngưỡng
+V explorer|n|nhà thám hiểm
+V hesitate|v|do dự
+V permit|v|cho phép
+V support|v|hỗ trợ
+V occur|v|xảy ra
+V magnificent|a|tráng lệ
+V development|n|sự phát triển
+J Bầu chọn kỳ quan|Mỗi nhóm đại diện một kỳ quan của Việt Nam.|Chuẩn bị ảnh, ba sự thật và một cách bảo vệ.|Tranh cử hai phút, cả lớp bỏ phiếu.
+@8
+D Gia đình Mi lên kế hoạch du lịch.
+Minh: Have you decided where to go for the holiday, Mi?|Cậu quyết định đi nghỉ ở đâu chưa, Mi?
+Mi: We're thinking of a homestay in Sa Pa which has a view of the valley.|Nhà mình đang nghĩ đến một homestay ở Sa Pa nhìn ra thung lũng.
+Minh: Nice! Did you use a travel agency?|Hay đấy! Cậu có đặt qua công ty du lịch không?
+Mi: No, we prefer self-guided tours. A package holiday has a fixed itinerary.|Không, nhà mình thích tự đi. Tour trọn gói có lịch trình cố định.
+Minh: True. My uncle, who loves sleeping, had to get up at five every day!|Đúng rồi. Chú mình, người mê ngủ, ngày nào cũng phải dậy lúc năm giờ!
+Mi: Poor him! We're going in the low season, so it's cheaper.|Tội chú! Nhà mình đi mùa thấp điểm nên rẻ hơn.
+Minh: And colder. Bring a jacket whose pockets are big enough for snacks.|Và lạnh hơn. Nhớ mang áo khoác có túi đủ to để đựng đồ ăn vặt.
+Mi: That's the best travel tip I've ever had!|Lời khuyên du lịch hay nhất mình từng nghe!
+? Why doesn't Mi want a package holiday?|The itinerary is fixed.|It's too short.|It's too cold.|A package holiday has a fixed itinerary.
+? Why is it cheaper for Mi's family?|It's low season.|They have a discount card.|They sleep in tents.|We're going in the low season.
+E Expressing obligation|Nói về việc bắt buộc
+A: Do I have to book the tickets in advance?|Tôi có phải đặt vé trước không?
+B: Yes, you must book at least three days ahead.|Có, bạn phải đặt trước ít nhất ba ngày.
+A: Do children have to pay, too?|Trẻ em có phải mua vé không?
+B: No, they don't have to.|Không, các bé không cần.
+R Which traveller are you?|Bạn là kiểu du khách nào?
+Not everyone travels for the same reason. Which of these people sounds like you?
+THE FOOD LOVER is a person who plans the day around meals. Museums can wait; the noodle shop which closes at ten can't. Food tours are becoming popular in cities such as Hue and Hoi An, where visitors go to the market with a cook and then prepare lunch together.
+THE SHOPPER travels with a small suitcase and comes home with three. Shopping tourism brings a lot of money to cities, but it can be ruinous for your wallet.
+THE HELPER joins volunteer tours. Nam, whose last holiday was in a mountain village, spent a week painting a school. "I've never been so tired or so happy," he says.
+THE CLICKER never leaves home. Virtual tours let you walk through famous museums on your screen. They are cheap, and there are no queues. The only problem is that you can't taste the food.
+? Where do food tours often begin?|At the market|At a museum|On a screen|Visitors go to the market with a cook.
+? What did Nam do on his holiday?|Painted a school|Shopped|Took a virtual tour|Spent a week painting a school.
+? What is one problem with virtual tours?|You can't taste the food.|They are expensive.|There are queues.|You can't taste the food.
+S Lên kế hoạch cho chuyến du lịch
+- I'd like a hotel which is close to the beach.|Mình muốn khách sạn gần biển.
+- Can you estimate the cost for three days?|Bạn ước tính chi phí ba ngày được không?
+- Is there a hop-on hop-off bus in the city?|Thành phố có xe buýt tham quan lên xuống tự do không?
+- The guide who we met last time was excellent.|Hướng dẫn viên lần trước rất tuyệt.
+L Nhân viên công ty du lịch tư vấn cho khách.
+Agent: Good morning, Green Travel. How can I help you?
+Mr Brown: I'm interested in your one-day tour to Trang An. What does it include?
+Agent: The bus leaves the city at half past seven. You arrive at ten and take a boat trip which lasts two and a half hours. After lunch, you can cycle around the village or climb to Mua Cave.
+Mr Brown: How many steps are there?
+Agent: Nearly five hundred, sir.
+Mr Brown: I think I'll cycle. How much is it?
+Agent: Nine hundred thousand dong per person, including lunch and tickets.
+Mr Brown: Do I have to pay today?
+Agent: You must pay half now and the rest on the bus.
+? What time does the bus leave?|7.30|10.00|2.30|The bus leaves at half past seven.
+? How long is the boat trip?|2.5 hours|1 hour|5 hours|Lasts two and a half hours.
+? What will Mr Brown do after lunch?|Cycle|Climb to Mua Cave|Swim|I think I'll cycle.
+W Viết đoạn văn 100–120 từ về hình thức du lịch em thích.
+The type of tourism that I like most is homestay tourism. Instead of staying in a hotel, visitors live with a local family for a few days. I like it for several reasons. First, it helps us learn about the culture of the area. Last year, my family stayed with a Tay family who taught us how to make five-coloured sticky rice. Second, it is not expensive, and the money goes directly to local people. Third, it is a chance to make new friends. The son of our host family, whose name is Phuc, still messages me every week. Of course, there may be no air conditioner or lift, but the warm welcome is worth more than that. I hope to go on a homestay holiday again soon.
+/ This is the brochure which I told you about.|Đây là tờ quảng cáo mình đã kể với bạn.
+/ The man whose bag was lost is my uncle.|Người đàn ông bị mất túi là chú mình.
+V world-famous|a|nổi tiếng thế giới
+V smooth|a|suôn sẻ
+V hunt|v|săn lùng
+V online app|n|ứng dụng trực tuyến
+V food tourism|n|du lịch ẩm thực
+V shopping tourism|n|du lịch mua sắm
+V work out|v|tính toán, tìm ra
+V tour guide|n|hướng dẫn viên
+J Tờ rơi du lịch quê em|Chọn một điểm đến ít người biết.|Viết lịch trình một ngày, chi phí, lưu ý.|Thiết kế tờ rơi gấp ba và chào mời khách.
+@9
+D Vy nhờ cô giáo giải thích về các "loại" tiếng Anh.
+Vy: Ms Rose, my friend in Singapore says "lah" at the end of her sentences. Is that English?|Cô Rose ơi, bạn em ở Singapore hay nói "lah" cuối câu. Đó có phải tiếng Anh không ạ?
+Ms Rose: Yes, it's a feature of Singapore English. There are many varieties of English.|Có chứ, đó là nét riêng của tiếng Anh Singapore. Có nhiều biến thể tiếng Anh lắm.
+Vy: So which one is correct?|Vậy loại nào mới đúng ạ?
+Ms Rose: They're all correct in the places where people use them.|Loại nào cũng đúng ở nơi người ta dùng nó.
+Vy: I once asked for "chips" in New York and got crisps!|Có lần ở New York em gọi "chips" mà lại được snack khoai tây!
+Ms Rose: Ha ha! That's a mistake which many British people make, too.|Ha ha! Nhiều người Anh cũng nhầm như thế đấy.
+Vy: I wish I had a perfect accent.|Ước gì em có giọng chuẩn.
+Ms Rose: Being clear matters more than having a perfect accent.|Nói rõ ràng quan trọng hơn giọng hoàn hảo.
+? What is "lah"?|A feature of Singapore English|A mistake|A kind of food|It's a feature of Singapore English.
+? What did Vy get when she asked for "chips"?|Crisps|French fries|Fish|I got crisps!
+E Wishing somebody luck and responding|Chúc may mắn và đáp lại
+A: I'm taking an English speaking test this afternoon.|Chiều nay mình thi nói tiếng Anh.
+B: Good luck! I'm sure you'll do well.|Chúc may mắn! Mình tin cậu sẽ làm tốt.
+A: Thank you. I'm a bit nervous.|Cảm ơn cậu. Mình hơi run.
+B: I'll keep my fingers crossed for you.|Mình sẽ cầu may cho cậu.
+R Three circles of English|Ba vòng tròn tiếng Anh
+Around 1.5 billion people speak English, but for most of them it is not their first language. In the 1980s, a language expert named Braj Kachru described the spread of English as three concentric circles, like the rings you see when you drop a stone into water.
+The Inner Circle includes countries where English is the first language of most people, such as the UK, the USA, Canada, Australia and New Zealand.
+The Outer Circle includes countries which were once British or American colonies, for example India, Singapore and the Philippines. There, English is often an official language that people use in schools, law and business. Many speakers are bilingual.
+The Expanding Circle includes countries like Viet Nam, China and Brazil, where people learn English as a foreign language. It is now the largest group of all. When a Vietnamese engineer and a Brazilian designer work together, they usually use English, and neither of them is from the Inner Circle. So whose language is English? Perhaps it belongs to everyone who uses it.
+? What do the circles look like?|Rings in water|A map|A tree|Like the rings you see when you drop a stone into water.
+? Which country is in the Outer Circle?|India|Canada|Viet Nam|India, Singapore and the Philippines.
+? What is the writer's idea at the end?|English belongs to all users.|Only the British own English.|English is too hard.|It belongs to everyone who uses it.
+S Nói về việc học tiếng Anh
+- The words that I find difficult are phrasal verbs.|Những từ mình thấy khó là cụm động từ.
+- I'd like to be fluent in English one day.|Mình muốn một ngày nào đó nói tiếng Anh trôi chảy.
+- I pick up new words from songs.|Mình học được từ mới qua bài hát.
+- Don't translate every word; get the main idea.|Đừng dịch từng từ; hãy nắm ý chính.
+L Hai bạn nói về khó khăn khi học tiếng Anh.
+Minh: How did you become so fluent, Lan?
+Lan: I wasn't always. In Grade 6, I was too shy to say a word.
+Minh: What changed?
+Lan: I started talking to myself in the mirror for five minutes a day. My brother thought I was crazy.
+Minh: My problem is listening. People speak so fast!
+Lan: Choose videos that have subtitles. Watch once with them and once without.
+Minh: And vocabulary? I learn twenty words a day and forget nineteen.
+Lan: Then learn five, but use them in sentences. A word that you use three times stays with you.
+Minh: OK. Mirror, mirror on the wall, who will be the most fluent of all?
+? What did Lan do every day?|Talked to herself in the mirror|Learnt twenty words|Watched TV with her brother|Talking to myself in the mirror for five minutes a day.
+? What is Minh's problem?|Listening|Writing|Reading|My problem is listening.
+? How should Minh learn new words?|Use them in sentences|Learn twenty a day|Write them once|Learn five, but use them in sentences.
+W Viết đoạn văn 100–120 từ về khó khăn khi học tiếng Anh và cách em khắc phục.
+Learning English is fun, but I have two main difficulties. The first one is pronunciation. There are sounds which do not exist in Vietnamese, such as the "th" in "think". To deal with this problem, I listen to short recordings, repeat them and then record my own voice. The second difficulty is remembering vocabulary. I used to write long lists of words, but I forgot most of them after a week. Now I put new words into funny sentences and stick them on the fridge. My family has learnt a lot, too! In addition, I have joined an English club where members speak only English for an hour. I still make mistakes, but I am more confident than I was last year.
+/ The students who practise every day improve quickly.|Học sinh luyện tập hằng ngày tiến bộ nhanh.
+/ English is a language that connects people.|Tiếng Anh là ngôn ngữ kết nối mọi người.
+V mean|v|nghĩa là
+V look up|v|tra cứu
+V standard|n|chuẩn mực
+V vocabulary|n|từ vựng
+V copy|v|sao chép
+V pick up|v|học lỏm được
+V borrowed word|n|từ mượn
+V go over|v|xem lại, ôn lại
+J Từ điển Anh – Anh – Mỹ – Sing|Sưu tầm mười từ khác nhau giữa các biến thể.|Vẽ minh hoạ và viết câu ví dụ.|Làm trò chơi ghép cặp cho lớp.
+@10
+D Ở câu lạc bộ Trái Đất.
+Teacher: Today we have a guest, Dr Khanh, who works in Antarctica.|Hôm nay ta có khách mời, tiến sĩ Khánh, người làm việc ở Nam Cực.
+Nam: Antarctica? Is it at the North Pole or the South Pole?|Nam Cực ạ? Ở cực Bắc hay cực Nam ạ?
+Dr Khanh: The South Pole. It's a continent, which is covered with ice up to four kilometres thick.|Cực Nam. Đó là một lục địa, phủ băng dày tới bốn cây số.
+Nam: Wow! Is climate change affecting it?|Ôi! Biến đổi khí hậu có ảnh hưởng không ạ?
+Dr Khanh: Yes. The ice, which holds most of the world's fresh water, is melting faster.|Có. Băng, nơi chứa phần lớn nước ngọt của thế giới, đang tan nhanh hơn.
+Lan: What will happen to the penguins?|Chim cánh cụt sẽ ra sao ạ?
+Dr Khanh: Habitat loss is a serious threat to them.|Mất môi trường sống là mối đe doạ lớn với chúng.
+Lan: Can they come and live in our school? We have air conditioning!|Chúng về trường em ở được không ạ? Trường em có điều hoà!
+? How thick can the ice be?|4 km|4 m|40 km|Ice up to four kilometres thick.
+? What threatens the penguins?|Habitat loss|Scientists|Fresh water|Habitat loss is a serious threat to them.
+E Persuading someone to do something|Thuyết phục ai làm gì
+A: Come and join our tree-planting day!|Tham gia ngày trồng cây với bọn mình đi!
+B: I don't know. I've got so much homework.|Mình không chắc. Mình nhiều bài tập quá.
+A: It only takes two hours. Don't you want to help the planet?|Chỉ mất hai tiếng thôi. Cậu không muốn giúp hành tinh à?
+B: OK, you've talked me into it.|Được rồi, cậu thuyết phục được mình rồi.
+R Life in three habitats|Sự sống ở ba môi trường
+A habitat is the natural home of plants and animals. Earth, which is sometimes called the blue planet, has many of them.
+FORESTS. Rainforests cover only about six per cent of the land, but they are home to perhaps half of the world's species. Trees give food and shelter, and they also store carbon, which helps to slow climate change.
+GRASSLANDS. In the African savannah, grass feeds zebras, zebras feed lions, and when lions die, tiny insects turn them back into soil. This is a food chain, and it keeps the ecological balance. If you remove one link, the whole chain is in trouble.
+OCEANS. They cover over seventy per cent of the planet and produce at least half of the oxygen we breathe. The blue whale, which is the largest animal on Earth, lives there and eats some of the smallest creatures.
+We are a part of these chains, too. When we protect habitats, we are not being kind to nature. We are looking after our own home.
+? What do trees store?|Carbon|Oxygen|Salt|They also store carbon.
+? What happens if one link of a food chain is lost?|The whole chain is in trouble.|Nothing changes.|New lions appear.|The whole chain is in trouble.
+? How much of the planet do oceans cover?|Over 70%|About 6%|Half|Over seventy per cent of the planet.
+S Bàn cách bảo vệ môi trường sống
+- The forest, which is home to rare birds, needs protection.|Khu rừng, nơi ở của chim quý, cần được bảo vệ.
+- Farming is a big cause of habitat loss.|Trồng trọt chăn nuôi là một nguyên nhân lớn gây mất môi trường sống.
+- We could persuade people to use less plastic.|Ta có thể thuyết phục mọi người dùng ít nhựa hơn.
+- Every species plays a role in the ecological balance.|Loài nào cũng có vai trò trong cân bằng sinh thái.
+L Bài nói về sự đa dạng của Trái Đất.
+Speaker: Good afternoon. Earth is the only planet in our solar system that has liquid water on its surface, and water makes life possible. Our planet has many landforms: mountains, valleys, deserts and plains. Each supports different flora and fauna. The camel, which can go for weeks without water, is perfect for the desert. The polar bear, whose skin is actually black under its white fur, is made for the cold. But today, about one million species are in danger. The biggest threat is habitat loss, followed by hunting, climate change and pollution. The good news is that nature can recover if we give it time. In one mountain area of central Africa, the number of gorillas has more than doubled since the 1980s.
+? What makes life possible on Earth?|Liquid water|Deserts|Mountains|Water makes life possible.
+? How many species are in danger?|About one million|About one thousand|About one billion|About one million species are in danger.
+? What is the good news?|Nature can recover.|Bears are black.|Deserts are growing.|Nature can recover if we give it time.
+W Viết đoạn văn 100–120 từ tóm tắt vai trò của rừng và cách bảo vệ rừng.
+Forests, which cover about one third of the land on Earth, play a vital role in our lives. They are home to most of the world's land animals and plants. They produce oxygen and store carbon, so they help to slow climate change. Their roots hold the soil and prevent floods and landslides. However, large areas of forest disappear every year because people cut down trees for wood and farming. To protect forests, governments should make stricter laws and plant more trees. Each of us can help, too. We should save paper, buy products which are made from recycled wood and take part in tree-planting days. If we lose the forests, we will lose much more than trees.
+/ The Pacific, which is the largest ocean, is very deep.|Thái Bình Dương, đại dương lớn nhất, rất sâu.
+/ Dr Lan, who studies whales, visited our school.|Tiến sĩ Lan, người nghiên cứu cá voi, đã đến trường mình.
+V orbit|v|quay quanh quỹ đạo
+V essential|a|thiết yếu
+V Mercury|n|Sao Thuỷ
+V nature reserve|n|khu bảo tồn thiên nhiên
+V pesticide|n|thuốc trừ sâu
+V volcanic|a|thuộc núi lửa
+V provide|v|cung cấp
+V destruction|n|sự phá huỷ
+J Chuỗi thức ăn sống động|Nhóm chọn một môi trường sống ở Việt Nam.|Làm chuỗi thức ăn bằng thẻ và dây.|Bỏ một mắt xích rồi giải thích điều xảy ra.
+@11
+D Phong hỏi ý kiến chuyên gia ở triển lãm thiết bị điện tử.
+Phong: These e-readers look stylish! What are they made of?|Mấy máy đọc sách này trông sành điệu quá! Làm bằng gì vậy anh?
+Mr An: The body is aluminium, so it's light and strong.|Thân máy bằng nhôm nên nhẹ và chắc.
+Phong: My mum needs help with the housework. What do you recommend?|Mẹ em cần đỡ việc nhà. Anh khuyên mua gì ạ?
+Mr An: I'd recommend buying a robotic vacuum cleaner. It works by itself.|Anh khuyên nên mua rô-bốt hút bụi. Nó tự làm việc.
+Phong: Our cat will ride on it like a taxi!|Mèo nhà em sẽ cưỡi nó như taxi mất!
+Mr An: Then I suggest that you film it. By the way, that's a camcorder with a touchscreen.|Vậy em nên quay phim lại. À, kia là máy quay có màn hình cảm ứng đấy.
+Phong: And this smartwatch? Is it portable?|Còn đồng hồ thông minh này? Có mang theo người được không ạ?
+Mr An: It's a watch, my friend. I'd be worried if it weren't!|Đồng hồ mà em. Không mang theo được thì mới lo chứ!
+? What is the e-reader made of?|Aluminium|Leather|Copper|The body is aluminium.
+? What does Mr An recommend for Phong's mum?|A robotic vacuum cleaner|A smartwatch|An e-reader|I'd recommend buying a robotic vacuum cleaner.
+E Checking understanding|Kiểm tra xem người nghe đã hiểu chưa
+A: Hold this button for three seconds. Got it?|Giữ nút này ba giây. Hiểu chưa?
+B: Yes, I see. And then the light turns green?|Rồi, mình hiểu. Rồi đèn chuyển xanh à?
+A: That's right. Is everything clear so far?|Đúng rồi. Đến đây rõ cả chứ?
+B: Crystal clear. But where's the button?|Rõ như ban ngày. Nhưng nút ở đâu?
+R Two product leaflets|Hai tờ giới thiệu sản phẩm
+STORYPAD 3: A LIBRARY IN YOUR BAG. This portable e-reader holds over five thousand books and weighs less than one of them. The seven-inch display looks like real paper, so your eyes don't get tired, and you can read in bright sunlight. One charge lasts for six weeks. It is waterproof, too. We suggest reading in the bath, but we advise you not to sleep there. Case: leather or recycled plastic.
+CLEANBOT MINI: THE QUIET HELPER. This robotic vacuum cleaner finds its own way around your home. Its sensors stop it from falling down the stairs or hitting the furniture. Tell it what to do with your voice or your phone. When the battery is low, it goes back to its station. Users recommend picking up socks before you start it; CleanBot loves them. It is only eight centimetres high, so it can clean under most beds, where nobody has looked since 2015.
+? How long does one charge of the StoryPad last?|Six weeks|Seven days|Six hours|One charge lasts for six weeks.
+? What stops CleanBot from falling?|Its sensors|Its battery|Your phone|Its sensors stop it from falling down the stairs.
+? What should users pick up first?|Socks|Books|Beds|Users recommend picking up socks.
+S Tư vấn chọn thiết bị
+- I suggest that you compare the prices first.|Mình gợi ý bạn so sánh giá trước.
+- She advised me to choose a lighter model.|Cô ấy khuyên mình chọn mẫu nhẹ hơn.
+- The case is made of leather and copper.|Vỏ máy làm bằng da và đồng.
+- It has a touchscreen and a sharp display.|Máy có màn hình cảm ứng và hiển thị sắc nét.
+L Các bạn nói về thiết bị yêu thích.
+Speaker One: I couldn't live without my smartwatch. It counts my steps, checks my heart and reminds me to drink water. Yesterday it told me to stand up. I was in the middle of an exam!
+Speaker Two: My favourite device is a second-hand camcorder. It's heavy and the display is small, but I film my grandparents every Sunday. My teacher suggested making a documentary, so I'm working on it.
+Speaker Three: For me, it's a 3D printer at our school lab. We print parts for broken things, such as toys and glasses. Last week, we made a new leg for a chair, and later we used the same design for a small dog.
+? What did the smartwatch do during the exam?|Told the speaker to stand up|Took photos|Stopped working|It told me to stand up.
+? What does Speaker Two film?|Grandparents|Exams|Dogs|I film my grandparents every Sunday.
+? What did the 3D printer help?|A small dog|A teacher|A camera|We used the same design for a small dog.
+W Viết đoạn văn 100–120 từ về một thiết bị điện tử hữu ích với em.
+The electronic device that I find most useful is my e-reader. My parents gave it to me when I finished Grade 8. It is made of plastic and has a six-inch touchscreen. It weighs only 170 grams, so I can carry it everywhere. I use it mainly for reading books and newspapers in English. When I don't understand a word, I touch it and the meaning appears. This feature has helped me learn hundreds of new words. The battery lasts for weeks, and the display does not hurt my eyes. My teacher recommended reading for twenty minutes a day, and now I often read for an hour. If you love books but have a small room, I suggest buying one. Your shelf will thank you.
+/ My teacher advised me to read more.|Cô giáo khuyên mình đọc nhiều hơn.
+/ He suggested buying a second-hand laptop.|Anh ấy gợi ý mua máy tính xách tay cũ.
+V 3D printer|n|máy in 3D
+V earbuds|n|tai nghe nhét tai
+V rubber|n|cao su
+V wireless|a|không dây
+V steel|n|thép
+V cardboard|n|bìa cứng
+V suck|v|hút
+V virtual|a|ảo
+J Thiết bị cho ông bà|Hỏi ông bà việc gì trong nhà thấy khó.|Thiết kế thiết bị: vật liệu, tính năng, cách dùng.|Viết tờ hướng dẫn chữ to, dễ hiểu.
+@12
+D Mi và thầy tư vấn nói chuyện hướng nghiệp.
+Mr Nam: So, Mi, what are you good at?|Nào Mi, em giỏi việc gì?
+Mi: I'm good with my hands. I cut all my cousins' hair!|Em khéo tay ạ. Em cắt tóc cho cả đám em họ!
+Mr Nam: Have you thought of becoming a hairdresser?|Em có nghĩ đến nghề làm tóc chưa?
+Mi: Yes, but my parents are worried because they think it isn't a stable job.|Có ạ, nhưng bố mẹ em lo vì nghĩ nghề đó không ổn định.
+Mr Nam: It can be rewarding. There's a good vocational school near here.|Nghề đó cũng đáng làm lắm. Gần đây có trường nghề tốt.
+Mi: Do I need formal training?|Em có cần học bài bản không ạ?
+Mr Nam: Yes, although some people learn on the job. A two-year course gives you a certificate.|Có, dù vài người vừa làm vừa học. Khoá hai năm sẽ có chứng chỉ.
+Mi: Great! Would you like a free haircut, sir?|Tuyệt! Thầy có muốn em cắt tóc miễn phí không ạ?
+Mr Nam: That's kind, but look at my head. There's nothing left to cut!|Em tốt quá, nhưng nhìn đầu thầy này. Còn gì mà cắt nữa!
+? What is Mi good at?|Cutting hair|Cooking|Singing|I cut all my cousins' hair!
+? How long is the course?|Two years|Four years|Two months|A two-year course gives you a certificate.
+E Expressing hope|Bày tỏ hy vọng
+A: I've applied for a place at the vocational school.|Mình đã nộp hồ sơ vào trường nghề.
+B: Great! I hope you get in.|Tuyệt! Mình hy vọng cậu trúng tuyển.
+A: Me too. Hopefully, I'll become a mechanic.|Mình cũng thế. Hy vọng mình sẽ thành thợ máy.
+B: Then you can fix my bike. It's been waiting since May!|Rồi cậu sửa xe giúp mình nhé. Nó đợi từ tháng Năm rồi!
+R How to choose a career|Chọn nghề như thế nào
+Most of us will spend about eighty thousand hours at work, so choosing a career deserves some thought. Here are three questions to ask yourself.
+WHAT DO I ENJOY? If you like helping people, you may be happy as a nurse. If you love taking things apart, think about becoming a mechanic. A job you enjoy makes Monday mornings much easier.
+WHAT AM I GOOD AT? Interest is not enough. My friend Duy loved singing so much that he wanted to be a star; however, even his dog left the room. He is now a sound engineer, and he is excellent at it.
+WHAT DOES THE WORLD NEED? Some jobs are disappearing because machines can do them. Others, such as caring for old people or repairing solar panels, are growing.
+You don't have to decide today. Although many students feel under pressure, most adults change jobs several times. Talk to people, visit workplaces and take career orientation classes. The path becomes clear when you start walking.
+? How many hours do people work in their lives?|About 80,000|About 8,000|About 800|About eighty thousand hours at work.
+? What is Duy's job now?|A sound engineer|A singer|A dog trainer|He is now a sound engineer.
+? What does the last sentence mean?|Try things and you'll learn.|Never change jobs.|Walk to work.|Cứ thử trải nghiệm, bạn sẽ dần rõ hướng đi.
+S Nói về nghề em muốn làm
+- I want to be a garment designer because I love fashion.|Mình muốn thiết kế trang phục vì mình yêu thời trang.
+- Although it's a hard job, it's rewarding.|Dù vất vả nhưng nghề này đáng làm.
+- The course was so useful that I finished it early.|Khoá học hữu ích đến mức mình học xong sớm.
+- What skills do you need for this career?|Nghề này cần những kỹ năng gì?
+L Thầy tư vấn nói về hai con đường sau lớp 9.
+Mr Nam: Good morning, students. After Grade 9, you have several choices. Path one is upper secondary school. You study three more years, and then you may go to university. This path suits you if you enjoy academic subjects. Path two is a vocational school. You learn a job, for example cooking, hairdressing or repairing cars, and study some general subjects at the same time. Because you practise a lot, you can start working earlier. Some students choose this path since they want to help their families. Neither path is better than the other. My two best students last year were Ha, who is studying physics, and Bao, who already runs a small bakery. Both of them are happy, although only Bao sends me cakes.
+? How long is upper secondary school?|Three years|Two years|Four years|You study three more years.
+? What is an advantage of path two?|You can start working earlier.|It is free.|It is longer.|You can start working earlier.
+? What does Bao do?|Runs a bakery|Studies physics|Teaches|Bao already runs a small bakery.
+W Viết thư 100–120 từ hỏi ý kiến thầy cô tư vấn về nghề em muốn chọn.
+Dear Mr Nam, My name is Hoa, and I am in Class 9B. I am writing to ask for your advice about my future career. I would like to become a chef because I have loved cooking since I was ten. Last month, I cooked for my grandfather's birthday, and the food was so good that nobody left any. However, my parents want me to go to upper secondary school first. They think that cooking is a hard job with long hours. Could you tell me what qualifications I need and which vocational schools have good courses? I would also like to know whether I can study general subjects at the same time. I hope to hear from you soon. Yours sincerely, Tran Thu Hoa
+/ Although he was tired, he finished his work.|Dù mệt, anh ấy vẫn hoàn thành công việc.
+/ She studied hard so that she could be a doctor.|Cô ấy học chăm để có thể làm bác sĩ.
+V surgeon|n|bác sĩ phẫu thuật
+V software engineer|n|kỹ sư phần mềm
+V fashion designer|n|nhà thiết kế thời trang
+V well-paid|a|được trả lương cao
+V decisive|a|quyết đoán
+V repetitive|a|lặp đi lặp lại
+V craftsman|n|thợ thủ công
+V demanding|a|đòi hỏi cao
+J Hội chợ nghề nghiệp|Mỗi nhóm nhận một nghề và tìm hiểu kỹ.|Dựng gian hàng: việc làm, kỹ năng, nơi học, khó khăn.|Khách đi vòng, hỏi và chọn nghề hợp với mình.

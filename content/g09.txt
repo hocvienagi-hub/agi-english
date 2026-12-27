@@ -182,7 +182,7 @@ various|a|nhiều, đa dạng|🎨|We have various choices of entertainment.|Ch�
 ? You should avoid ___ your parents' advice.|ignoring|to ignore|ignore|ignored|avoid + V-ing.
 ? Grandparents, parents and children live together in ___.|an extended family|a nuclear family|a small gap|a private house|Nhiều thế hệ: extended family.
 @ 7|Natural wonders of the world|Kì quan thiên nhiên thế giới|mountain|🏔️ 🐠 🌋
-~ /sl/: slow, slope, asleep | /sm/: small, smooth, smell
+~ /sl/: slow, slope, asleep, sleepy | /sn/: snow, snack, sneeze, snorkel
 access|n|sự tiếp cận, lối vào|🚪|There is no road access to the cave.|Không có đường vào hang.
 annual|a|hằng năm|📆|The annual festival takes place in May.|Lễ hội hằng năm diễn ra vào tháng Năm.
 biodiversity|n|sự đa dạng sinh học|🦋|The forest is famous for its biodiversity.|Khu rừng nổi tiếng về đa dạng sinh học.
@@ -210,7 +210,7 @@ urgent|a|khẩn cấp|🚨|Protecting the reef is an urgent task.|Bảo vệ r�
 ? Lan asked me if ___ the documentary about Everest.|I liked|did I like|do I like|I like|Trật tự S + V, lùi thì.
 ? The number of different plants and animals in a place is its ___.|biodiversity|landscape|destination|access|biodiversity = đa dạng sinh học.
 @ 8|Tourism|Du lịch|beach|🧳 🏨 🗺️
-~ Trọng âm từ: danh từ / tính từ hai âm tiết thường nhấn âm 1 (TOURism, FLIGHT); -ism không đổi trọng âm từ gốc
+~ Trọng âm từ tận cùng -ic và -ious: nhấn vào âm tiết ngay trước đuôi (fanTAStic, hisTOric, deLIcious, reLIgious)
 agency|n|đại lí|🏢|We booked the tour through a travel agency.|Chúng mình đặt tour qua đại lí du lịch.
 brochure|n|tờ quảng cáo du lịch|📖|This brochure has beautiful photos.|Tờ quảng cáo này có ảnh đẹp.
 domestic|a|nội địa|🏠|Domestic tourism is growing fast.|Du lịch nội địa phát triển nhanh.
@@ -240,7 +240,7 @@ self-guided tour|n|chuyến du lịch tự túc|🧭|They took a self-guided tou
 ? A holiday with a fixed price including travel and hotel is a ___ holiday.|package|domestic|self-guided|low|package holiday = kì nghỉ trọn gói.
 ? Travelling inside your own country is ___ tourism.|domestic|international|inbound|space|domestic = nội địa.
 @ 9|World Englishes|Tiếng Anh trên thế giới|city|🌐 💬 🗣️
-~ Nhịp điệu câu: nhấn từ mang nghĩa, đọc lướt từ chức năng (a, the, of, to, and)
+~ Trọng âm từ tận cùng -ion và -ity: nhấn vào âm tiết ngay trước đuôi (transLAtion, proNUNciAtion, aBIlity, oriGInality)
 accent|n|giọng, ngữ điệu|🗣️|He speaks English with a Scottish accent.|Anh ấy nói tiếng Anh giọng Scotland.
 bilingual|a|song ngữ|👥|She is bilingual in Vietnamese and English.|Cô ấy song ngữ Việt – Anh.
 concentric|a|đồng tâm|🎯|The model has three concentric circles.|Mô hình có ba vòng tròn đồng tâm.
@@ -269,7 +269,7 @@ variety|n|biến thể, sự đa dạng|🎨|American English is a variety of En
 ? She is ___ in English. She speaks it easily and well.|fluent|bilingual of|official|concentric|fluent in = trôi chảy.
 ? If you don't know a new word, look it ___ in a dictionary.|up|after|for|over|look up = tra cứu.
 @ 10|Planet Earth|Hành tinh Trái Đất|space|🌍 🐋 🌱
-~ Nhịp điệu: khoảng cách giữa các từ được nhấn gần đều nhau
+~ Nhịp điệu câu: các âm tiết được nhấn cách nhau khá đều. The EARTH is our HOME, so let's KEEP it CLEAN.
 climate change|n|biến đổi khí hậu|🌡️|Climate change affects every country.|Biến đổi khí hậu ảnh hưởng mọi quốc gia.
 continent|n|lục địa, châu lục|🗺️|Asia is the largest continent.|Châu Á là châu lục lớn nhất.
 ecological balance|n|cân bằng sinh thái|⚖️|Hunting destroys the ecological balance.|Săn bắn phá vỡ cân bằng sinh thái.
@@ -298,7 +298,7 @@ threat|n|mối đe doạ|⚠️|Pollution is a serious threat to sea life.|Ô nh
 ? Câu nào đúng dấu câu?|The Amazon, which is in South America, is a huge rainforest.|The Amazon which is in South America is a huge rainforest.|The Amazon, that is in South America, is a huge rainforest.|The Amazon which is in South America, is a huge rainforest.|Mệnh đề không xác định cần hai dấu phẩy và which.
 ? All the animals in an area are called its ___.|fauna|flora|landform|pole|fauna = hệ động vật.
 @ 11|Electronic devices|Thiết bị điện tử|tech|📱 ⌚ 🧹
-~ Ngữ điệu câu: xuống ở câu kể và câu hỏi Wh-, lên ở câu hỏi Yes / No
+~ Nhấn mọi từ trong câu khi muốn nói thật dứt khoát: DON'T TOUCH THAT! | WATCH OUT!
 3D printer|n|máy in 3D|🖨️|The school has bought a 3D printer.|Trường đã mua một máy in 3D.
 aluminium|n|nhôm|🥫|This laptop is made of aluminium.|Chiếc máy tính này làm bằng nhôm.
 camcorder|n|máy quay phim|📹|He recorded the party with a camcorder.|Anh ấy quay bữa tiệc bằng máy quay.
@@ -328,7 +328,7 @@ touchscreen|n|màn hình cảm ứng|👆|This device has a large touchscreen.|T
 ? This bag is made ___ leather.|of|from by|in|with|made of + chất liệu.
 ? A device that is easy to carry is ___.|portable|stylish|aluminium|digital|portable = dễ mang theo.
 @ 12|Career choices|Lựa chọn nghề nghiệp|city|👩‍🍳 👨‍🔧 👩‍💻
-~ Ôn trọng âm câu và ngữ điệu: nhấn thông tin mới, quan trọng nhất trong câu
+~ Câu kể dùng làm câu hỏi thì lên giọng ở cuối ↗: You want to be a chef? ↗
 apply for|ph|nộp đơn xin|📄|She applied for a job at a bank.|Cô ấy nộp đơn xin việc ở ngân hàng.
 assembly worker|n|công nhân lắp ráp|🏭|He is an assembly worker in a car factory.|Anh ấy là công nhân lắp ráp ở nhà máy ô tô.
 bartender|n|người pha chế|🍹|A bartender makes drinks for customers.|Người pha chế làm đồ uống cho khách.

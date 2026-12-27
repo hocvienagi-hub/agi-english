@@ -9,12 +9,12 @@ A.bar(); addEventListener('hashchange', A.route);
 /* Tải trọn một lớp để học khi mất mạng (chỉ có ở bản cài đặt) */
 A.offline = async (box, g) => {
   if (!box || !navigator.serviceWorker?.controller || !window.caches) return;
-  const key = `agi-lop-${g}`, n = String(g).padStart(2, '0'); let done = false; try { done = !!localStorage[key]; } catch { }
-  box.innerHTML = `<div class="exc" style="margin-top:16px">${A.img('1f4f2')}<h3>Học khi mất mạng</h3><p class="meta" role="status">${done ? 'Đã tải hình và tiếng của lớp này về máy.' : 'Tải hình và tiếng của lớp này về máy, khoảng 2 đến 6 MB.'}</p><button class="btn ghost">${done ? 'Tải lại' : `Tải lớp ${g}`}</button></div>`;
+  const key = `agi-lop2-${g}`, n = String(g).padStart(2, '0'); let done = false; try { done = !!localStorage[key]; } catch { }
+  box.innerHTML = `<div class="exc" style="margin-top:16px">${A.img('1f4f2')}<h3>Học khi mất mạng</h3><p class="meta" role="status">${done ? 'Đã tải hình và tiếng của lớp này về máy.' : `Tải hình và tiếng của lớp này về máy, khoảng ${Math.round(A.meta[g - 1][0] + 2)} MB.`}</p><button class="btn ghost">${done ? 'Tải lại' : `Tải lớp ${g}`}</button></div>`;
   $('button', box).onclick = async e => {
-    const b = e.currentTarget, m = $('.meta', box); b.disabled = true; await A.grade(g);
+    const b = e.currentTarget, m = $('.meta', box); b.disabled = true; await A.grade(g); const B = await A.lessons(g); await A.extraData();
     const G = A['g' + g];
-    const all = [`img/p/g${g}.js`, ...G.units.map(u => `audio/g${n}-u${String(u.n).padStart(2, '0')}.mp3`), ...Object.entries(G.pass_ || {}).filter(x => x[1].au).map(x => `audio/g${n}-${x[0]}.mp3`), 'audio/so-tay.mp3'];
+    const all = [A.pic(g), `data/b${g}.js`, ...G.units.map(u => A.unitFile(g, u.n)), ...Object.values(B).map(u => u.s[0].src), ...Object.entries(G.pass_ || {}).filter(x => x[1].au).map(x => `audio/g${n}-${x[0]}.mp3`), A.extraAu()];
     let i = 0, bad = 0;
     await Promise.all(Array.from({ length: 6 }, async () => { while (i < all.length) { const u = all[i++]; try { const r = await fetch(u); if (r.ok) await r.blob(); else bad++; } catch { bad++; } m.textContent = `Đang tải ${i} trên ${all.length}…`; } }));
     b.disabled = false; b.textContent = 'Tải lại';

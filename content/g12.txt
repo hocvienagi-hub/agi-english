@@ -1,5 +1,5 @@
 @ 1|Life stories we admire|Những câu chuyện cuộc đời đáng ngưỡng mộ|stage|🏅 📖 🌟
-~ /ɔɪ/: enjoy, join | /aɪ/: kind, bright | /aʊ/: found, outstanding
+~ /eɪ/: great, brave, amazing, age | /əʊ/: hero, home, role, devote
 account|n|bài tường thuật, câu chuyện kể|📖|The book gives a full account of her life.|Cuốn sách kể đầy đủ về cuộc đời bà.
 achievement|n|thành tựu|🏆|His greatest achievement was the new vaccine.|Thành tựu lớn nhất của ông là vắc-xin mới.
 admire|v|ngưỡng mộ|😍|I admire people who never give up.|Mình ngưỡng mộ những người không bỏ cuộc.
@@ -29,7 +29,7 @@ resistance war|n|cuộc kháng chiến|🚩|She joined the resistance war at 17.
 ? What ___ at 8 p.m. last night? I called you three times.|were you doing|did you do|you were doing|have you done|Thời điểm cụ thể.
 ? The story of a person's life written by someone else is a ___.|biography|account book|novel|diary|biography = tiểu sử.
 @ 2|A multicultural world|Thế giới đa văn hoá|party|🎎 🍣 🌍
-~ /ɪə/: appear, here | /eə/: wear, share | /eɪ/: take, celebrate | /ʊə/: tour
+~ /ɔɪ/: enjoy, join, noise | /aɪ/: kind, bright, lifestyle | /aʊ/: found, crowd, around
 admire|v|chiêm ngưỡng|👀|Tourists admired the traditional costumes.|Du khách chiêm ngưỡng trang phục truyền thống.
 anxiety|n|sự lo lắng|😰|Moving to a new country can cause anxiety.|Chuyển đến nước mới có thể gây lo lắng.
 captivate|v|làm say đắm|🤩|The dance captivated the audience.|Điệu múa làm say đắm khán giả.
@@ -60,7 +60,7 @@ trend|n|xu hướng|📈|Learning Korean is a new trend.|Học tiếng Hàn là 
 ? ___ food we had at the festival was delicious.|The|A|x|An|Đã xác định bởi mệnh đề "we had".
 ? Feeling lost in a new culture is called culture ___.|shock|trend|staple|identity|culture shock.
 @ 3|Green living|Sống xanh|forest|🌱 ♻️ 🥡
-~ Đồng hoá âm: âm /n/, /t/, /d/ đổi trước /p, b, m/: ten people /tem ˈpiːpl/, good boy
+~ /ɪə/: here, clear, atmosphere | /eə/: air, share, careful | /ʊə/: tour, sure, during
 carton|n|hộp giấy|🥛|Milk cartons can be recycled.|Hộp sữa giấy có thể tái chế.
 compost|n|phân hữu cơ|🪱|We make compost from kitchen waste.|Nhà mình làm phân hữu cơ từ rác bếp.
 container|n|hộp đựng|🥡|Bring your own food container.|Hãy mang hộp đựng thức ăn của mình.
@@ -92,7 +92,7 @@ single-use|a|dùng một lần|🥤|Many shops have banned single-use bags.|Nhi�
 ? They planted 500 trees, which ___ the air cleaner.|makes|make|making|to make|which chỉ cả câu → số ít.
 ? Food waste can be turned into ___ for the garden.|compost|landfill|packaging|carton|compost = phân hữu cơ.
 @ 4|Urbanisation|Đô thị hoá|city|🏗️ 🌆 🚊
-~ Nguyên âm đôi: /əʊ/: grow, slow | /aʊ/: house, crowded | /eɪ/: rate, change
+~ Từ không nhấn đọc nhẹ và nhanh trong câu nói liền: and /ən/, to /tə/, of /əv/, for /fə/, can /kən/, was /wəz/
 afford|v|có đủ tiền|💵|Many people can't afford a house in the city.|Nhiều người không đủ tiền mua nhà ở thành phố.
 colonial|a|thuộc thời thuộc địa|🏛️|The street has many colonial buildings.|Con phố có nhiều toà nhà thời thuộc địa.
 concern|n|mối lo ngại|😟|Traffic is a major concern in big cities.|Giao thông là mối lo lớn ở thành phố lớn.
@@ -127,7 +127,7 @@ unemployment|n|tình trạng thất nghiệp|📋|Unemployment is a problem in t
 ? It is the most modern building I ___.|have ever seen|ever saw|had seen|see ever|So sánh nhất + hiện tại hoàn thành.
 ? Areas in the countryside are ___ areas.|rural|urban|colonial|suburban city|rural = nông thôn.
 @ 5|The world of work|Thế giới việc làm|city|💼 👩‍💻 🧾
-~ Nguyên âm đôi và trọng âm: emPLOY, emPLOYer, employEE, rePLACE
+~ Nhấn trợ động từ và động từ khuyết thiếu khi phủ định, trả lời ngắn hoặc muốn nhấn mạnh: I CAN'T come. | Yes, she DOES.
 apply|v|nộp đơn|📄|She applied for the position of assistant.|Cô ấy nộp đơn vị trí trợ lí.
 bonus|n|tiền thưởng|💰|Workers get a bonus at Tet.|Công nhân nhận thưởng Tết.
 candidate|n|ứng viên|🧑‍💼|There were fifty candidates for the job.|Có năm mươi ứng viên cho công việc.
@@ -158,7 +158,7 @@ wage|n|tiền công|💵|The wage is paid every week.|Tiền công trả hằng 
 ? Which is a compound sentence?|I sent my CV, and they called me the next day.|I sent my CV after I had checked it.|I sent my CV yesterday.|The CV that I sent was too long.|Hai mệnh đề độc lập nối bằng and.
 ? A person who works for a company is an ___.|employee|employer|candidate|bonus|employee = nhân viên.
 @ 6|Artificial intelligence|Trí tuệ nhân tạo|tech|🤖 🧠 🗣️
-~ Trọng âm từ dài: artiFIcial, inTELligence, techNOlogy, appliCAtion, PERsonalised
+~ Từ đồng âm: khác chữ, khác nghĩa nhưng đọc giống nhau: write – right, see – sea, buy – by, their – there
 activate|v|kích hoạt|🔘|Say "hello" to activate the robot.|Hãy nói "hello" để kích hoạt rô-bốt.
 advanced|a|tiên tiến|🚀|This is an advanced learning platform.|Đây là nền tảng học tập tiên tiến.
 analyse|v|phân tích|📊|AI can analyse huge amounts of data.|AI có thể phân tích lượng dữ liệu khổng lồ.
@@ -189,7 +189,7 @@ virtual assistant|n|trợ lí ảo|🗣️|A virtual assistant can set reminders
 ? The teacher had us ___ a presentation about AI.|give|to give|given|gave|have + người + V.
 ? AI that can talk to you and set reminders is a virtual ___.|assistant|reality|data|recognition|virtual assistant = trợ lí ảo.
 @ 7|The world of mass media|Thế giới truyền thông đại chúng|stage|📺 📰 📻
-~ Trọng âm câu và ngữ điệu khi đưa ví dụ, liệt kê
+~ Nối âm /r/ giữa hai nguyên âm: far‿away, more‿and more, the number‿of viewers
 account for|ph|chiếm (tỉ lệ)|📊|Online ads account for half of the market.|Quảng cáo trực tuyến chiếm nửa thị trường.
 advert|n|quảng cáo|📢|The advert appears on every website.|Quảng cáo xuất hiện trên mọi trang web.
 bias|n|sự thiên lệch|⚖️|Check news sources for bias.|Hãy kiểm tra xem nguồn tin có thiên lệch không.
@@ -223,7 +223,7 @@ the press|n|báo chí|🗞️|The story was reported in the press.|Câu chuyện
 ? Please do ___ your teacher says.|as|as if|so that|such|as + mệnh đề: như.
 ? False stories presented as news are ___.|fake news|the press|publicity|bias|fake news = tin giả.
 @ 8|Wildlife conservation|Bảo tồn động vật hoang dã|forest|🦏 🐘 🛡️
-~ Nối âm và nhịp điệu trong câu dài
+~ Đồng hoá âm: /n/, /t/, /d/ đổi trước /p/, /b/, /m/: ten people /tem ˈpiːpl/, green belt, good boy
 ban|v|cấm|🚫|The government has banned the ivory trade.|Chính phủ cấm buôn bán ngà voi.
 captivity|n|sự nuôi nhốt|🔒|Some animals don't live long in captivity.|Một số loài không sống lâu khi bị nuôi nhốt.
 climate change|n|biến đổi khí hậu|🌡️|Climate change threatens many species.|Biến đổi khí hậu đe doạ nhiều loài.
@@ -254,7 +254,7 @@ threaten|v|đe doạ|⚠️|Illegal hunting threatens elephants.|Săn bắn trá
 ? The monkeys don't live as long in captivity ___ they do in the wild.|as|than|so|like as|as … as.
 ? The illegal hunting of animals is called ___.|poaching|conserving|spawning|rescuing|poaching = săn trộm.
 @ 9|Career paths|Con đường sự nghiệp|city|👩‍🔬 👨‍🍳 👩‍💼
-~ Trọng âm và ngữ điệu trong câu hỏi đuôi: hỏi thật ↗, xác nhận ↘
+~ Trọng âm câu và nhịp điệu: từ mang nghĩa được nhấn đều nhịp, từ chức năng đọc lướt
 adapt to|ph|thích nghi với|🔄|Workers must adapt to new technology.|Người lao động phải thích nghi với công nghệ mới.
 attend to|ph|chăm sóc, phục vụ|🧑‍⚕️|Flight attendants attend to passengers.|Tiếp viên phục vụ hành khách.
 bachelor's degree|n|bằng cử nhân|🎓|You need a bachelor's degree for this post.|Vị trí này cần bằng cử nhân.
@@ -284,7 +284,7 @@ tutor|n|gia sư|📚|I worked as a part-time tutor.|Mình từng làm gia sư b�
 ? You should cut ___ coffee if you can't sleep.|down on|up with|out for|off to|cut down on = cắt giảm.
 ? Communication and teamwork are ___ skills.|soft|hard|technical|manual|soft skills = kĩ năng mềm.
 @ 10|Lifelong learning|Học tập suốt đời|school|📖 👵 💡
-~ Ôn tập trọng âm, nhịp điệu và ngữ điệu câu
+~ Ôn ngữ điệu câu hỏi: Wh- xuống ↘, Yes / No lên ↗, lựa chọn lên rồi xuống ↗↘, câu hỏi đuôi ↗ hoặc ↘
 acquire|v|tiếp thu, đạt được|🧠|Adults can acquire new skills at any age.|Người lớn có thể học kĩ năng mới ở mọi tuổi.
 adult education|n|giáo dục cho người lớn|🧑‍🏫|Adult education is free in this town.|Giáo dục người lớn miễn phí ở thị trấn này.
 boost|v|thúc đẩy|🚀|Reading boosts your memory.|Đọc sách giúp tăng trí nhớ.

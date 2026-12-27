@@ -1,0 +1,590 @@
+# Lớp 8
+@1
+D Trang và Tom gặp nhau ở cửa hàng đồ thủ công.
+Trang: Tom! What are you doing in a craft shop?|Tom! Cậu làm gì trong cửa hàng đồ thủ công thế?
+Tom: I'm looking for a DIY kit. I want to make a wooden birdhouse.|Mình tìm bộ đồ tự làm. Mình muốn làm nhà gỗ cho chim.
+Trang: Nice! I'm crazy about knitting, so I need some wool.|Hay đấy! Mình mê đan len nên cần mua ít len.
+Tom: Do you spend a lot of leisure time knitting?|Cậu dành nhiều thời gian rảnh để đan à?
+Trang: Yes, but I also like hanging out with friends. How about you?|Ừ, nhưng mình cũng thích đi chơi với bạn. Còn cậu?
+Tom: I detest staying indoors. I enjoy going to the park at the weekend.|Mình ghét ở lì trong nhà. Cuối tuần mình thích ra công viên.
+Trang: Great. Bring your birdhouse and I'll bring my scarf.|Tuyệt. Cậu mang nhà chim, mình mang khăn len.
+Tom: A scarf for a bird? That's a good idea!|Khăn cho chim á? Ý hay đấy!
+? What does Tom want to make?|A birdhouse|A scarf|A bracelet|A wooden birdhouse.
+? What does Tom detest?|Staying indoors|Knitting|Going to the park|I detest staying indoors.
+E Inviting and accepting invitations|Mời và nhận lời mời
+A: Would you like to go to the cinema with me this Sunday?|Chủ nhật này cậu đi xem phim với mình nhé?
+B: I'd love to. What time?|Mình rất thích. Mấy giờ?
+A: How about seven? Do you fancy some pizza first?|Bảy giờ nhé? Cậu có muốn ăn pizza trước không?
+B: That sounds great, thanks.|Nghe hay quá, cảm ơn cậu.
+R Trang's weekends|Những ngày cuối tuần của Trang
+My name's Trang, and I'm a Grade 8 student. During the week, I'm busy with my lessons, so I love my weekends.
+On Saturday mornings, I usually do DIY projects with my brother. We make things from old boxes and bottles. Last month, we built a small lamp, and it still works! In the afternoon, I hang out with my best friend. We go cycling or play badminton.
+On Sundays, I spend time with my family. My mother teaches me to cook, and my father and I do puzzles. In the evening, I message my cousins in Canada or watch a film. I keep a balance between online and real-life activities because sitting at a screen all day makes me tired. For me, leisure time is best when I share it with others.
+? What did Trang and her brother build?|A lamp|A birdhouse|A box|We built a small lamp.
+? Who does she do puzzles with?|Her father|Her mother|Her cousins|My father and I do puzzles.
+? Why does she limit screen time?|It makes her tired.|It's expensive.|She has no phone.|Sitting at a screen all day makes me tired.
+S Nói về hoạt động lúc rảnh với gia đình
+- I'm keen on doing DIY with my dad.|Mình thích làm đồ thủ công với bố.
+- Cooking together helps us relax.|Nấu ăn cùng nhau giúp nhà mình thư giãn.
+- I dislike playing computer games alone.|Mình không thích chơi điện tử một mình.
+- What do you often do in your leisure time?|Lúc rảnh bạn thường làm gì?
+L Phỏng vấn Mark về thời gian rảnh.
+Reporter: Mark, what do you usually do in your leisure time?
+Mark: I play sport. On Saturdays, I go cycling with my friends in the park near my home.
+Reporter: Do you do anything indoors?
+Mark: Yes. On Sundays, I go to the cinema, or I surf the net for my projects.
+Reporter: What do you do with your family?
+Mark: We cook dinner together every Sunday evening. I'm in charge of dessert.
+Reporter: What do you make?
+Mark: Fruit salad. It's the only thing I can't burn!
+? Where does Mark go cycling?|In the park|On the beach|In the village|In the park near my home.
+? When does his family cook together?|Sunday evening|Saturday morning|Every day|Every Sunday evening.
+? What is Mark in charge of?|Dessert|Soup|Rice|I'm in charge of dessert.
+W Viết thư khoảng 80–100 từ kể về hoạt động lúc rảnh cùng bạn bè.
+Hi Jack, It's nice to hear from you. I'll tell you about my leisure time with my friends. At the weekend, we usually ride our bikes to the lake near our village. We enjoy flying kites there because it is windy. When it rains, we stay at my house and fold paper animals or watch comedies. Last Sunday, we made bracelets and gave them to our mothers. They loved them! We don't like playing computer games for a long time because it hurts our eyes. What about you? What do you do with your friends? Write soon. Best, Nam
+/ She is keen on doing puzzles in her free time.|Lúc rảnh cô ấy thích giải đố.
+/ Would you like to hang out with us tomorrow?|Mai cậu đi chơi với bọn mình nhé?
+V knit|v|đan len
+V kit|n|bộ dụng cụ
+V hang out|v|đi chơi
+V keen on|a|say mê, thích
+V puzzle|n|trò giải đố
+V improve|v|cải thiện
+V craft|n|đồ thủ công
+J Khảo sát giờ rảnh|Hỏi mười bạn về ba hoạt động yêu thích.|Vẽ biểu đồ và tìm điểm chung.|Đề xuất một buổi sinh hoạt cho cả lớp.
+@2
+D Mai hỏi Nick về kỳ nghỉ ở quê.
+Mai: You look tanned, Nick! Where have you been?|Trông cậu rám nắng thế, Nick! Cậu đi đâu về vậy?
+Nick: I stayed with my uncle in the countryside for two weeks.|Mình ở nhà chú dưới quê hai tuần.
+Mai: What did you do there?|Ở đó cậu làm gì?
+Nick: It was harvest time. I helped load the rice onto a buffalo-drawn cart.|Đang mùa gặt. Mình giúp chất lúa lên xe trâu.
+Mai: Did they use a combine harvester?|Họ có dùng máy gặt đập liên hợp không?
+Nick: Yes. It works much more quickly than people.|Có. Nó làm nhanh hơn người nhiều.
+Mai: And what did you do in your free time?|Lúc rảnh cậu làm gì?
+Nick: I flew kites and tried to milk a cow. The cow ran away!|Mình thả diều và thử vắt sữa bò. Con bò bỏ chạy!
+? When was Nick in the countryside?|At harvest time|At Tet|In winter|It was harvest time.
+? What happened when Nick tried to milk a cow?|It ran away.|It slept.|It gave a lot of milk.|The cow ran away!
+E Giving and responding to compliments|Khen và đáp lại lời khen
+A: You did a great job with the harvest!|Cháu giúp gặt hái giỏi lắm!
+B: Thank you. I'm glad I could help.|Cháu cảm ơn ạ. Cháu vui vì giúp được.
+A: What a beautiful kite you have!|Con diều của cháu đẹp quá!
+B: It's nice of you to say so. My grandpa made it.|Bác khen làm cháu vui quá. Ông cháu làm đấy ạ.
+R Life in Duong Lam|Cuộc sống ở Đường Lâm
+I live in an old village about fifty kilometres from the centre of Ha Noi. My house is made of red stone, and it is more than a hundred years old.
+Life here goes more slowly than in the city. In the morning, farmers go to the paddy fields, and you can see herds of cattle on the road. My father grows rice and vegetables, and my mother makes sweets to sell to visitors. After school, I feed the chickens and then play with other children in front of the village gate.
+The villagers know each other well. They are hospitable, too. If you walk past a house at lunchtime, somebody will probably invite you in. In recent years, more tourists have come, so we have learnt some English. But at night, the village is still as quiet as before. I can hear only frogs.
+? How old is the writer's house?|Over 100 years|50 years|10 years|More than a hundred years old.
+? What does the mother do?|Makes sweets|Grows rice|Teaches English|My mother makes sweets to sell to visitors.
+? What does "hospitable" mean here?|Friendly to guests|Busy|Rich|Họ hay mời khách vào nhà: mến khách.
+S Nói về cuộc sống ở làng em hoặc làng em biết
+- The village lies by a small river.|Ngôi làng nằm bên một dòng sông nhỏ.
+- Villagers grow crops and raise cattle.|Dân làng trồng trọt và nuôi gia súc.
+- Children play more freely than in the city.|Trẻ em chơi tự do hơn ở thành phố.
+- What I like most is the vast fields.|Mình thích nhất là những cánh đồng mênh mông.
+L Ba người nói về cuộc sống ở nông thôn.
+Speaker One: I moved here from the city last year. The air is cleaner and I sleep better. I love it.
+Speaker Two: It's peaceful, but there isn't much for teenagers to do in the evening. The nearest cinema is thirty kilometres away. I sometimes feel bored.
+Speaker Three: I'm a farmer. I get up earlier than most people, and I work hard. But I don't have a boss, and my office has no walls!
+? Why did Speaker One's life improve?|The air is cleaner.|There is a cinema.|The work is easier.|The air is cleaner and I sleep better.
+? How does Speaker Two sometimes feel?|Bored|Excited|Angry|I sometimes feel bored.
+? What does Speaker Three mean by "my office has no walls"?|He works outdoors.|He has no house.|He works in a bank.|Làm việc ngoài đồng.
+W Viết đoạn văn 80–100 từ về điều em thích hoặc không thích ở nông thôn.
+There are several things I like about life in the countryside. Firstly, the air is fresh, and there is less noise and traffic. I always sleep more deeply there. Secondly, the people are friendly and help each other during the harvest. Thirdly, children can fly kites, swim in the river and run in the fields. They play more happily than children in the city. However, it is sometimes inconvenient. Hospitals and shops are far away, and the internet works more slowly. In general, I think the countryside is a wonderful place for a holiday and for people who love nature.
+/ The harvester works faster than the farmers.|Máy gặt làm nhanh hơn nông dân.
+/ Farmers work harder at harvest time.|Nông dân làm việc vất vả hơn vào mùa gặt.
+V dry|v|phơi khô
+V harvest time|n|mùa gặt
+V kite|n|con diều
+V villager|n|dân làng
+V surrounded|a|được bao quanh
+V well-trained|a|được huấn luyện tốt
+V orchard|n|vườn cây ăn quả
+J Ngôi làng của em|Chọn một ngôi làng, tìm ảnh hoặc vẽ.|Viết về vị trí, công việc, cảnh đẹp, con người.|Làm áp phích và giới thiệu như hướng dẫn viên.
+@3
+D Minh kể về câu lạc bộ và mạng xã hội.
+Ann: You look tired, Minh. Didn't you sleep well?|Trông cậu mệt thế, Minh. Cậu ngủ không ngon à?
+Minh: I have three exams next week, and my parents have high expectations.|Tuần tới mình có ba bài thi, mà bố mẹ kỳ vọng cao lắm.
+Ann: That's stressful. I joined the arts and crafts club, so I can relax twice a week.|Căng thẳng thật. Mình vào câu lạc bộ thủ công nên mỗi tuần được thư giãn hai buổi.
+Minh: Good for you. I mostly check my social media account.|Thích nhỉ. Mình thì toàn vào mạng xã hội.
+Ann: Does it help?|Có đỡ hơn không?
+Minh: Not really. Everybody looks happier than me, and I stay up late.|Không hẳn. Ai trông cũng vui hơn mình, mà mình lại thức khuya.
+Ann: Our class forum is better. We share tips there; you can ask anything.|Diễn đàn lớp mình hay hơn. Bọn mình chia sẻ mẹo học ở đó; cậu hỏi gì cũng được.
+Minh: OK. My first question: how can I sleep more?|Được. Câu hỏi đầu tiên: làm sao để ngủ nhiều hơn?
+? Why is Minh stressed?|He has three exams.|He lost his account.|He joined a club.|I have three exams next week.
+? How often does Ann go to her club?|Twice a week|Every day|Once a month|I can relax twice a week.
+E Making requests|Đưa ra lời đề nghị
+A: Could you help me with this poster, please?|Cậu giúp mình làm áp phích này được không?
+B: Sure. What do you need?|Được chứ. Cậu cần gì?
+A: Can you lend me your coloured pens?|Cho mình mượn bút màu nhé?
+B: I'm afraid I can't. I left them at home.|E là không được. Mình để quên ở nhà rồi.
+R What our club leaders say|Trưởng câu lạc bộ nói gì
+Teacher: Our school has many clubs this year. Let's listen to three leaders.
+Mi: I'm in charge of the Language Club. We meet on Wednesdays and practise English through games. Last month, we chatted online with students from Finland. It was exciting, but some of us forgot every word!
+Quan: Our Sports Club is for everybody, not just for good players. We play basketball and football. Members learn teamwork, and they feel less stressed after each session.
+Nhi: I lead the Chess Club. Many students think chess is boring; however, it makes you more focused. You learn to think before you act. I was impatient before, but now I am more mature. My little brother doesn't agree, of course.
+Teacher: Thank you. Why don't you choose one club and give it a try?
+? What did the Language Club do last month?|Chatted with Finnish students|Won a match|Played chess|We chatted online with students from Finland.
+? Who is the Sports Club for?|Everybody|Good players|Teachers|For everybody, not just for good players.
+? According to Nhi, chess makes you …|more focused|more tired|more popular|It makes you more focused.
+S Nói về câu lạc bộ em tham gia
+- I'm a member of the music club at my school.|Mình là thành viên câu lạc bộ âm nhạc của trường.
+- We have two sessions a week, and they're fun.|Mỗi tuần có hai buổi và rất vui.
+- Joining a club helps me make new friends.|Tham gia câu lạc bộ giúp mình có bạn mới.
+- What activities does your club do?|Câu lạc bộ của bạn có hoạt động gì?
+L Hai bạn nói về áp lực của tuổi teen.
+Nhi: Hi, Phong. You didn't come to the party. Why?
+Phong: My friends all wore expensive clothes, and I didn't have any. I felt bad.
+Nhi: That's peer pressure. Real friends don't care about clothes.
+Phong: You're right. Do you have any problems like that?
+Nhi: Yes. I had an argument with my mum about my marks. She wants me to be the best.
+Phong: What did you do?
+Nhi: I talked to her calmly. I explained that I needed some free time, so we made a plan together.
+Phong: Did it work?
+Nhi: Yes. Now I study better, and she smiles more.
+? Why didn't Phong go to the party?|He had no expensive clothes.|He was ill.|He had an exam.|His friends wore expensive clothes and he didn't have any.
+? What did Nhi argue about with her mum?|Her marks|Her clothes|Her club|An argument with my mum about my marks.
+? How did Nhi solve the problem?|She talked calmly.|She left home.|She stopped studying.|I talked to her calmly.
+W Viết đoạn văn 80–100 từ về nguyên nhân gây căng thẳng của tuổi teen và cách giải quyết.
+Teenagers today face different types of stress. The most common cause is schoolwork. We have a lot of homework, and our parents expect good results. Another cause is social media. Some teens compare themselves with others, so they feel unhappy. There are some ways to deal with this problem. First, we should make a study plan and take short breaks. Second, we can join a club or play sport to relax. Finally, we should talk to our parents or teachers; they can give us useful advice. Everyone feels stressed sometimes, but nobody has to face it alone.
+/ He was tired, so he went to bed early.|Cậu ấy mệt nên đi ngủ sớm.
+/ She enjoys chess; her brother prefers football.|Cô ấy thích cờ; em trai lại thích bóng đá hơn.
+V browse|v|lướt xem
+V concentrate|v|tập trung
+V midterm|n|giữa kỳ
+V notification|n|thông báo
+V enjoyable|a|thú vị
+V argument|n|cuộc tranh cãi
+V community|n|cộng đồng
+J Câu lạc bộ mới|Nhóm lập một câu lạc bộ mới cho trường.|Viết: tên, mục đích, lịch sinh hoạt, hoạt động.|Thiết kế tờ quảng cáo và mời bạn tham gia.
+@4
+D Ở Bảo tàng Dân tộc học.
+Mai: Welcome back to the museum, Tom! Where do you want to start?|Chào mừng cậu trở lại bảo tàng, Tom! Cậu muốn bắt đầu từ đâu?
+Tom: How many ethnic groups are there in Viet Nam?|Việt Nam có bao nhiêu dân tộc?
+Mai: Fifty-four. The Kinh is the largest. Do you see this house?|Năm mươi tư. Dân tộc Kinh đông nhất. Cậu thấy ngôi nhà này không?
+Tom: The one with a very tall roof? What is it?|Ngôi nhà mái rất cao ấy à? Nhà gì vậy?
+Mai: It's a communal house of the Bahnar. People hold meetings and festivals there.|Nhà rông của người Ba Na. Người dân họp và tổ chức lễ hội ở đó.
+Tom: And who made these beautiful scarves?|Còn ai làm những chiếc khăn đẹp này?
+Mai: Thai women. They weave them by hand.|Phụ nữ Thái. Họ dệt bằng tay.
+Tom: Can I touch that gong? Oops, it's louder than I thought!|Mình chạm vào chiêng kia được không? Ối, to hơn mình tưởng!
+? How many ethnic groups does Viet Nam have?|54|45|64|Fifty-four.
+? What do people use the communal house for?|Meetings and festivals|Cooking|Sleeping|People hold meetings and festivals there.
+E Giving opinions|Đưa ra ý kiến
+A: What do you think of this folk dance?|Cậu thấy điệu múa dân gian này thế nào?
+B: I think it's lively. In my opinion, the costumes are the best part.|Mình thấy sôi động. Theo mình, trang phục là phần đẹp nhất.
+A: To my mind, the bamboo flute is even better.|Theo mình thì tiếng sáo trúc còn hay hơn.
+B: Yes, it sounds like the wind in the mountains.|Ừ, nghe như tiếng gió trên núi.
+R The stilt house|Nhà sàn
+Stilt houses are the traditional homes of many ethnic groups in Viet Nam, such as the Thai, the Tay and the Muong. People build them with natural materials: wood, bamboo and leaves. The house stands on strong posts, two or three metres above the ground.
+Why do people live so high up? In the past, it kept them safe from wild animals and floods. It is also cooler in summer. People keep tools and firewood under the house.
+Inside, the most important place is the open fire. The family cooks, eats and talks around it, and guests sit there, too. A wooden staircase leads to the house, and it often has an odd number of steps, usually seven or nine. Today, many families still live in stilt houses, and some of them welcome tourists as homestays.
+? What are stilt houses made of?|Wood, bamboo and leaves|Red stone|Glass|Wood, bamboo and leaves.
+? What do people keep under the house?|Tools and firewood|Cars|Their beds|Tools and firewood under the house.
+? What is the most important place inside?|The open fire|The staircase|The bedroom|The most important place is the open fire.
+S Hỏi đáp về đời sống các dân tộc
+- Where do the Hmong mostly live?|Người Mông chủ yếu sống ở đâu?
+- They live in the northern highlands.|Họ sống ở vùng cao phía Bắc.
+- What crops do they grow in terraced fields?|Họ trồng gì trên ruộng bậc thang?
+- They're famous for their colourful costumes.|Họ nổi tiếng với trang phục nhiều màu.
+L Kể về cuộc sống của trẻ em vùng cao.
+Presenter: Life is changing for children in the highlands. Vang A Su is thirteen years old. He belongs to the Hmong people and lives in Ha Giang. Before school, he feeds the pigs and chickens. After school, he collects firewood and helps his mother cook dinner. In summer, he works with his family in the terraced fields. At weekends, he learns to play the Hmong flute from his grandfather. He has a smartphone now, too, and he makes short videos about his village. More than two thousand people watch them. "I want people to know that our life is hard but beautiful," he says.
+? What does Su do before school?|Feeds the animals|Cooks dinner|Collects firewood|He feeds the pigs and chickens.
+? Who teaches him the flute?|His grandfather|His mother|His teacher|From his grandfather.
+? What are his videos about?|His village|Football|Cooking|Short videos about his village.
+W Viết đoạn văn 80–100 từ về những việc em làm để giúp đỡ gia đình.
+I always try to help my family with the housework. In the morning, I make my bed and water the plants before I go to school. After school, I cook the rice and wash the vegetables, so my mother has less work when she comes home. My brother and I take turns to do the dishes. At the weekend, I clean the living room and help my father wash his motorbike. I sometimes look after my little cousin, too. These jobs are not difficult, but they make my parents happy. I have also learnt to be more responsible.
+/ How many steps does the staircase have?|Cầu thang có bao nhiêu bậc?
+/ Do they weave clothes by hand?|Họ có dệt quần áo bằng tay không?
+V staircase|n|cầu thang
+V post|n|cột nhà
+V wooden|a|bằng gỗ
+V flute|n|cây sáo
+V statue|n|bức tượng
+V overlook|v|nhìn ra
+V livestock|n|vật nuôi
+J Góc trưng bày dân tộc|Mỗi nhóm chọn một dân tộc ở Việt Nam.|Tìm hiểu: nơi sống, nhà ở, trang phục, lễ hội.|Trưng bày tranh ảnh và trả lời câu hỏi.
+@5
+D Chuẩn bị Tết ở nhà Mi.
+Mark: What are all these fish for, Mi?|Mấy con cá này để làm gì vậy, Mi?
+Mi: They're carp for the Kitchen Gods. We release them into the lake.|Cá chép cúng ông Công ông Táo. Nhà mình thả ra hồ.
+Mark: Interesting! And what's this tray?|Hay nhỉ! Còn mâm này là gì?
+Mi: Offerings for our ancestors: fruit, flowers and cakes.|Đồ cúng tổ tiên: hoa quả, hoa và bánh.
+Mark: Why do you have five kinds of fruit?|Sao lại có năm loại quả?
+Mi: It's a custom. We hope for good luck, health and happiness.|Đó là phong tục. Nhà mình mong may mắn, sức khoẻ và hạnh phúc.
+Mark: Should I sweep the floor now?|Giờ mình quét nhà nhé?
+Mi: Today, yes. But not on the first day of Tet! You'd sweep the luck away.|Hôm nay thì được. Nhưng mùng Một thì không! Quét là mất lộc đấy.
+? Where do they release the carp?|Into the lake|Into the sea|Into a bowl|We release them into the lake.
+? When shouldn't people sweep the floor?|On the first day of Tet|Today|Every Sunday|Not on the first day of Tet!
+E Giving advice|Đưa ra lời khuyên
+A: I'm visiting a Vietnamese family. What should I bring?|Mình sắp đến thăm một gia đình Việt. Mình nên mang gì?
+B: You should bring some fruit.|Cậu nên mang ít hoa quả.
+A: Anything else?|Còn gì nữa không?
+B: You shouldn't wear shoes inside the house.|Cậu không nên đi giày vào trong nhà.
+R My family's longevity party|Lễ mừng thọ của gia đình mình
+Last Sunday, my family held a party for my grandfather. He turned eighty. In my village, it is a tradition to celebrate longevity, usually in the first days of the new year.
+In the morning, my father placed fruit, flowers and sticky rice on the altar to show respect for our ancestors. Then Grandpa put on a red ao dai and sat in the middle of the room. One by one, his children and grandchildren wished him good health. Some people from the village brought him a decorative picture with the word "longevity".
+Lunch was a real family reunion. There were forty-two people! We had boiled chicken, spring rolls and Grandpa's favourite dish, fish soup. After lunch, he told us stories about his childhood. "The secret of a long life," he said, "is a small dinner and a big smile."
+? How old is the grandfather?|80|42|70|He turned eighty.
+? What did he wear?|A red ao dai|A white shirt|A decorative hat|Grandpa put on a red ao dai.
+? What is his secret?|A small dinner and a big smile|Fish soup|A long sleep|A small dinner and a big smile.
+S Nói về một sự kiện của gia đình em
+- Every year, we celebrate my grandma's birthday.|Năm nào nhà mình cũng mừng sinh nhật bà.
+- On this occasion, we often have family photos.|Dịp này nhà mình thường chụp ảnh gia đình.
+- It's our custom to visit relatives at Tet.|Tết đi thăm họ hàng là phong tục nhà mình.
+- We admire the moon and have dinner outdoors.|Cả nhà ngắm trăng và ăn tối ngoài trời.
+L Chương trình giới thiệu lễ hội Ok Om Bok.
+Presenter: Welcome to "Colours of Viet Nam". Today we're in the Mekong Delta for Ok Om Bok, a festival of the Khmer people. It takes place in the tenth lunar month, when the moon is full. People thank the Moon God for a good harvest. In the evening, families put green rice, bananas and coconuts on a table outside. When the moon rises, the elders pray, and then they give some green rice to the children. The next day, everyone goes to the river for the most exciting part: the ghe ngo boat race. Each boat is about thirty metres long and carries fifty to sixty people!
+? Whose festival is Ok Om Bok?|The Khmer people's|The Hmong's|The Thai's|A festival of the Khmer people.
+? Who do people thank?|The Moon God|The Kitchen Gods|Their teachers|People thank the Moon God.
+? What is the most exciting part?|The boat race|The dinner|The dance|The ghe ngo boat race.
+W Viết thư 80–100 từ khuyên bạn khi dự một lễ hội ở Việt Nam.
+Dear Anna, I'm glad you are coming to our village festival next month. Here is some advice for you. You should wear polite clothes because we will visit the temple first. You shouldn't talk loudly when people are praying. There will be many visitors, so you should come early to find a good place. Bring a hat and some water because it can be hot. You should try the sticky rice cakes; my aunt makes the best ones! And don't forget your camera, but please ask before you take photos of people. See you soon, Hoa
+/ Family is important to Vietnamese people.|Gia đình quan trọng với người Việt.
+/ They worship their ancestors on special days.|Họ thờ cúng tổ tiên vào những ngày đặc biệt.
+V carp|n|cá chép
+V tray|n|cái mâm, khay
+V pray|v|cầu nguyện
+V respect|n|sự kính trọng
+V table manners|n|phép tắc ăn uống
+V whale festival|n|lễ hội cầu ngư
+V thanksgiving|n|lễ tạ ơn
+J Cuốn sổ phong tục|Phỏng vấn ông bà về hai phong tục xưa.|Ghi: phong tục gì, khi nào, ý nghĩa.|So sánh với phong tục của một nước khác.
+@6
+D Minh nói về đồ ăn đường phố và lối sống.
+Tom: What are you doing with those noodles, Minh?|Cậu làm gì với tô mì thế, Minh?
+Minh: Having breakfast on the pavement. It's our lifestyle!|Ăn sáng trên vỉa hè. Lối sống của bọn mình đấy!
+Tom: In Britain, we usually eat at home. We're always in a hurry.|Ở Anh, bọn mình thường ăn ở nhà. Lúc nào cũng vội.
+Minh: Do you use your hands for some food?|Có món nào các cậu ăn bằng tay không?
+Tom: Only for things like sandwiches. In some countries, people eat rice with their hands.|Chỉ mấy món như bánh mì kẹp thôi. Ở một số nước người ta ăn cơm bằng tay.
+Minh: That's interesting. If I visit India, I'll try it.|Thú vị thật. Nếu đến Ấn Độ, mình sẽ thử.
+Tom: And if you visit London, I'll take you to a street market.|Còn nếu cậu đến Luân Đôn, mình sẽ dẫn đi chợ phố.
+Minh: Deal! But who will pay?|Chốt nhé! Nhưng ai trả tiền?
+? Where is Minh having breakfast?|On the pavement|At home|In a restaurant|Having breakfast on the pavement.
+? What will Minh do if he visits India?|Eat with his hands|Go to a street market|Pay for Tom|I'll try it.
+E Expressing certainty|Bày tỏ sự chắc chắn
+A: Will people still use cash in twenty years?|Hai mươi năm nữa người ta còn dùng tiền mặt không?
+B: Certainly not. They'll use their phones.|Chắc chắn là không. Họ sẽ dùng điện thoại.
+A: Do you think online learning will be more popular?|Cậu có nghĩ học trực tuyến sẽ phổ biến hơn không?
+B: Of course. I'm sure about that.|Tất nhiên. Mình chắc chắn điều đó.
+R Life in the far north|Cuộc sống ở vùng cực Bắc
+The Inuit are native people of the Arctic. Their homes are in the north of Canada, Alaska and Greenland, where winter lasts for eight months.
+In the past, the Inuit lived a nomadic life. They followed the animals and hunted seals, whales and fish. When they were hunting, they built igloos, small round houses of snow, and stayed there for a few days. Dogs pulled their sleds across the ice.
+Today, most Inuit live in modern wooden houses with heating and the internet. Snowmobiles have replaced many dog sleds. Children go to school, use smartphones and play ice hockey. However, families still maintain their traditions. They make warm clothes from animal skins, tell old stories and share food with neighbours. "If we forget our stories, we will lose ourselves," one elder says.
+? What is an igloo?|A house of snow|A dog sled|A wooden house|Small round houses of snow.
+? What has replaced many dog sleds?|Snowmobiles|Cars|Horses|Snowmobiles have replaced many dog sleds.
+? What does the elder think is important?|Keeping their stories|Using smartphones|Moving south|If we forget our stories, we will lose ourselves.
+S Nói về cách giữ gìn lối sống truyền thống
+- People here still greet each other with a bow.|Người ở đây vẫn cúi đầu chào nhau.
+- They teach children traditional crafts.|Họ dạy trẻ em nghề thủ công truyền thống.
+- If young people learn folk songs, the songs will live on.|Nếu người trẻ học dân ca, các bài hát sẽ sống mãi.
+- Technology has a big impact on our lifestyle.|Công nghệ ảnh hưởng lớn đến lối sống của chúng ta.
+L Hai bạn nói về học trực tuyến.
+Mai: Hi, Nam. How are your online classes?
+Nam: I like them. I don't have to travel, so I save an hour a day.
+Mai: Don't you miss your friends?
+Nam: Sometimes. But we interact in group chats, and I've become more independent. I plan my own time now.
+Mai: I prefer real classrooms. When I'm at home, my cat walks on my keyboard!
+Nam: Ha ha! And your eyes?
+Mai: They get tired, too. If we study both online and offline, it will be the best choice.
+Nam: I agree with you and your cat.
+? How much time does Nam save?|One hour a day|Two hours a day|One day a week|I save an hour a day.
+? What has Nam become?|More independent|Lazier|More tired|I've become more independent.
+? What does Mai think is best?|Both online and offline|Only online|No classes|Both online and offline.
+W Viết đoạn văn 80–100 từ về ưu điểm hoặc nhược điểm của học trực tuyến.
+Online learning has several advantages. First, it is convenient. Students can study at home, so they don't have to spend time travelling. Second, they can watch the lessons again if they don't understand something. This is very useful before exams. Third, online learning makes students more independent because they have to manage their own time. They can also join courses from schools in other countries. If students have good internet and strong self-control, online learning will help them a lot. For these reasons, I think it will become a normal part of our school life in the future.
+/ If you greet people politely, they will like you.|Nếu bạn chào hỏi lịch sự, mọi người sẽ quý bạn.
+/ We will learn online if it rains heavily.|Chúng mình sẽ học trực tuyến nếu mưa to.
+V cash|n|tiền mặt
+V dogsled|n|xe trượt do chó kéo
+V native art|n|nghệ thuật bản địa
+V tribal|a|thuộc bộ lạc
+V musher|n|người điều khiển xe chó kéo
+V in the habit of|phr|có thói quen
+V revive|v|làm sống lại
+J Một ngày ở nơi khác|Chọn một nơi có lối sống khác lạ.|Tìm: chỗ ở, bữa ăn, công việc, trò chơi.|Đóng vai người ở đó và kể một ngày của mình.
+@7
+D Ở câu lạc bộ môi trường.
+Nam: When I came in, the light was on but nobody was here!|Lúc mình vào, đèn bật mà chẳng có ai!
+Mi: Sorry, that was me. I'll turn it off before I leave next time.|Xin lỗi, là mình đấy. Lần sau mình sẽ tắt trước khi đi.
+Nam: What are you working on?|Cậu đang làm gì thế?
+Mi: A poster about single-use plastic. It takes hundreds of years to disappear.|Áp phích về nhựa dùng một lần. Phải mất hàng trăm năm nó mới phân huỷ.
+Nam: My dad and I picked up two bags of rubbish at the lake yesterday.|Hôm qua mình với bố nhặt hai túi rác ở hồ.
+Mi: Great! We should also protect the dugongs in Con Dao.|Tuyệt! Mình cũng nên bảo vệ loài bò biển ở Côn Đảo.
+Nam: Dugongs? Are they a kind of fish?|Bò biển á? Có phải một loài cá không?
+Mi: No, they're mammals. They look like fat, happy swimming cows!|Không, chúng là thú. Trông như mấy con bò mập vui vẻ biết bơi!
+? What is Mi's poster about?|Single-use plastic|Lights|Fish|A poster about single-use plastic.
+? What are dugongs?|Mammals|Fish|Birds|They're mammals.
+E Asking for clarification|Hỏi cho rõ
+A: We must reduce our carbon footprint.|Chúng ta phải giảm dấu chân các-bon.
+B: What do you mean by "carbon footprint"?|"Dấu chân các-bon" nghĩa là gì vậy?
+A: I mean the amount of carbon dioxide each person makes.|Ý mình là lượng CO2 mà mỗi người thải ra.
+B: Oh, I see. So if I cycle, mine gets smaller.|À, mình hiểu rồi. Vậy nếu mình đạp xe, nó sẽ nhỏ đi.
+R Con Dao National Park|Vườn quốc gia Côn Đảo
+Con Dao National Park is a group of sixteen islands off the southern coast of Viet Nam. The government set it up in 1993 to protect its rich ecosystem. It includes both forests and the sea.
+The park is home to more than a thousand kinds of plants and hundreds of sea species. Two of its most special residents are the dugong and the green turtle. Both are endangered species. Every year, from April to October, female turtles come to the beaches at night and lay their eggs in the sand. Park rangers move the eggs to a safe place. After the baby turtles are born, volunteers help release them into the sea.
+Visitors can go trekking or dive to see the coral. However, they must not leave rubbish or take anything home. "Leave only footprints," a sign says, "and even those will wash away."
+? How many islands are there?|Sixteen|Six|Sixty|A group of sixteen islands.
+? When do turtles lay their eggs?|From April to October|In winter|In the morning|From April to October.
+? What do volunteers do?|Release baby turtles|Catch turtles|Sell eggs|Volunteers help release them into the sea.
+S Hỏi đáp về một khu bảo tồn
+- Where is the national park?|Vườn quốc gia nằm ở đâu?
+- It protects many endangered species.|Nơi đó bảo vệ nhiều loài có nguy cơ tuyệt chủng.
+- When people cut down trees, animals lose their habitats.|Khi con người chặt cây, động vật mất nơi sống.
+- You mustn't feed the wild animals.|Bạn không được cho thú hoang ăn.
+L Bài nói về ô nhiễm nguồn nước.
+Teacher: Good morning, class. Today's topic is water pollution. Rivers, lakes and seas are getting dirtier. Why does this happen? Firstly, factories pour waste water into rivers. Secondly, farmers use too many chemicals, and when it rains, these go into the water. Thirdly, people throw rubbish, especially plastic, into lakes and seas. Fish and sea birds think it is food, so they eat it and die. How can we help? Before you buy something, ask yourself if you really need it. Use less soap and fewer plastic bags. And after you have a picnic by the river, take your rubbish home.
+? What is the talk about?|Water pollution|Air pollution|Farming|Today's topic is water pollution.
+? What do factories do?|Pour waste water into rivers|Clean the lakes|Plant trees|Factories pour waste water into rivers.
+? Why do sea birds eat plastic?|They think it is food.|They like it.|It is soft.|They think it is food.
+W Viết thông báo 80–100 từ mời các bạn tham gia sự kiện vì môi trường.
+CLEAN OUR LAKE! Do you love our lake? Then join us this Sunday! The Green Club is organising a clean-up day at West Lake on 15 May, from 7.00 to 10.00 a.m. We will pick up rubbish, sort plastic bottles and plant flowers along the path. Please bring a hat, gloves and your own water bottle. We will give you bags and some fresh fruit. After we finish, there will be a small quiz with prizes from the club. Everyone is welcome. Please write your name on the list at the school gate before Friday. Small hands can make a big change!
+/ I will call you as soon as I arrive.|Mình sẽ gọi cho cậu ngay khi đến nơi.
+/ Turn off the lights before you go out.|Hãy tắt đèn trước khi ra ngoài.
+V product|n|sản phẩm
+V coral|n|san hô
+V resident|n|cư dân, loài sinh sống
+V oxygen|n|khí ô-xi
+V substance|n|chất
+V participate in|v|tham gia
+V ranger|n|kiểm lâm
+J Trồng một cái cây|Chọn loại cây phù hợp với nơi em ở.|Trồng, chăm sóc và chụp ảnh mỗi tuần.|Viết nhật ký cây với when, before, after, until.
+@8
+D Trang và Ann nói về mua sắm.
+Trang: There's nothing in the fridge, Ann. Shall we go to the open-air market?|Tủ lạnh hết đồ rồi, Ann. Mình đi chợ trời nhé?
+Ann: I never go there. Is it better than the supermarket?|Mình chưa bao giờ đi. Có hơn siêu thị không?
+Trang: I love it! The vegetables are home-grown, and you can bargain.|Mình thích lắm! Rau nhà trồng, mà còn mặc cả được.
+Ann: Bargain? In the supermarket, all the goods have price tags.|Mặc cả á? Ở siêu thị hàng nào cũng có nhãn giá.
+Trang: That's the fun part. My mum always gets a discount.|Vui ở chỗ đó. Mẹ mình lúc nào cũng được giảm giá.
+Ann: What time does the market open?|Chợ mở cửa lúc mấy giờ?
+Trang: At five in the morning, and it closes at noon.|Năm giờ sáng và đóng lúc trưa.
+Ann: Five? I rarely get up before seven. Let's order online!|Năm giờ á? Mình hiếm khi dậy trước bảy giờ. Đặt hàng trên mạng đi!
+? What is special about the market's vegetables?|They are home-grown.|They have price tags.|They are frozen.|The vegetables are home-grown.
+? When does the market close?|At noon|At five|At seven|It closes at noon.
+E Making complaints|Phàn nàn
+A: I'd like to make a complaint. This T-shirt has a hole in it.|Tôi muốn khiếu nại. Chiếc áo phông này bị thủng.
+B: I'm sorry about that. When did you buy it?|Tôi xin lỗi. Chị mua khi nào ạ?
+A: Yesterday. I'm not happy with the quality.|Hôm qua. Tôi không hài lòng về chất lượng.
+B: We'll give you a new one right away.|Chúng tôi sẽ đổi cho chị cái mới ngay.
+R Why do people go to shopping centres?|Vì sao mọi người đến trung tâm mua sắm?
+Shopping centres attract a lot of people every day, especially at weekends and during holidays. But do they all come to buy things? Not always.
+Some people go there to see what is on sale. They compare prices, look for discounts and sometimes leave with nothing. This is called window shopping. In hot weather, others go because shopping centres are cool and comfortable. Parents take their children to the play areas, while teenagers meet friends, eat snacks or watch a film. A few older people even walk around the centre as a form of exercise.
+Of course, there is a danger. Bright lights, music and "sale" signs make people want to buy things they don't need. A shopaholic can empty a wallet in an hour! So before you go, make a list. And when you see something nice, wait ten minutes. You often change your mind.
+? What is window shopping?|Looking without buying|Buying windows|Shopping online|They look and sometimes leave with nothing.
+? Why do some older people go there?|To exercise|To watch films|To meet teenagers|They walk around as a form of exercise.
+? What does the writer advise?|Make a list|Buy quickly|Never go there|Before you go, make a list.
+S Nói về nơi em thích mua sắm
+- I usually shop at the convenience store near my home.|Mình thường mua ở cửa hàng tiện lợi gần nhà.
+- The sale starts on Friday and ends on Sunday.|Đợt giảm giá bắt đầu thứ Sáu và kết thúc Chủ nhật.
+- I hardly ever buy things online.|Mình hiếm khi mua hàng trên mạng.
+- You can bargain at the open-air market.|Bạn có thể mặc cả ở chợ trời.
+L Bài nói về mua sắm trực tuyến.
+Speaker: Let's talk about online shopping. All you need is a phone and the internet. It has many advantages. You can shop at any time, even at midnight. You can compare prices from different shops in a few minutes, and the goods come to your door. But there are some problems, too. You can't touch or try the product, so it may not look like the picture. My brother once ordered a chair, and it was for a doll! Also, some websites are not safe. Always read the reviews, use websites you know and never share your bank password. Online shopping is easy, and that is the last danger: it's easy to spend too much.
+? What is one advantage?|You can shop at any time.|You can try the product.|It is always safe.|You can shop at any time.
+? What was wrong with the brother's chair?|It was too small.|It was broken.|It was expensive.|It was for a doll!
+? What should you never share?|Your bank password|Your reviews|Your address|Never share your bank password.
+W Viết đoạn văn 80–100 từ về ưu điểm hoặc nhược điểm của một hình thức mua sắm.
+Shopping at an open-air market has a number of advantages. Firstly, the food is usually fresh because farmers bring it from their gardens every morning. Secondly, the prices are often lower than in supermarkets, and customers can bargain. If you buy a lot, the seller may give you something extra. Thirdly, it is a good place to meet people. Sellers remember their customers and ask about their families. My grandmother goes to the market every day, but she sometimes comes home with only news! For these reasons, I think open-air markets will always have a place in our lives.
+/ The supermarket opens at eight every morning.|Siêu thị mở cửa lúc tám giờ mỗi sáng.
+/ My mother rarely buys things on the internet.|Mẹ mình hiếm khi mua hàng trên mạng.
+V convenience store|n|cửa hàng tiện lợi
+V on sale|phr|đang giảm giá
+V product|n|sản phẩm
+V browsing|n|việc xem lướt
+V speciality shop|n|cửa hàng chuyên doanh
+V bookshop|n|hiệu sách
+V fair|n|hội chợ
+J Cửa hàng độc đáo|Tìm một kiểu cửa hàng lạ trên thế giới.|Ghi: ở đâu, bán gì, giờ mở cửa, điều đặc biệt.|Trình bày và bình chọn cửa hàng muốn ghé.
+@9
+D Tom vừa đi nghỉ ở miền núi về.
+Mai: Hi, Tom. How was your trip?|Chào Tom. Chuyến đi thế nào?
+Tom: Good at first, then terrible. A storm hit the area.|Ban đầu thì vui, sau thì tệ. Có một cơn bão đổ bộ.
+Mai: Oh no! What were you doing when it came?|Ôi không! Lúc bão đến các cậu đang làm gì?
+Tom: We were having dinner. Suddenly, the lights went out.|Nhà mình đang ăn tối. Đột nhiên đèn tắt hết.
+Mai: Was anyone hurt?|Có ai bị thương không?
+Tom: No, luckily. But a landslide blocked the road, and the flood destroyed a bridge.|May là không. Nhưng sạt lở đất chặn đường, còn lũ cuốn hỏng một cây cầu.
+Mai: How did you get out?|Làm sao các cậu ra được?
+Tom: Rescue workers came by boat. One of them gave me his raincoat.|Đội cứu hộ đến bằng thuyền. Một chú còn cho mình áo mưa.
+? What was Tom's family doing when the storm came?|Having dinner|Sleeping|Driving|We were having dinner.
+? What blocked the road?|A landslide|A tree|A boat|A landslide blocked the road.
+E Giving bad news and responding|Báo tin buồn và đáp lại
+A: I have some bad news. The flood damaged my uncle's farm.|Mình có tin buồn. Lũ làm hỏng nông trại của chú mình.
+B: Oh, that's awful! Is everyone all right?|Ôi, khủng khiếp quá! Mọi người ổn chứ?
+A: Yes, but he lost all his chickens.|Ổn, nhưng chú mất hết đàn gà.
+B: I'm sorry to hear that. Can we do anything to help?|Mình rất tiếc. Bọn mình giúp được gì không?
+R Two news reports|Hai bản tin
+TORNADO HITS SMALL TOWN. A strong tornado hit the town of Fairview at about 5 p.m. yesterday. It lasted only ten minutes, but it pulled up trees and damaged more than thirty houses. Mrs Lee, a teacher, was driving home when she saw it. "The sky was turning green," she said. "I left my car and hid under a bridge." Nobody died, but eight people were taken to hospital.
+VOLCANO WAKES UP. Mount Karo erupted early this morning after sixty years of silence. The authorities warned people last week, so most villagers were already in safe places. Hot ash covered the fields and turned day into night. Rescue workers are giving out food, water and masks. Scientists say that the volcano may erupt again in the next few days, so no one can go home yet.
+? How long did the tornado last?|Ten minutes|Thirty minutes|Five hours|It lasted only ten minutes.
+? Where did Mrs Lee hide?|Under a bridge|In her car|At school|I hid under a bridge.
+? Why were most villagers safe?|They were warned last week.|The volcano was small.|They were at sea.|The authorities warned people last week.
+S Kể lại một thiên tai
+- The storm hit our town while we were sleeping.|Bão đổ bộ khi chúng mình đang ngủ.
+- It destroyed many houses and crops.|Nó phá huỷ nhiều nhà cửa và mùa màng.
+- Rescue workers were helping the victims.|Đội cứu hộ đang giúp các nạn nhân.
+- We should prepare an emergency kit.|Chúng ta nên chuẩn bị bộ dụng cụ khẩn cấp.
+L Chương trình hướng dẫn ứng phó bão.
+Presenter: Storms are common in our country, so everyone should know what to do. Before a storm, listen to the weather forecast on TV or radio. Prepare an emergency kit with water, dry food, a torch, batteries and medicine. Move your animals to a high place, and ask an adult to cut weak branches near your house. During the storm, stay indoors and keep away from windows. Never touch electrical things with wet hands. If the local authority tells you to leave, go at once. After the storm, don't walk near rivers or broken power lines. And check on your neighbours, especially old people.
+? What should be in the emergency kit?|Water and a torch|Toys|Windows|Water, dry food, a torch, batteries and medicine.
+? What should you do during the storm?|Stay indoors|Go to the river|Open the windows|Stay indoors and keep away from windows.
+? Who should you check on after the storm?|Your neighbours|Your teachers|The presenter|Check on your neighbours.
+W Viết hướng dẫn 80–100 từ về việc cần làm trước, trong và sau trận lũ.
+Floods often happen in my area, so my family always prepares for them. Before a flood, we should listen to the news and put important papers in a plastic bag. We should also store clean water and dry food, and move our things upstairs. During a flood, we must turn off the electricity and stay in a high place. We should never walk or swim in flood water because it can be deep and dirty. After the flood, we should clean the house carefully, throw away wet food and boil water before drinking. Finally, we should help our neighbours.
+/ I was reading when the earthquake happened.|Mình đang đọc sách thì động đất xảy ra.
+/ They were sleeping while the storm was coming.|Họ đang ngủ trong khi cơn bão kéo đến.
+V authority|n|chính quyền
+V predict|v|dự đoán
+V property|n|tài sản
+V shake|v|rung lắc
+V tsunami|n|sóng thần
+V volcanic eruption|n|núi lửa phun trào
+V whistle|n|cái còi
+V heavy rain|n|mưa to
+J Túi khẩn cấp gia đình|Liệt kê đồ cần có trong ba ngày.|Chuẩn bị túi thật cùng bố mẹ.|Vẽ áp phích: Before – During – After.
+@10
+D Cuộc gọi video bị gián đoạn.
+Phong: Hi, Mark! Can you hear me?|Chào Mark! Cậu nghe rõ không?
+Mark: Your voice is breaking up. Is your phone charged?|Tiếng cậu bị ngắt quãng. Điện thoại sạc chưa?
+Phong: Yes, it's the internet. My sister is having a video conference with her class.|Rồi, tại mạng đấy. Chị mình đang họp trực tuyến với lớp.
+Mark: In the future, we'll use holography. You'll appear in my room!|Tương lai mình sẽ dùng ảnh ba chiều. Cậu sẽ hiện ra trong phòng mình!
+Phong: Or telepathy. We'll just think, and the message will go instantly.|Hoặc thần giao cách cảm. Chỉ cần nghĩ là tin nhắn đi ngay.
+Mark: That's scary. My mum will know I'm not doing my homework!|Sợ quá. Mẹ mình sẽ biết mình không làm bài tập!
+Phong: Ha ha! OK, let's meet at the café on Nguyen Du Street at four.|Ha ha! Thôi, bốn giờ gặp ở quán cà phê phố Nguyễn Du nhé.
+Mark: Great. Old technology: face to face!|Được. Công nghệ cổ điển: gặp mặt trực tiếp!
+? Why is the voice breaking up?|The internet is slow.|The phone isn't charged.|Mark is tired.|Phong nói tại mạng vì chị đang họp trực tuyến.
+? When will they meet?|At four|At five|Tomorrow|At four.
+E Interrupting politely|Ngắt lời lịch sự
+A: To start a group call, you open the app and then you …|Để gọi nhóm, bạn mở ứng dụng rồi…
+B: Sorry for interrupting, but which app do you mean?|Xin lỗi vì ngắt lời, bạn nói ứng dụng nào vậy?
+A: This blue one. Then you choose the names.|Cái màu xanh này. Rồi bạn chọn tên.
+B: Can I just say something? The microphone is off.|Cho mình nói chút được không? Mic đang tắt đấy.
+R Talking across distance|Trò chuyện qua khoảng cách
+Two hundred years ago, people sent urgent news by carrier pigeon. Then came the telegraph, the telephone and the internet. What is next? We asked two students.
+Minh thinks translation machines will be in every pocket. "You will speak Vietnamese, and your friend in Brazil will hear Portuguese at once. There will be no more language barriers. My phone can do this now, but it still makes funny mistakes. Last week, it called my grandmother an old tree!"
+Tom believes in holography. "Doctors will meet patients in their own homes, and grandparents will sit at our dinner table from far away. It will feel more real than a video call."
+Both agree on one thing. No matter how smart our devices become, we still need to listen, smile and care. A message is only as good as the person who sends it.
+? What did people use 200 years ago?|Carrier pigeons|Emojis|Telephones|People sent urgent news by carrier pigeon.
+? What does Minh believe in?|Translation machines|Holography|Letters|Translation machines will be in every pocket.
+? What do both students agree on?|We still need to listen and care.|Phones will disappear.|Pigeons are the best.|We still need to listen, smile and care.
+S Nói về cách liên lạc em hay dùng
+- I use a smartphone to make group calls.|Mình dùng điện thoại thông minh để gọi nhóm.
+- Emojis show our feelings quickly.|Biểu tượng cảm xúc thể hiện cảm xúc rất nhanh.
+- Is this tablet yours? No, it's hers.|Máy tính bảng này của bạn à? Không, của bạn ấy.
+- We'll communicate by telepathy in 2100.|Năm 2100 chúng ta sẽ giao tiếp bằng thần giao cách cảm.
+L Thông báo về triển lãm công nghệ giao tiếp.
+Announcer: Welcome to the exhibition "From Pigeons to Pixels". It's open from the third to the ninth of May, from nine a.m. to five p.m. The exhibition has three parts. In the Past Time section on the first floor, you can see old telephones and learn to send a message by telegraph. In the Modern Time section, you can try a translation machine and design your own emoji. In the Future Room on the second floor, you'll meet a hologram of a famous scientist and ask her questions. There is also a film at two o'clock in the Cinema Room. Tickets are twenty thousand dong for students. Please turn off your phones during the film!
+? How long is the exhibition open?|One week|One day|Three weeks|From the third to the ninth of May.
+? What can you design?|Your own emoji|A telephone|A hologram|Design your own emoji.
+? What time is the film?|2 p.m.|9 a.m.|5 p.m.|A film at two o'clock.
+W Viết đoạn văn 80–100 từ về một cách giao tiếp trong tương lai.
+I think holography will be a popular way to communicate in the future. With this technology, we will see a full 3D image of the other person in our room. We will be able to talk, laugh and even play games together, although we are in different countries. Students will join lessons with teachers from all over the world, and families will have dinner together at Tet. However, the devices may be expensive at first, and they will need very fast internet. I would use it to visit my grandparents every evening. They live far from us, and I miss them.
+/ There is a camera above the screen.|Có một camera ở phía trên màn hình.
+/ Her smartphone is newer than mine.|Điện thoại của cô ấy mới hơn của mình.
+V internet connection|n|kết nối mạng
+V tablet|n|máy tính bảng
+V webcam|n|camera máy tính
+V voice message|n|tin nhắn thoại
+V zoom in / out|v|phóng to / thu nhỏ
+V social network|n|mạng xã hội
+V transmit|v|truyền đi
+J Lịch sử giao tiếp|Vẽ dòng thời gian từ bồ câu đưa thư đến ảnh ba chiều.|Ghi năm và một ưu, một nhược điểm.|Dự đoán bước tiếp theo.
+@11
+D Buổi thảo luận về lớp học tương lai.
+Teacher: Welcome to our science class. What did you read about yesterday, Minh?|Chào mừng các em đến lớp Khoa học. Hôm qua em đọc về gì, Minh?
+Minh: Robot teachers. The article said that they could mark homework in seconds.|Giáo viên rô-bốt ạ. Bài báo nói chúng chấm bài trong vài giây.
+Ann: Wow! But can they make jokes?|Ồ! Nhưng chúng có biết đùa không?
+Minh: It said they couldn't understand feelings yet.|Bài viết nói chúng chưa hiểu được cảm xúc.
+Teacher: What about checking attendance?|Còn điểm danh thì sao?
+Ann: Some schools already use face recognition. No more roll calls!|Vài trường đã dùng nhận diện khuôn mặt rồi ạ. Khỏi phải gọi tên!
+Minh: And eye-tracking apps can tell if students are sleeping.|Còn ứng dụng theo dõi mắt biết được học sinh có ngủ gật không.
+Teacher: I don't need an app for that. Good morning, Tom!|Cô không cần ứng dụng cho việc đó. Chào buổi sáng, Tom!
+? What can robot teachers do quickly?|Mark homework|Make jokes|Sleep|They could mark homework in seconds.
+? Who was sleeping?|Tom|Ann|Minh|Cô nói đùa: "Good morning, Tom!"
+E Giving and responding to congratulations|Chúc mừng và đáp lại
+A: Our team won first prize at the science fair!|Đội mình đoạt giải nhất hội thi khoa học!
+B: Congratulations! I knew you could do it.|Chúc mừng nhé! Mình biết các cậu làm được mà.
+A: Thanks. We failed ten times before it worked.|Cảm ơn. Bọn mình thất bại mười lần mới thành công.
+B: Well done! Keep up the good work.|Giỏi lắm! Cố gắng phát huy nhé.
+R Technology in the classroom|Công nghệ trong lớp học
+Schools are changing fast. Here are two applications that some of them are using.
+Online breakout rooms. During an online lesson, the teacher can divide the class into small groups. Each group has its own "room" to discuss a task. The teacher can visit every room, answer questions and then bring the whole class back together. Students say that they speak more in these rooms because they feel less shy.
+Biometric systems. A machine at the school gate reads a student's face or fingerprint. It checks attendance in one second and sends a message to parents. Some schools also use fingerprints for borrowing library books, so nobody has to carry a card. However, some parents worry about privacy. They want to know who keeps the data and for how long.
+Technology can save time, but people must use it carefully.
+? Why do students speak more in breakout rooms?|They feel less shy.|They get prizes.|The teacher isn't there.|Because they feel less shy.
+? What does the biometric system read?|A face or a fingerprint|A book|A card|A student's face or fingerprint.
+? What do some parents worry about?|Privacy|Money|Books|Some parents worry about privacy.
+S Hỏi đáp về một phát minh
+- Who invented the telephone?|Ai phát minh ra điện thoại?
+- It was invented by Alexander Graham Bell.|Alexander Graham Bell phát minh ra nó.
+- He said that the first call was very short.|Ông nói cuộc gọi đầu tiên rất ngắn.
+- This application helps us learn more easily.|Ứng dụng này giúp ta học dễ hơn.
+L Tranh luận nhỏ về giáo viên rô-bốt.
+Trang: Do you want a robot teacher, Minh?
+Minh: Why not? A robot never gets tired or angry. It can answer questions all day.
+Trang: But it can't understand us. When I was sad last week, Ms Lan noticed and talked to me.
+Minh: That's true. However, robots can teach in places without enough teachers.
+Trang: OK, that's a good point. And what if the robot breaks down?
+Minh: Then we'll have a holiday!
+Trang: Seriously, I think robots should help teachers, not replace them.
+Minh: I agree. Ms Lan is the best, and she laughs at my jokes.
+? What is one good point about robots?|They never get tired.|They understand feelings.|They are cheap.|A robot never gets tired or angry.
+? Who talked to Trang when she was sad?|Ms Lan|Minh|A robot|Ms Lan noticed and talked to me.
+? What do they agree on?|Robots should help teachers.|Robots should replace teachers.|Robots are useless.|Robots should help teachers, not replace them.
+W Viết đoạn văn 80–100 từ: em đồng ý hay không đồng ý rằng rô-bốt sẽ thay thế giáo viên?
+I don't agree that robots will replace teachers in the future. It is true that robots can work all day and mark homework quickly. They also have a lot of information. However, teaching is more than giving information. A good teacher understands students' feelings, encourages them and tells interesting stories. Robots cannot do these things. In addition, robots are expensive, and they may break down during a lesson. In my opinion, the best classroom will have both. Robots can check attendance and mark tests, so teachers will have more time to talk with their students.
+/ She said that she wanted to be an inventor.|Cô ấy nói rằng muốn làm nhà phát minh.
+/ They told us that the experiment was successful.|Họ bảo chúng mình thí nghiệm đã thành công.
+V face recognition|n|nhận diện khuôn mặt
+V fingerprint|n|dấu vân tay
+V discovery|n|sự khám phá
+V develop|v|phát triển
+V contact|n|sự liên lạc
+V science lab|n|phòng thí nghiệm
+V feedback|n|phản hồi
+J Phát minh cho lớp học|Tìm một vấn đề trong việc học.|Thiết kế ứng dụng hoặc thiết bị giải quyết.|Trình bày và ghi lại ý kiến bằng câu tường thuật.
+@12
+D Hai bạn đọc truyện về người ngoài hành tinh.
+Nick: What are you reading, Mi?|Cậu đang đọc gì thế, Mi?
+Mi: A story about aliens. A boy asked them where they came from.|Truyện về người ngoài hành tinh. Một cậu bé hỏi họ đến từ đâu.
+Nick: And what did they say?|Họ trả lời sao?
+Mi: From a planet called Zog. They wanted to take over Earth!|Từ hành tinh tên là Zog. Họ muốn chiếm Trái Đất!
+Nick: Oh no! Did people oppose them?|Ôi! Con người có chống lại không?
+Mi: Yes, but in the end the aliens tried ice cream and became friendly.|Có, nhưng cuối cùng họ ăn thử kem và trở nên thân thiện.
+Nick: Ha ha! Do you think there's life on Mars?|Ha ha! Cậu có nghĩ trên Sao Hoả có sự sống không?
+Mi: Maybe. But I doubt that there's ice cream.|Có thể. Nhưng mình nghi là không có kem.
+? What did the aliens want at first?|To take over Earth|To make friends|To read stories|They wanted to take over Earth!
+? What changed them?|Ice cream|A telescope|A rocket|The aliens tried ice cream and became friendly.
+E Expressing uncertainty|Bày tỏ sự không chắc chắn
+A: Will people live on the Moon one day?|Một ngày nào đó con người sẽ sống trên Mặt Trăng chứ?
+B: I'm not sure about that. There's no air.|Mình không chắc. Ở đó không có không khí.
+A: Do you think UFOs are real?|Cậu có nghĩ UFO có thật không?
+B: I doubt it. But who knows?|Mình ngờ lắm. Nhưng biết đâu đấy?
+R Could we live on Mars?|Liệu ta có thể sống trên Sao Hoả?
+Our solar system has eight planets. Earth is the only one that we know has life. Scientists are looking for another habitable place, and Mars is their first choice.
+Mars is about half the size of Earth. A day there lasts 24 hours and 37 minutes, almost the same as ours. There is ice under the ground, and there are huge craters and mountains. Olympus Mons, the tallest volcano in the solar system, is there.
+However, living on Mars would be hard. It is extremely cold, with an average temperature of about minus sixty degrees. The air is very thin and people cannot breathe it. Gravity is weaker, too, so you would jump nearly three times higher than on Earth.
+A teacher once asked her students whether they wanted to live on Mars. "Yes," said one boy, "but only until dinner."
+? How many planets are there in the solar system?|Eight|Nine|Seven|Our solar system has eight planets.
+? How long is a day on Mars?|24 hours 37 minutes|24 hours exactly|12 hours|24 hours and 37 minutes.
+? Why can't people breathe on Mars?|The air is very thin.|It is too hot.|There is too much water.|The air is very thin and people cannot breathe it.
+S Nói về một hành tinh
+- Jupiter is the largest planet.|Sao Mộc là hành tinh lớn nhất.
+- Is there any water on this planet?|Trên hành tinh này có nước không?
+- We can see it through a telescope.|Ta có thể thấy nó qua kính thiên văn.
+- I wonder if creatures live there.|Mình tự hỏi có sinh vật sống ở đó không.
+L Bài nói về một hành tinh tưởng tượng.
+Phong: My planet is called Lumo. It's in a galaxy far away. Lumo has two suns, so there is never any night. It's twice as big as Earth, and it has warm oceans and purple forests. The gravity is strong, so everything there is short and heavy. The creatures on Lumo are called Mumis. They have six legs and one big eye. They don't speak; they change colour to show their feelings. When they are happy, they turn yellow. They eat light, so they never cook. My teacher asked me if I wanted to live there. I said that I would miss my mum's cooking too much!
+? Why is there no night on Lumo?|It has two suns.|It is far away.|It is very big.|Lumo has two suns, so there is never any night.
+? How do Mumis show their feelings?|They change colour.|They sing.|They jump.|They change colour to show their feelings.
+? What do Mumis eat?|Light|Fruit|Fish|They eat light.
+W Viết đoạn văn 80–100 từ tả một hành tinh em tưởng tượng.
+My planet is called Verda. It is as big as Earth, but it has three small moons. The weather is always warm, and it only rains at night. There are blue trees, tall mountains and lakes of sweet water. The creatures there are called Verdies. They are one metre tall, with long arms and big green ears. They live in houses made of leaves and eat fruit. They are friendly and never fight. They travel by giant birds because there are no cars. A Verdie once asked me where I came from. I pointed to a small blue light in the sky.
+/ He asked me whether I believed in aliens.|Cậu ấy hỏi mình có tin người ngoài hành tinh không.
+/ She asked where the rocket was going.|Cô ấy hỏi tên lửa đang đi đâu.
+V planet|n|hành tinh
+V outer space|n|ngoài vũ trụ
+V Venus|n|Sao Kim
+V Jupiter|n|Sao Mộc
+V surface|n|bề mặt
+V spaceship|n|tàu vũ trụ
+V temperature|n|nhiệt độ
+V commander|n|người chỉ huy
+J Hành tinh của nhóm em|Tạo mô hình hành tinh bằng bóng và giấy.|Viết hồ sơ: kích thước, thời tiết, sinh vật, cách sống.|Các nhóm phỏng vấn nhau rồi tường thuật lại câu hỏi.

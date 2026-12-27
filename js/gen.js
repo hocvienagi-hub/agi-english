@@ -41,6 +41,8 @@ const AMBI = new Set('address record present export import upload upgrade downto
 const stress = (ws, seen) => { const p = ws.filter(w => w.st > 0 && w.n >= 2 && w.n <= 4 && /^[a-z]+$/.test(w.en) && !AMBI.has(w.en)); const by = {}; p.forEach(w => ((by[w.n] = by[w.n] || {})[w.st] = by[w.n][w.st] || []).push(w)); for (const n of shuffle(Object.keys(by))) { const ks = Object.keys(by[n]); for (const maj of shuffle(ks.filter(k => by[n][k].length >= 3))) { const odd = shuffle(ks.filter(k => k !== maj).flatMap(k => by[n][k])).find(w => !seen.has(w.en)); if (!odd) continue; const m = pick(by[n][maj], 3); seen.add(odd.en); return { k: 'mc', s: 'Chọn từ có trọng âm chính khác với ba từ còn lại', ...mix(odd.en, m.map(x => x.en)), e: [odd, ...m].map(x => `${x.en} /${x.ipa}/`).join(', '), auto: 0 }; } } return null; };
 const pron = (g, n) => pick(A.extra.pron.filter(p => +p[0] <= g && +p[0] >= Math.max(6, g - 2)), n).map(p => ({ k: 'mc', ul: 1, s: 'Chọn từ có phần gạch chân phát âm khác với các từ còn lại', ...mix(p[1], p[2].split(', ')), e: p[3] }));
 
+A.phonSet = (g, a, b) => { const seen = new Set(), p = words(g, a, b); return [...pron(g, 1), stress(p, seen), stress(words(g, 1, A.half(g) * 2), seen)].filter(Boolean); };
+
 /* ---------- Bài tập theo Unit ---------- */
 A.practice = (g, u) => {
   const U = A['g' + g].units[u - 1], ws = words(g, u, u), pool = g <= 5 ? words(g, Math.max(1, u - 1), Math.min(A.half(g) * 2, u + 1)) : words(g, Math.max(1, u - 1), Math.min(A.half(g) * 2, u + 1)), used = new Set(); let q;

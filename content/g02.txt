@@ -23,6 +23,7 @@ bike|n|xe đạp|🚲|She's riding a bike.|Bạn ấy đang đạp xe.
 kitten|n|mèo con|🐱|She's playing with a kitten.|Bạn ấy đang chơi với mèo con.
 fly|v|bay, thả (diều)|🕊️|I can fly a kite.|Mình biết thả diều.
 play|v+|chơi|🤾|I play in the backyard.|Mình chơi ở sân sau.
+yard|n+|sân nhà|🏡|They are in the yard.|Các bạn ở trong sân.
 % Hỏi có phải bạn ấy đang làm gì không
 = Is she / he + hành động thêm ING?
 = Yes, she is. / No, she isn't.
@@ -41,6 +42,8 @@ sand|n|cát|🏖️|Let's look at the sand.|Chúng mình cùng nhìn bãi cát n
 sea|n|biển|🌊|Let's look at the sea.|Chúng mình cùng ngắm biển nhé.
 shell|n+|vỏ sò|🐚|This is a shell.|Đây là một vỏ sò.
 swim|v+|bơi|🏊|I can swim.|Mình biết bơi.
+sunny|a+|có nắng|☀️|It's sunny today.|Hôm nay trời nắng.
+Sunday|n+|Chủ nhật|📅|Let's go to the sea on Sunday.|Chủ nhật mình đi biển nhé.
 % Rủ bạn cùng làm
 = Let's + hành động.
 - "Let's" = "Let us": chúng mình cùng … nhé.
@@ -59,6 +62,7 @@ river|n|dòng sông|🏞️|I can see a river.|Mình nhìn thấy một dòng s�
 road|n|con đường|🛣️|I can see a road.|Mình nhìn thấy một con đường.
 field|n+|cánh đồng|🌾|There's a green field.|Có một cánh đồng xanh.
 cow|n+|con bò|🐄|The cow is in the field.|Con bò ở trên cánh đồng.
+sky|n+|bầu trời|☁️|I can see the blue sky.|Mình thấy bầu trời xanh.
 % Hỏi bạn nhìn thấy gì
 = What can you see?
 = I can see a + đồ vật / con vật.
@@ -225,6 +229,7 @@ twelve|x|số 12|num:12|It's number twelve.|Đó là số 12.
 thirteen|x|số 13|num:13|It's number thirteen.|Đó là số 13.
 fourteen|x|số 14|num:14|It's number fourteen.|Đó là số 14.
 fifteen|x|số 15|num:15|It's number fifteen.|Đó là số 15.
+doll|n+|búp bê|🪆|I have eleven dolls.|Mình có mười một con búp bê.
 % Hỏi đây là số mấy
 = What number is it?
 = It's + số.
@@ -243,6 +248,9 @@ sister|n|chị gái, em gái|👧|My sister is eighteen.|Chị gái mình 18 tu�
 grandmother|n|bà|👵|This is my grandmother.|Đây là bà của mình.
 old|a|già, … tuổi|🎂|How old is your brother?|Anh trai bạn bao nhiêu tuổi?
 nineteen|x+|số 19|num:19|She's nineteen.|Chị ấy 19 tuổi.
+sixteen|n+|mười sáu|num:16|My brother is sixteen.|Anh mình mười sáu tuổi.
+seventeen|n+|mười bảy|num:17|My sister is seventeen.|Chị mình mười bảy tuổi.
+twenty|n+|hai mươi|num:20|He's twenty.|Anh ấy hai mươi tuổi.
 % Hỏi tuổi người thân
 = How old is your + người thân?
 = He's / She's + số tuổi.
@@ -279,6 +287,7 @@ teapot|n|ấm trà|🫖|She's near the teapot.|Bạn ấy ở gần ấm trà.
 blanket|n|cái chăn|🛏️|He's near the blanket.|Bạn ấy ở gần cái chăn.
 near|p|ở gần|📍|The dog is near the tent.|Con chó ở gần cái lều.
 campfire|n+|lửa trại|🔥|Look at the campfire!|Nhìn lửa trại kìa!
+fence|n+|hàng rào|🚧|Is he near the fence?|Cậu ấy ở gần hàng rào à?
 % Hỏi có phải bạn ấy ở gần … không
 = Is he / she near the + đồ vật?
 = Yes, he is. / No, he isn't.

@@ -1,0 +1,621 @@
+# Lớp 4
+@0
+D Gặp lại bạn cũ sau kỳ nghỉ hè.
+Lucy: Hello again, Minh! How are you?|Chào Minh, lại gặp nhau rồi! Bạn khoẻ không?
+Minh: I'm very well, thank you. And you?|Mình rất khoẻ, cảm ơn bạn. Còn bạn?
+Lucy: Fine, thanks. We're in Class 4A now!|Mình khoẻ, cảm ơn. Giờ chúng mình học lớp 4A rồi!
+Minh: Great! Let's go to the classroom.|Tuyệt! Mình vào lớp thôi.
+? What class are they in?|Class 4A|Class 3A|Class 4B|We're in Class 4A now!
+D Hoạt động trong lớp học.
+Ms Hoa: What are you doing, Mai?|Em đang làm gì thế, Mai?
+Mai: I'm writing my name.|Em đang viết tên ạ.
+Ms Hoa: And what's Ben doing?|Còn Ben đang làm gì?
+Mai: He's colouring a picture.|Bạn ấy đang tô màu tranh ạ.
+? What is Ben doing?|Colouring a picture|Writing his name|Reading a book|He's colouring a picture.
+D Hoạt động ngoài trời.
+Nam: What are they doing over there?|Các bạn đằng kia đang làm gì vậy?
+Linh: They're skipping.|Các bạn đang nhảy dây.
+Nam: Let's play football, Linh.|Mình chơi bóng đá đi, Linh.
+Linh: OK. Pass me the ball!|Được. Chuyền bóng cho mình nào!
+? Hai bạn sẽ chơi gì?|Bóng đá|Nhảy dây|Cầu lông|Let's play football.
+J Vòng tròn chào nhau|Cả nhóm đứng thành vòng tròn.|Chào bạn bên cạnh: Hello again! How are you?|Nói một việc em thích làm: I like …
+@1
+D Các bạn trong lớp học quốc tế.
+Ms Hoa: Where are you from, Emma?|Em đến từ đâu, Emma?
+Emma: I'm from Australia.|Em đến từ Úc ạ.
+Ms Hoa: And you, Tom?|Còn em, Tom?
+Tom: I'm from Britain.|Em đến từ Anh ạ.
+? Where is Emma from?|Australia|Britain|America|I'm from Australia.
+D Hỏi về bạn mới.
+Nam: Who's that girl?|Bạn gái kia là ai vậy?
+Linh: She's Yuki. She's very friendly.|Bạn ấy là Yuki. Bạn ấy rất thân thiện.
+Nam: Where's she from?|Bạn ấy đến từ đâu?
+Linh: She's from Japan.|Bạn ấy đến từ Nhật Bản.
+? Yuki is from …|Japan|Thailand|Singapore|She's from Japan.
+R My new friends|Những người bạn mới
+My name is Minh. I'm from Viet Nam. I have two new friends in my class. This is Jack. He's from America. He likes basketball.|Mình là Minh. Mình đến từ Việt Nam. Mình có hai bạn mới trong lớp. Đây là Jack. Bạn ấy đến từ Mỹ. Bạn ấy thích bóng rổ.
+That is Ploy. She's from Thailand. She can dance very well. They are friendly. We play together at break time.|Kia là Ploy. Bạn ấy đến từ Thái Lan. Bạn ấy múa rất đẹp. Các bạn rất thân thiện. Giờ ra chơi chúng mình chơi cùng nhau.
+? Where is Jack from?|America|Thailand|Viet Nam|He's from America.
+? Ploy can … very well.|dance|play basketball|sing|She can dance very well.
+L Giới thiệu ở trại hè.
+Mary: Hi. I'm Mary. Where are you from?
+Lan: I'm Lan. I'm from Viet Nam. And you?
+Mary: I'm from Singapore. This is Tony. He's from Malaysia.
+Lan: Nice to meet you, Mary and Tony.
+? Where is Mary from?|Singapore|Malaysia|Viet Nam|I'm from Singapore.
+? Where is Tony from?|Malaysia|Singapore|Japan|He's from Malaysia.
+W Viết về một người bạn nước ngoài.
+This is my friend Emma. She is from Australia. She likes singing and swimming. She is very friendly.
+/ Where is he from?|Bạn ấy đến từ đâu?
+/ She is from Japan.|Bạn ấy đến từ Nhật Bản.
+J Hộ chiếu tình bạn|Gấp tờ giấy thành quyển hộ chiếu nhỏ.|Vẽ cờ và viết tên, nước của một người bạn.|Giới thiệu: This is … He's / She's from …
+@2
+D Đến giờ rồi!
+Mum: Ben, what time is it?|Ben ơi, mấy giờ rồi con?
+Ben: It's seven o'clock.|Bảy giờ rồi ạ.
+Mum: Oh! It's time for breakfast.|Ồ! Đến giờ ăn sáng rồi.
+Ben: And it's Monday. I have school!|Hôm nay thứ Hai. Con phải đi học!
+? What time is it?|7:00|7:30|6:00|Seven o'clock là 7 giờ đúng.
+D Hỏi về thói quen buổi sáng.
+Lucy: What time do you get up?|Bạn dậy lúc mấy giờ?
+Minh: I get up at six fifteen.|Mình dậy lúc sáu giờ mười lăm.
+Lucy: What time do you go to school?|Bạn đi học lúc mấy giờ?
+Minh: At seven o'clock.|Lúc bảy giờ.
+? What time does Minh get up?|6:15|6:30|7:00|Six fifteen là 6 giờ 15.
+R My school day|Một ngày đi học
+I'm Mai. I get up at six o'clock. I have breakfast at six thirty. I go to school at seven o'clock with my brother.|Mình là Mai. Mình dậy lúc sáu giờ. Mình ăn sáng lúc sáu giờ rưỡi. Mình đi học lúc bảy giờ cùng anh trai.
+I have lunch at eleven thirty at school. I go home at four forty-five. In the evening, I read a book. I go to bed at nine thirty.|Mình ăn trưa lúc mười một giờ rưỡi ở trường. Mình về nhà lúc bốn giờ bốn mươi lăm. Buổi tối mình đọc sách. Mình đi ngủ lúc chín giờ rưỡi.
+? What time does Mai have breakfast?|6:30|6:00|7:00|I have breakfast at six thirty.
+? Where does she have lunch?|At school|At home|At the café|Lunch at school.
+L Phỏng vấn một bạn chơi thể thao.
+Teacher: What time do you get up, Nam?
+Nam: I get up at five thirty.
+Teacher: That's early! What time do you go to bed?
+Nam: I go to bed at nine o'clock.
+? Nam dậy lúc mấy giờ?|5:30|5:15|6:30|I get up at five thirty.
+? Nam đi ngủ lúc mấy giờ?|9:00|9:30|10:00|At nine o'clock.
+W Viết về một ngày của em.
+I get up at six fifteen. I have breakfast at six thirty. I go to school at seven o'clock. I go to bed at nine fifteen.
+/ What time do you go to bed?|Bạn đi ngủ lúc mấy giờ?
+/ I have breakfast at six thirty.|Mình ăn sáng lúc sáu giờ rưỡi.
+J Đồng hồ một ngày|Làm đồng hồ giấy có hai kim quay được.|Bạn nói một hoạt động, em quay kim đến giờ đó.|Nói: I … at … o'clock.
+@3
+D Hôm nay là thứ mấy?
+Linh: What day is it today?|Hôm nay là thứ mấy vậy?
+Bill: It's Wednesday.|Thứ Tư.
+Linh: Oh! We have music today.|Ồ! Hôm nay mình có môn Âm nhạc.
+Bill: Great! I like Wednesdays.|Tuyệt! Mình thích thứ Tư.
+? What day is it?|Wednesday|Tuesday|Friday|It's Wednesday.
+D Kế hoạch cuối tuần.
+Mary: What do you do on Saturdays?|Thứ Bảy bạn thường làm gì?
+Nam: I listen to music. And you?|Mình nghe nhạc. Còn bạn?
+Mary: I help my mother. We make cakes.|Mình giúp mẹ. Hai mẹ con làm bánh.
+Nam: Yummy! I like Saturdays at your house!|Ngon quá! Mình thích thứ Bảy ở nhà bạn!
+? What does Mary do on Saturdays?|She makes cakes.|She listens to music.|She plays football.|We make cakes.
+R My week|Một tuần của mình
+I go to school from Monday to Friday. On Tuesdays, I play football after school. On Thursdays, I study English with my friends.|Mình đi học từ thứ Hai đến thứ Sáu. Thứ Ba tan học mình chơi bóng đá. Thứ Năm mình học tiếng Anh với bạn.
+I stay at home at the weekend. On Saturdays, I do housework with my father. On Sundays, we visit my grandparents. Sunday is my favourite day.|Cuối tuần mình ở nhà. Thứ Bảy mình làm việc nhà với bố. Chủ nhật cả nhà thăm ông bà. Chủ nhật là ngày mình thích nhất.
+? When does he play football?|On Tuesdays|On Thursdays|On Sundays|On Tuesdays, I play football.
+? What do they do on Sundays?|Visit the grandparents|Do housework|Study English|On Sundays, we visit my grandparents.
+L Rủ bạn đi chơi.
+Ben: What do you do on Fridays, Lucy?
+Lucy: I study at school. I have English on Fridays.
+Ben: What do you do on Sundays?
+Lucy: I go swimming with my family.
+? Lucy học tiếng Anh vào thứ mấy?|Thứ Sáu|Thứ Bảy|Chủ nhật|I have English on Fridays.
+? What does Lucy do on Sundays?|Goes swimming|Studies English|Plays chess|I go swimming with my family.
+W Viết về một tuần của em.
+I go to school from Monday to Friday. On Saturdays, I listen to music. On Sundays, I help my parents.
+/ What do you do on Mondays?|Thứ Hai bạn làm gì?
+/ I stay at home at the weekend.|Cuối tuần mình ở nhà.
+J Lịch tuần của em|Kẻ bảng bảy ngày trong tuần.|Vẽ một hoạt động cho mỗi ngày.|Kể: On Mondays, I …
+@4
+D Hỏi ngày sinh nhật.
+Minh: When's your birthday, Emma?|Sinh nhật bạn khi nào, Emma?
+Emma: It's in March. And yours?|Vào tháng Ba. Còn bạn?
+Minh: It's in March, too!|Cũng vào tháng Ba luôn!
+Emma: Let's have one big party!|Mình làm chung một bữa tiệc to đi!
+? When is Emma's birthday?|In March|In May|In January|It's in March.
+D Tại bữa tiệc.
+Mum: What do you want to eat, Tom?|Cháu muốn ăn gì, Tom?
+Tom: I want some grapes, please.|Cháu muốn ăn nho ạ.
+Mum: What do you want to drink?|Cháu muốn uống gì?
+Tom: Lemonade, please. Thank you!|Nước chanh ạ. Cháu cảm ơn cô!
+? What does Tom want to eat?|Grapes|Chips|Jam|I want some grapes.
+R Linda's birthday party|Tiệc sinh nhật của Linda
+Today is Linda's birthday party. Her birthday is in May. She is ten years old. Many friends are at her house.|Hôm nay là tiệc sinh nhật của Linda. Sinh nhật bạn ấy vào tháng Năm. Bạn ấy mười tuổi. Nhiều bạn đến nhà.
+There is a big cake on the table. There are chips, grapes and juice, too. Linda wants some cake. Her brother wants some chips. Everyone sings "Happy birthday!"|Trên bàn có một cái bánh to. Có cả khoai tây chiên, nho và nước ép. Linda muốn ăn bánh. Em trai bạn ấy muốn ăn khoai. Mọi người hát "Happy birthday!"
+? When is Linda's birthday?|In May|In March|In April|Her birthday is in May.
+? What does her brother want?|Chips|Cake|Grapes|Her brother wants some chips.
+L Chuẩn bị đồ ăn cho tiệc.
+Nam: My birthday is in February. Let's have a party!
+Mai: Great! What do you want to eat?
+Nam: I want some bread and jam.
+Mai: And I want some water and lemonade to drink.
+? Sinh nhật Nam vào tháng mấy?|Tháng Hai|Tháng Một|Tháng Ba|My birthday is in February.
+? What does Nam want to eat?|Bread and jam|Chips and cake|Grapes|I want some bread and jam.
+W Viết lời mời dự tiệc sinh nhật.
+Dear Ben, My birthday is in April. Come to my party at my house. We have cake, chips and juice. See you there! Lan
+/ When is your birthday?|Sinh nhật bạn khi nào?
+/ I want some chips and juice.|Mình muốn khoai tây chiên và nước ép.
+J Thiệp mời sinh nhật|Gấp đôi tờ giấy màu, vẽ bánh kem ngoài bìa.|Viết tháng sinh nhật và món ăn có trong tiệc.|Đọc thiệp mời trước lớp.
+@5
+D Bạn biết làm gì?
+Linh: Can you ride a horse, Jack?|Bạn biết cưỡi ngựa không, Jack?
+Jack: Yes, I can. Can you?|Có. Còn bạn?
+Linh: No, I can't. But I can ride a bike.|Mình không biết. Nhưng mình biết đi xe đạp.
+Jack: Great! Let's ride bikes.|Tuyệt! Mình đạp xe đi.
+? What can Linh do?|Ride a bike|Ride a horse|Swim|I can ride a bike.
+D Nói về em gái của Bill.
+Mai: Can your sister play the guitar?|Em gái bạn biết chơi đàn ghi-ta không?
+Bill: No, she can't, but she can play the piano.|Không, nhưng em ấy biết chơi đàn pi-a-nô.
+Mai: Can she sing?|Em ấy hát được không?
+Bill: Yes, she can. She sings all day!|Được. Em ấy hát suốt cả ngày!
+? Bill's sister can play the …|piano|guitar|drum|She can play the piano.
+R A talent show|Buổi biểu diễn tài năng
+There is a talent show at our school today. Nam can roller skate. He is very fast. Lucy can dance and Mary can play the piano for her.|Hôm nay trường mình có buổi biểu diễn tài năng. Nam biết trượt pa-tanh. Bạn ấy trượt rất nhanh. Lucy biết múa, còn Mary chơi pi-a-nô cho bạn múa.
+Ben can't sing or dance, but he can draw. In five minutes, he draws our teacher. We all say "Wow!"|Ben không biết hát hay múa, nhưng bạn ấy biết vẽ. Trong năm phút, bạn vẽ được cô giáo. Cả lớp đều kêu "Ồ!"
+? What can Nam do?|Roller skate|Draw|Play the piano|Nam can roller skate.
+? Who can draw?|Ben|Lucy|Mary|Ben can draw.
+L Tìm người chơi cho đội.
+Coach: Can you play badminton, Minh?
+Minh: Yes, I can.
+Coach: Can your brother play badminton, too?
+Minh: No, he can't, but he can swim.
+? Minh biết chơi môn gì?|Cầu lông|Bóng đá|Cờ vua|Yes, I can.
+? What can his brother do?|Swim|Play badminton|Cook|He can swim.
+W Viết về điều em và bạn em biết làm.
+I can swim and ride a bike. I can't cook. My friend Mai can play the piano, but she can't swim.
+/ Can you play badminton?|Bạn biết chơi cầu lông không?
+/ He can cook but he can't dance.|Bạn ấy biết nấu ăn nhưng không biết nhảy.
+J Tìm người biết …|Viết sáu câu hỏi Can you …?|Đi quanh lớp hỏi, ai trả lời Yes thì ghi tên.|Báo cáo: Lan can … Tom can't …
+@6
+D Trường của bạn ở đâu?
+Emma: Where's your school, Nam?|Trường bạn ở đâu, Nam?
+Nam: It's in the village.|Ở trong làng.
+Emma: Is it big?|Trường có to không?
+Nam: No, but it has a beautiful garden.|Không, nhưng có một khu vườn đẹp.
+? Where is Nam's school?|In the village|In the city|In the mountains|It's in the village.
+D Đếm cùng nhau.
+Tom: How many buildings are there at your school?|Trường bạn có mấy toà nhà?
+Lan: There are three buildings.|Có ba toà.
+Tom: How many computer rooms are there?|Có mấy phòng tin học?
+Lan: There's one. It's on the left.|Có một phòng. Ở bên trái.
+? How many buildings are there?|Three|One|Two|There are three buildings.
+R Two schools|Hai ngôi trường
+Mai's school is in the city. It is very big. There are four buildings, two computer rooms and one playground.|Trường của Mai ở thành phố. Trường rất to. Có bốn toà nhà, hai phòng tin học và một sân chơi.
+Dinh's school is in the mountains. It is small. There is one building and one garden. The students grow flowers and vegetables there. Mai and Dinh write letters to each other.|Trường của Dinh ở vùng núi. Trường nhỏ thôi. Có một toà nhà và một khu vườn. Học sinh trồng hoa và rau ở đó. Mai và Dinh viết thư cho nhau.
+? Where is Dinh's school?|In the mountains|In the city|In the town|Dinh's school is in the mountains.
+? How many computer rooms are there at Mai's school?|Two|Four|One|Two computer rooms.
+L Giới thiệu trường với khách.
+Woman: Where's your school, Minh?
+Minh: It's in the town.
+Woman: How many gardens are there?
+Minh: There are two gardens and one big playground.
+? Trường của Minh ở đâu?|Trong thị trấn|Trong làng|Trong thành phố|It's in the town.
+? How many gardens are there?|Two|One|Three|There are two gardens.
+W Viết về trường em.
+My school is in the city. There are two buildings and one playground. There is a computer room. I like my school.
+/ Where is your school?|Trường bạn ở đâu?
+/ There are three gardens at my school.|Trường mình có ba khu vườn.
+J Sơ đồ trường em|Vẽ sơ đồ trường nhìn từ trên xuống.|Ghi số toà nhà, phòng, sân chơi.|Kể: There is … There are …
+@7
+D Xem thời khoá biểu hôm nay.
+Ben: What subjects do you have today?|Hôm nay bạn học những môn gì?
+Linh: I have maths, science and art.|Mình có Toán, Khoa học và Mĩ thuật.
+Ben: Do you have English?|Bạn có môn Tiếng Anh không?
+Linh: Not today. I have it tomorrow.|Hôm nay không. Mai mình mới có.
+? Hôm nay Linh không có môn nào?|English|Maths|Art|Not today.
+D Hỏi ngày học Âm nhạc.
+Lucy: When do you have music?|Bạn học Âm nhạc khi nào?
+Bill: I have it on Tuesdays and Fridays.|Mình học vào thứ Ba và thứ Sáu.
+Lucy: When do you have Vietnamese?|Bạn học Tiếng Việt khi nào?
+Bill: Every school day!|Ngày nào đi học cũng có!
+? When does Bill have music?|On Tuesdays and Fridays|On Mondays|Every day|On Tuesdays and Fridays.
+R My timetable|Thời khoá biểu của mình
+I go to school from Monday to Friday. I have maths and Vietnamese every day. I have English on Mondays and Thursdays. My English teacher is Ms Lan.|Mình đi học từ thứ Hai đến thứ Sáu. Ngày nào mình cũng có Toán và Tiếng Việt. Mình học tiếng Anh vào thứ Hai và thứ Năm. Cô giáo tiếng Anh của mình là cô Lan.
+On Wednesdays, I have history and geography. We look at maps and old photos. On Fridays, I have art. I draw and paint. Friday is great!|Thứ Tư mình học Lịch sử và Địa lí. Chúng mình xem bản đồ và ảnh cũ. Thứ Sáu mình học Mĩ thuật. Mình vẽ và tô màu. Thứ Sáu thật tuyệt!
+? When does he have English?|Mondays and Thursdays|Wednesdays|Fridays|English on Mondays and Thursdays.
+? What do they do in history and geography?|Look at maps|Draw and paint|Sing songs|We look at maps and old photos.
+L Chuẩn bị cặp sách.
+Mum: What subjects do you have today, Nam?
+Nam: I have maths, music and science.
+Mum: When do you have art?
+Nam: I have it on Thursdays.
+? Hôm nay Nam có môn nào?|Âm nhạc|Mĩ thuật|Tiếng Anh|Maths, music and science.
+? When does Nam have art?|On Thursdays|On Tuesdays|Today|I have it on Thursdays.
+W Viết về thời khoá biểu của em.
+Today is Monday. I have maths, English and science. I have music on Wednesdays. I have art on Fridays.
+/ When do you have science?|Bạn học Khoa học khi nào?
+/ I have maths and art today.|Hôm nay mình có Toán và Mĩ thuật.
+J Thời khoá biểu trong mơ|Kẻ thời khoá biểu năm ngày.|Điền các môn em muốn học bằng tiếng Anh.|Hỏi bạn: When do you have …?
+@8
+D Môn học yêu thích.
+Tom: What's your favourite subject?|Bạn thích môn nào nhất?
+Mai: It's IT. And yours?|Mình thích Tin học. Còn bạn?
+Tom: My favourite subject is PE.|Mình thích Thể dục nhất.
+Mai: You're always running!|Bạn lúc nào cũng chạy mà!
+? What's Mai's favourite subject?|IT|PE|Art|It's IT.
+D Vì sao bạn thích?
+Emma: Why do you like art, Ben?|Vì sao bạn thích Mĩ thuật, Ben?
+Ben: Because I want to be a painter.|Vì mình muốn làm hoạ sĩ.
+Emma: Why do you like maths, Lan?|Vì sao bạn thích Toán, Lan?
+Lan: Because I like numbers.|Vì mình thích các con số.
+? Why does Ben like art?|He wants to be a painter.|He likes numbers.|He likes running.|Because I want to be a painter.
+R My favourite subject|Môn học mình thích nhất
+Hi, I'm Phuong. I like many subjects, but my favourite subject is music. I have it on Tuesdays. Why do I like music? Because I want to be a singer!|Chào bạn, mình là Phương. Mình thích nhiều môn, nhưng thích nhất là Âm nhạc. Mình học vào thứ Ba. Vì sao mình thích Âm nhạc? Vì mình muốn làm ca sĩ!
+My brother likes maths because he wants to be a maths teacher. He helps me with maths, and I sing for him.|Anh mình thích Toán vì anh muốn làm giáo viên Toán. Anh giúp mình học Toán, còn mình hát cho anh nghe.
+? Why does Phuong like music?|She wants to be a singer.|She wants to be a teacher.|She likes maths.|Because I want to be a singer!
+? What does her brother want to be?|A maths teacher|A painter|A singer|He wants to be a maths teacher.
+L Cô giáo hỏi cả lớp.
+Ms Hoa: What's your favourite subject, Jack?
+Jack: It's English.
+Ms Hoa: Why do you like English?
+Jack: Because I want to talk to friends from many countries.
+? Jack thích môn nào?|Tiếng Anh|Tin học|Thể dục|It's English.
+? Jack muốn làm gì?|Nói chuyện với bạn nhiều nước|Làm ca sĩ|Vẽ tranh|I want to talk to friends from many countries.
+W Viết về môn học yêu thích.
+My favourite subject is science. I have it on Mondays. I like science because I like animals and plants.
+/ Why do you like music?|Vì sao bạn thích Âm nhạc?
+/ My favourite subject is English.|Môn mình thích nhất là Tiếng Anh.
+J Bình chọn môn học|Hỏi mười bạn: What's your favourite subject? Why?|Vẽ biểu đồ cột.|Báo cáo môn được chọn nhiều và lý do.
+@9
+D Hỏi về Ngày hội thể thao.
+Bill: Is your sports day in September?|Ngày hội thể thao trường bạn vào tháng Chín à?
+Mai: No, it isn't.|Không phải.
+Bill: Is it in October?|Vào tháng Mười à?
+Mai: Yes, it is. I can't wait!|Đúng rồi. Mình mong quá!
+? When is Mai's sports day?|In October|In September|In November|Is it in October? – Yes, it is.
+D So lịch của hai trường.
+Nam: When's your sports day, Emma?|Ngày hội thể thao trường bạn khi nào, Emma?
+Emma: It's in June.|Vào tháng Sáu.
+Nam: Our sports day is in December.|Trường mình thì vào tháng Mười hai.
+Emma: December is very cold in Britain!|Ở Anh tháng Mười hai lạnh lắm!
+? When is Nam's sports day?|In December|In June|In July|Our sports day is in December.
+R Our sports day|Ngày hội thể thao của trường
+Our school sports day is in November. All the classes are in the playground. The students of Class 4B are playing basketball. Class 4A is playing table tennis.|Ngày hội thể thao trường mình vào tháng Mười một. Tất cả các lớp ở sân trường. Các bạn lớp 4B đang chơi bóng rổ. Lớp 4A đang chơi bóng bàn.
+Minh runs very fast. He is the first! Ms Hoa claps her hands. After that, we all eat ice cream. What a fun day!|Minh chạy rất nhanh. Bạn ấy về nhất! Cô Hoa vỗ tay. Sau đó cả lớp ăn kem. Một ngày thật vui!
+? When is the sports day?|In November|In December|In August|Sports day is in November.
+? Who is the first?|Minh|Ms Hoa|Class 4B|Minh runs very fast. He is the first!
+L Thông báo của thầy thể dục.
+Mr Long: Good morning! Our sports day is in August this year.
+Linh: Is it in the park, Mr Long?
+Mr Long: No, it isn't. It's at school.
+Linh: Great! I want to play badminton.
+? Ngày hội thể thao vào tháng mấy?|Tháng Tám|Tháng Bảy|Tháng Chín|In August.
+? Where is the sports day?|At school|In the park|At the beach|It's at school.
+W Viết về Ngày hội thể thao trường em.
+Our sports day is in October. It is at school. I play football with my class. I like sports day.
+/ When is your sports day?|Ngày hội thể thao của bạn khi nào?
+/ Is it in July?|Có phải vào tháng Bảy không?
+J Áp phích Ngày hội|Chọn tháng và các môn thi đấu.|Vẽ áp phích có tên sự kiện.|Hỏi đáp: When is …? Is it in …?
+@10
+D Hôm qua bạn ở đâu?
+Lucy: Were you at the zoo yesterday?|Hôm qua bạn ở sở thú à?
+Minh: Yes, I was. How do you know?|Ừ. Sao bạn biết?
+Lucy: I was there, too!|Mình cũng ở đó mà!
+Minh: Ha ha! Next time, say hello!|Ha ha! Lần sau nhớ chào mình nhé!
+? Hôm qua Minh ở đâu?|Sở thú|Bãi biển|Trường học|Were you at the zoo? – Yes, I was.
+D Chuyện kỳ nghỉ hè.
+Tom: Where were you last summer?|Hè vừa rồi bạn ở đâu?
+Linh: I was at a campsite. And you?|Mình ở khu cắm trại. Còn bạn?
+Tom: I was in London with my grandparents.|Mình ở Luân Đôn với ông bà.
+Linh: Was it fun?|Vui không?
+? Where was Tom last summer?|In London|At a campsite|In Tokyo|I was in London.
+R My summer holiday|Kỳ nghỉ hè của mình
+Last summer, I was in Sydney with my family. Sydney is a big city in Australia. We were on the beach every morning. The water was blue and cold.|Hè vừa rồi mình ở Xít-ni cùng gia đình. Xít-ni là thành phố lớn ở nước Úc. Sáng nào cả nhà cũng ra bãi biển. Nước xanh và lạnh.
+In the afternoon, we were at the zoo. There were kangaroos there! Where were my grandparents? They were at home with my cat.|Buổi chiều cả nhà ở sở thú. Ở đó có chuột túi! Ông bà mình ở đâu? Ông bà ở nhà với con mèo của mình.
+? Where was the family last summer?|In Sydney|In London|In Bangkok|I was in Sydney.
+? Where were the grandparents?|At home|At the zoo|On the beach|They were at home.
+L Gọi điện cho bạn.
+Nam: Where were you last weekend, Mary?
+Mary: I was in the countryside.
+Nam: Were you with your sister?
+Mary: No, I wasn't. I was with my grandma.
+? Mary ở đâu cuối tuần trước?|Ở nông thôn|Ở bãi biển|Ở Tô-ky-ô|I was in the countryside.
+? Who was with Mary?|Her grandma|Her sister|Nam|I was with my grandma.
+W Viết về kỳ nghỉ hè của em.
+Last summer, I was in the countryside with my grandparents. I was happy. The food was good. The dogs were friendly.
+/ Where were you yesterday?|Hôm qua bạn ở đâu?
+/ I was at the beach last summer.|Hè vừa rồi mình ở bãi biển.
+J Bưu thiếp mùa hè|Vẽ nơi em đã đến ở mặt trước.|Viết ba câu có was / were ở mặt sau.|Đọc bưu thiếp cho bạn nghe.
+@11
+D Hỏi địa chỉ nhà.
+Ben: Where do you live, Mai?|Bạn sống ở đâu, Mai?
+Mai: I live at 15 Green Street.|Mình sống ở số 15 phố Green.
+Ben: Oh, I live at 20 Green Street!|Ồ, mình ở số 20 phố Green!
+Mai: Great! Let's go home together.|Tuyệt! Mình cùng về nhà nhé.
+? Where does Mai live?|15 Green Street|20 Green Street|50 Green Street|I live at 15 Green Street.
+D Khu phố của bạn thế nào?
+Emma: What's your street like?|Phố của bạn thế nào?
+Nam: It's a busy street. It's noisy, too.|Phố đông đúc. Cũng ồn nữa.
+Emma: What's your village like, Linh?|Làng của bạn thế nào, Linh?
+Linh: It's a quiet village.|Làng mình yên tĩnh.
+? Linh's village is …|quiet|noisy|busy|It's a quiet village.
+R Where I live|Nơi mình sống
+My name is Minh. I live with my parents and my sister in a small town. My address is 8 River Road. It is a quiet road near the river.|Mình là Minh. Mình sống với bố mẹ và chị ở một thị trấn nhỏ. Địa chỉ nhà mình là số 8 đường River. Con đường yên tĩnh, gần sông.
+My cousin lives in a big city. His street is busy and noisy. There are many cars and buses. He likes the city, but I like my quiet road.|Anh họ mình sống ở thành phố lớn. Phố của anh đông và ồn. Có nhiều ô tô và xe buýt. Anh thích thành phố, còn mình thích con đường yên tĩnh.
+? What is Minh's address?|8 River Road|18 River Road|8 Green Street|My address is 8 River Road.
+? What is his cousin's street like?|Busy and noisy|Quiet|Small|His street is busy and noisy.
+L Người đưa thư hỏi đường.
+Man: Hello. Where do you live, little girl?
+Lan: I live at 12 Flower Street.
+Man: What's the street like?
+Lan: It's a big street. It isn't noisy.
+? Lan sống ở số mấy?|12|20|2|12 Flower Street.
+? What is Flower Street like?|It's big.|It's noisy.|It's small.|It's a big street.
+W Viết về nơi em sống.
+I live with my family at 25 Tran Phu Street. It is a big street. It is busy, but I like it.
+/ What is your village like?|Làng của bạn thế nào?
+/ I live in a quiet street.|Mình sống ở một con phố yên tĩnh.
+J Bản đồ khu phố|Vẽ con phố có nhà em và ba nơi khác.|Viết địa chỉ (có thể đặt địa chỉ tưởng tượng).|Tả: It's a … street.
+@12
+D Nói về công việc của mẹ.
+Lucy: What does your mother do?|Mẹ bạn làm nghề gì?
+Bill: She's an office worker.|Mẹ mình là nhân viên văn phòng.
+Lucy: What does your uncle do?|Chú bạn làm nghề gì?
+Bill: He's an actor. He's on TV!|Chú mình là diễn viên. Chú có trên ti vi đấy!
+? Bill's uncle is …|an actor|an office worker|a farmer|He's an actor.
+D Nơi làm việc.
+Linh: Where does your father work?|Bố bạn làm việc ở đâu?
+Nam: He works at a police station. He's a policeman.|Bố mình làm ở đồn công an. Bố là chú công an.
+Linh: Where does your aunt work?|Cô bạn làm việc ở đâu?
+Nam: She works at a nursing home.|Cô mình làm ở viện dưỡng lão.
+? Where does Nam's father work?|At a police station|At a hospital|At a factory|He works at a police station.
+R People in my family|Những người trong gia đình
+There are many jobs in my family. My father is a farmer. He works on a farm and has many cows. My mother is a nurse. She works at a hospital in the town.|Gia đình mình có nhiều nghề. Bố mình là nông dân. Bố làm ở nông trại và có nhiều bò. Mẹ mình là y tá. Mẹ làm ở bệnh viện trong thị trấn.
+My uncle works in a factory. He makes toys! My brother and I like his job very much. What do I do? I'm a pupil!|Chú mình làm ở nhà máy. Chú làm đồ chơi! Mình và em trai rất thích nghề của chú. Còn mình làm gì? Mình là học sinh!
+? Where does the mother work?|At a hospital|On a farm|In a factory|She works at a hospital.
+? What does the uncle make?|Toys|Cakes|Cars|He makes toys!
+L Đố nghề nghiệp.
+Teacher: What does your aunt do, Emma?
+Emma: She's a nurse.
+Teacher: Where does she work?
+Emma: She works at a nursing home. She helps old people.
+? Cô của Emma làm nghề gì?|Y tá|Giáo viên|Diễn viên|She's a nurse.
+? Who does she help?|Old people|Pupils|Farmers|She helps old people.
+W Viết về nghề của một người trong nhà.
+My aunt is an office worker. She works in a big building in the city. She goes to work at eight o'clock.
+/ Where does he work?|Chú ấy làm việc ở đâu?
+/ She works in a factory.|Cô ấy làm ở nhà máy.
+J Góc nghề nghiệp|Chọn một người thân và hỏi về công việc.|Vẽ người đó ở nơi làm việc.|Giới thiệu: He's / She's a … He / She works …
+@13
+D Tìm bạn trong ảnh.
+Mary: What does your brother look like?|Anh bạn trông thế nào?
+Minh: He's tall and slim.|Anh mình cao và mảnh khảnh.
+Mary: Is he here?|Anh ấy có trong ảnh không?
+Minh: Yes. He's next to the short boy.|Có. Anh ấy đứng cạnh bạn thấp.
+? Minh's brother is …|tall and slim|short|big|He's tall and slim.
+D Tả ông và bà.
+Ben: What does your grandma look like?|Bà bạn trông thế nào?
+Lan: She has short hair and a round face.|Bà có tóc ngắn và khuôn mặt tròn.
+Ben: What does your grandpa look like?|Ông bạn trông thế nào?
+Lan: He has big ears. He says he can hear everything!|Ông có đôi tai to. Ông bảo nghe được hết mọi thứ!
+? Grandpa has …|big ears|a round face|short hair|He has big ears.
+R My family's faces|Khuôn mặt trong gia đình
+Look at my family photo. My father is tall and strong. He has short hair and a long face. My mother is slim. She has long hair and big eyes.|Hãy nhìn ảnh gia đình mình. Bố mình cao và khoẻ. Bố có tóc ngắn và khuôn mặt dài. Mẹ mình mảnh khảnh. Mẹ có tóc dài và mắt to.
+My baby brother is short, of course! He has a round face and no hair. Everyone smiles when he smiles.|Em trai mình thì thấp, tất nhiên rồi! Em có khuôn mặt tròn và chưa có tóc. Em cười là cả nhà cười theo.
+? What does the mother look like?|She's slim.|She's short.|She's big.|My mother is slim.
+? Who has no hair?|The baby brother|The father|The mother|A round face and no hair.
+L Tìm em bé lạc ở trung tâm mua sắm.
+Officer: What does your sister look like?
+Tom: She's short. She has long hair.
+Officer: Does she have a round face?
+Tom: Yes, she does. Oh, there she is! She's eating ice cream.
+? Em gái Tom có tóc thế nào?|Dài|Ngắn|Đen|She has long hair.
+? What is she doing?|Eating ice cream|Running|Crying|She's eating ice cream.
+W Tả một người bạn.
+My friend Nam is tall. He has short black hair. He has a round face and big eyes. He is friendly.
+/ What does she look like?|Bạn ấy trông thế nào?
+/ He has a long face.|Chú ấy có khuôn mặt dài.
+J Ai đây?|Vẽ một bạn trong lớp nhưng không ghi tên.|Tả: He / She is … He / She has …|Cả lớp đoán xem là ai.
+@14
+D Phân chia việc nhà.
+Mum: When do you clean the floor, Nam?|Con lau nhà lúc nào, Nam?
+Nam: I clean the floor in the afternoon.|Con lau nhà vào buổi chiều.
+Mum: When do you wash the dishes?|Con rửa bát lúc nào?
+Nam: In the evening. OK, now!|Buổi tối ạ. Thôi, con rửa luôn!
+? When does Nam clean the floor?|In the afternoon|In the morning|In the evening|In the afternoon.
+D Buổi sáng của bà.
+Emma: What does your grandma do in the morning?|Buổi sáng bà bạn làm gì?
+Mai: She waters the flowers.|Bà tưới hoa.
+Emma: What does she do at noon?|Buổi trưa bà làm gì?
+Mai: She helps with the cooking.|Bà phụ nấu ăn.
+? Grandma waters the flowers …|in the morning|at noon|in the evening|Buổi sáng bà tưới hoa.
+R Busy Saturday|Thứ Bảy bận rộn
+On Saturdays, my family does the housework together. In the morning, my father cleans the floor and my mother washes the clothes. I help with the cooking at noon.|Thứ Bảy, cả nhà mình cùng làm việc nhà. Buổi sáng, bố lau nhà và mẹ giặt quần áo. Buổi trưa mình phụ nấu ăn.
+In the afternoon, my sister washes the dishes. She sings when she works! In the evening, we watch TV together. The house is clean and we are happy.|Buổi chiều chị mình rửa bát. Chị vừa làm vừa hát! Buổi tối cả nhà cùng xem ti vi. Nhà sạch sẽ và ai cũng vui.
+? What does the father do?|Cleans the floor|Washes the clothes|Washes the dishes|My father cleans the floor.
+? When do they watch TV?|In the evening|At noon|In the morning|In the evening, we watch TV.
+L Phỏng vấn một bạn chăm chỉ.
+Reporter: When do you watch TV, Linh?
+Linh: I watch TV in the evening.
+Reporter: What do you do in the afternoon?
+Linh: I wash the clothes with my mother.
+? Linh xem ti vi khi nào?|Buổi tối|Buổi chiều|Buổi sáng|In the evening.
+? What does Linh do in the afternoon?|Washes the clothes|Cleans the floor|Cooks|I wash the clothes.
+W Viết về việc nhà của em.
+In the morning, I clean the floor. At noon, I wash the dishes. In the evening, I help with the cooking.
+/ When do you wash the clothes?|Bạn giặt quần áo khi nào?
+/ She cleans the floor in the morning.|Cô ấy lau nhà vào buổi sáng.
+J Bảng việc nhà|Kẻ bảng: morning, noon, afternoon, evening.|Ghi việc của mỗi người trong nhà.|Kể: My father … in the …
+@15
+D Hỏi về bố của bạn.
+Tom: Where does your father go on Saturdays?|Thứ Bảy bố bạn đi đâu?
+Linh: He goes to the sports centre.|Bố mình đến trung tâm thể thao.
+Tom: What does he do there?|Bố bạn làm gì ở đó?
+Linh: He plays tennis.|Bố mình chơi quần vợt.
+? Where does Linh's father go?|The sports centre|The cinema|The swimming pool|He goes to the sports centre.
+D Chủ nhật của mẹ.
+Mary: What does your mother do on Sundays?|Chủ nhật mẹ bạn làm gì?
+Minh: She does yoga in the morning.|Buổi sáng mẹ mình tập yoga.
+Mary: Where does she go in the evening?|Buổi tối mẹ bạn đi đâu?
+Minh: She goes to the cinema with my father.|Mẹ mình đi xem phim với bố.
+? Minh's mother does … in the morning.|yoga|karate|the shopping|She does yoga.
+R Weekends in my family|Cuối tuần của gia đình mình
+At weekends, my family is very busy. On Saturdays, my father goes to the swimming pool. He swims for one hour. My mother goes to the shopping centre. She buys a lot of food.|Cuối tuần cả nhà mình rất bận. Thứ Bảy bố mình đến bể bơi. Bố bơi một tiếng. Mẹ mình đến trung tâm mua sắm. Mẹ mua nhiều đồ ăn.
+On Sundays, we stay at home. My father cooks lunch. My mother plays the piano and I listen. I love Sundays!|Chủ nhật cả nhà ở nhà. Bố nấu bữa trưa. Mẹ chơi pi-a-nô còn mình ngồi nghe. Mình yêu Chủ nhật!
+? Where does the mother go on Saturdays?|The shopping centre|The swimming pool|The cinema|She goes to the shopping centre.
+? What does the father do on Sundays?|Cooks lunch|Swims|Plays the piano|My father cooks lunch.
+L Rủ bạn đi xem phim.
+Ben: Where does your sister go on Sundays, Nam?
+Nam: She goes to the cinema.
+Ben: What does your brother do?
+Nam: He watches films, too, but at home!
+? Chị của Nam đi đâu vào Chủ nhật?|Rạp chiếu phim|Bể bơi|Trung tâm mua sắm|She goes to the cinema.
+? Where does the brother watch films?|At home|At the cinema|At school|He watches films at home.
+W Viết về cuối tuần của gia đình em.
+On Saturdays, my father goes to the sports centre. My mother does yoga. On Sundays, we stay at home and cook together.
+/ Where does she go on Saturdays?|Thứ Bảy cô ấy đi đâu?
+/ He plays tennis on Sundays.|Chủ nhật chú ấy chơi quần vợt.
+J Cuối tuần của cả nhà|Hỏi từng người: What do you do on Sundays?|Vẽ mỗi người một ô tranh.|Kể: My mother goes to … She …
+@16
+D Thời tiết cuối tuần trước.
+Lucy: What was the weather like last weekend?|Cuối tuần trước thời tiết thế nào?
+Ben: It was rainy.|Trời mưa.
+Lucy: Oh no! Were you at home?|Ôi! Bạn ở nhà à?
+Ben: Yes. But today it's sunny!|Ừ. Nhưng hôm nay trời nắng rồi!
+? The weather last weekend was …|rainy|sunny|windy|It was rainy.
+D Rủ nhau đi chơi.
+Mai: Do you want to go to the water park?|Bạn muốn đi công viên nước không?
+Tom: Great! Let's go.|Tuyệt! Đi thôi.
+Mai: Do you want to go, Nam?|Bạn đi không, Nam?
+Nam: Sorry, I can't. I have a lot of homework.|Xin lỗi, mình không đi được. Mình nhiều bài tập quá.
+? Ai không đi được?|Nam|Tom|Mai|Sorry, I can't.
+R A windy day|Một ngày nhiều gió
+Last Sunday, the weather was lovely in the morning. It was sunny. I was at the park with my father and my new kite.|Chủ nhật trước, buổi sáng thời tiết rất đẹp. Trời nắng. Mình ở công viên cùng bố và con diều mới.
+At ten o'clock, it was cloudy and very windy. My kite was very high in the sky. Then it was in a big tree! We were sad, but there was a bakery near the park. The cakes were very good!|Lúc mười giờ, trời nhiều mây và gió to. Diều của mình bay rất cao. Rồi nó mắc trên cây to! Hai bố con buồn, nhưng gần công viên có tiệm bánh. Bánh ngon tuyệt!
+? What was the weather like in the morning?|Sunny|Cloudy|Rainy|It was sunny.
+? Where was the kite then?|In a tree|In the bakery|At home|Then it was in a big tree!
+L Hẹn nhau qua điện thoại.
+Emma: Hi, Linh. Do you want to go to the bookshop?
+Linh: What's the weather like?
+Emma: It's cloudy, but it isn't rainy.
+Linh: OK! Let's go to the bookshop and the food stall.
+? Hai bạn sẽ đi đâu?|Hiệu sách và quầy đồ ăn|Công viên nước|Tiệm bánh|The bookshop and the food stall.
+? The weather is …|cloudy|rainy|sunny|It's cloudy.
+W Viết về thời tiết và chuyến đi chơi.
+Last weekend, it was sunny. I was at the water park with my friends. The water was cool. It was a lovely day.
+/ What was the weather like yesterday?|Hôm qua thời tiết thế nào?
+/ Do you want to go to the bakery?|Bạn muốn đến tiệm bánh không?
+J Nhật ký thời tiết|Quan sát thời tiết trong năm ngày.|Vẽ biểu tượng cho mỗi ngày.|Báo cáo: On Monday, it was …
+@17
+D Đọc biển báo.
+Minh: Look at that sign, Mum. What does it say?|Mẹ nhìn biển kia kìa. Biển ghi gì vậy ạ?
+Mum: It says "Stop".|Biển ghi "Dừng lại".
+Minh: And that one?|Còn biển kia?
+Mum: It says "Turn left".|Biển ghi "Rẽ trái".
+? Biển đầu tiên ghi gì?|Stop|Turn left|Turn right|It says "Stop".
+D Hỏi đường đến hiệu sách.
+Emma: Excuse me. How can I get to the bookshop?|Xin lỗi. Cháu đến hiệu sách bằng cách nào ạ?
+Officer: Go straight and turn right.|Cháu đi thẳng rồi rẽ phải.
+Emma: Is it near the traffic lights?|Có gần đèn giao thông không ạ?
+Officer: Yes. You can't miss it.|Có. Cháu sẽ thấy ngay thôi.
+? How can Emma get to the bookshop?|Go straight and turn right.|Turn left.|Turn round.|Go straight and turn right.
+R My first trip in the city|Lần đầu đi trong thành phố
+Bill and his father are in the city. They want to go to the campsite, but there are many signs. The first sign says "Go straight". The next sign says "Turn right".|Bill và bố ở trong thành phố. Hai bố con muốn đến khu cắm trại nhưng có nhiều biển báo. Biển thứ nhất ghi "Đi thẳng". Biển tiếp theo ghi "Rẽ phải".
+They stop at the traffic lights. "Is the campsite here?" asks Bill. "No, this is a bakery!" says his father. They turn round and laugh. The bread smells very good!|Hai bố con dừng ở đèn giao thông. "Khu cắm trại ở đây ạ?" Bill hỏi. "Không, đây là tiệm bánh!" bố nói. Hai bố con quay lại và cười. Bánh mì thơm quá!
+? What does the first sign say?|Go straight|Turn right|Stop|The first sign says "Go straight".
+? What place do they find?|A bakery|The campsite|A bookshop|This is a bakery!
+L Chỉ đường cho khách du lịch.
+Man: Excuse me. How can I get to the cinema?
+Lan: Turn left at the traffic lights.
+Man: Turn left at the traffic lights. OK.
+Lan: Then go straight. The cinema is on the right.
+? Ông khách muốn đến đâu?|Rạp chiếu phim|Tiệm bánh|Hiệu sách|The cinema.
+? Ở đèn giao thông rẽ hướng nào?|Trái|Phải|Đi thẳng|Turn left.
+W Viết lời chỉ đường đến trường em.
+Go straight. Turn right at the traffic lights. The school is on the left. You can see a big gate.
+/ How can I get to the campsite?|Mình đến khu cắm trại bằng cách nào?
+/ Turn left at the bakery.|Rẽ trái ở tiệm bánh.
+J Người chỉ đường|Dán giấy trên sàn làm đường phố.|Một bạn bịt mắt, bạn kia chỉ: Go straight. Turn left.|Đổi vai khi đến đích.
+@18
+D Tìm cửa hàng quà tặng.
+Nam: Where's the gift shop?|Cửa hàng quà tặng ở đâu vậy?
+Lucy: It's between the toy shop and the café.|Ở giữa cửa hàng đồ chơi và quán cà phê.
+Nam: And the clothes shop?|Còn cửa hàng quần áo?
+Lucy: It's opposite the gift shop.|Đối diện cửa hàng quà tặng.
+? The clothes shop is … the gift shop.|opposite|behind|between|It's opposite the gift shop.
+D Mua váy cho em gái.
+Emma: How much is the skirt?|Chân váy này bao nhiêu tiền ạ?
+Woman: It's ninety thousand dong.|Chín mươi nghìn đồng cháu nhé.
+Emma: And how much is the T-shirt?|Còn áo phông ạ?
+Woman: It's fifty thousand dong.|Năm mươi nghìn đồng.
+? How much is the T-shirt?|50,000 dong|90,000 dong|15,000 dong|Fifty thousand dong.
+R At the shopping centre|Ở trung tâm mua sắm
+Linh and her mother are at the shopping centre. They want to buy a gift for Linh's father. The gift shop is near the bookshop.|Linh và mẹ ở trung tâm mua sắm. Hai mẹ con muốn mua quà cho bố. Cửa hàng quà tặng ở gần hiệu sách.
+"How much is that cup?" asks Linh. "It's sixty thousand dong," says the man. Linh has seventy thousand dong. She buys the cup and a small card. Her father is very happy.|"Cái cốc kia bao nhiêu ạ?" Linh hỏi. "Sáu mươi nghìn đồng," chú bán hàng nói. Linh có bảy mươi nghìn. Bạn mua cái cốc và một tấm thiệp nhỏ. Bố rất vui.
+? Where is the gift shop?|Near the bookshop|Behind the café|Opposite the toy shop|Near the bookshop.
+? How much is the cup?|60,000 dong|70,000 dong|16,000 dong|Sixty thousand dong.
+L Ở cửa hàng giày.
+Ben: Where's the shoe shop, Mum?
+Mum: It's behind the bakery.
+Ben: Look! I like those blue shoes. How much are they?
+Mum: They're eighty thousand dong.
+? Cửa hàng giày ở đâu?|Phía sau tiệm bánh|Đối diện tiệm bánh|Gần hiệu sách|It's behind the bakery.
+? Đôi giày giá bao nhiêu?|80.000 đồng|18.000 đồng|60.000 đồng|Eighty thousand dong.
+W Viết về một lần đi mua sắm.
+The toy shop is near my school. I want to buy a teddy bear. It is seventy thousand dong. I like it very much.
+/ Where is the shoe shop?|Cửa hàng giày ở đâu?
+/ How much is the skirt?|Chân váy bao nhiêu tiền?
+J Phiên chợ lớp em|Dán giá tiền lên các đồ vật.|Người mua hỏi: How much is …?|Người bán đáp: It's … thousand dong.
+@19
+D Xem phim về động vật.
+Tom: What are these animals?|Đây là những con gì vậy?
+Mai: They're hippos.|Chúng là hà mã.
+Tom: What are they doing?|Chúng đang làm gì?
+Mai: They're sleeping in the water.|Chúng đang ngủ dưới nước.
+? What are the animals?|Hippos|Lions|Giraffes|They're hippos.
+D Vì sao bạn thích con vật này?
+Linh: Why do you like giraffes?|Vì sao bạn thích hươu cao cổ?
+Ben: Because they run quickly and look beautiful.|Vì chúng chạy nhanh và trông đẹp.
+Linh: Why do you like lions, Nam?|Vì sao bạn thích sư tử, Nam?
+Nam: Because they roar loudly!|Vì chúng gầm rất to!
+? Why does Nam like lions?|They roar loudly.|They dance beautifully.|They run quickly.|Because they roar loudly!
+R Animals at the wildlife park|Thú ở vườn thú hoang dã
+Welcome to the wildlife park! What are these animals? They're crocodiles. They have big mouths and long tails. They swim quickly.|Chào mừng đến vườn thú hoang dã! Đây là những con gì? Chúng là cá sấu. Chúng có miệng to và đuôi dài. Chúng bơi nhanh.
+Look at the birds in that tree. They sing merrily every morning. Children like the peacocks because they dance beautifully. Please don't feed the animals!|Hãy nhìn đàn chim trên cây kia. Sáng nào chúng cũng hót vui vẻ. Trẻ em thích công vì chúng múa đẹp. Xin đừng cho thú ăn nhé!
+? How do crocodiles swim?|Quickly|Loudly|Merrily|They swim quickly.
+? Why do children like peacocks?|They dance beautifully.|They sing loudly.|They swim quickly.|Because they dance beautifully.
+L Đố vui về động vật.
+Teacher: Listen! These animals are big and brave. They roar loudly.
+Lucy: They're lions!
+Teacher: Good! These animals are very tall. They eat leaves.
+Lucy: They're giraffes!
+? Con vật thứ nhất là con gì?|Sư tử|Hà mã|Cá sấu|They roar loudly.
+? What do giraffes eat?|Leaves|Fish|Meat|They eat leaves.
+W Viết về con vật em thích.
+I like lions. They are big and brave. They run quickly and roar loudly. I can see them at the zoo.
+/ What are these animals?|Đây là những con gì?
+/ I like birds because they sing merrily.|Mình thích chim vì chúng hót vui vẻ.
+J Sách động vật|Mỗi trang vẽ một con vật.|Viết: They're … They … quickly / loudly / beautifully.|Ghép các trang thành một quyển sách.
+@20
+D Ở trại hè.
+Mum: What's Minh doing, Mr Long?|Minh đang làm gì vậy, thầy Long?
+Mr Long: He's putting up a tent.|Em ấy đang dựng lều.
+Mum: What's Lucy doing?|Còn Lucy?
+Mr Long: She's taking a photo of him!|Em ấy đang chụp ảnh Minh!
+? What is Lucy doing?|Taking a photo|Putting up a tent|Telling a story|She's taking a photo.
+D Buổi tối bên lửa trại.
+Tom: What are they doing over there?|Các bạn đằng kia đang làm gì vậy?
+Lan: They're dancing around the campfire.|Các bạn đang nhảy quanh lửa trại.
+Tom: And those boys?|Còn mấy bạn trai kia?
+Lan: They're playing tug of war. Let's join them!|Các bạn đang kéo co. Mình tham gia đi!
+? What are the boys doing?|Playing tug of war|Dancing|Singing songs|They're playing tug of war.
+R An email from the summer camp|Thư từ trại hè
+Dear Mum and Dad, I'm at the summer camp now. It's a lovely evening. Mr Long is building a campfire. Some girls are singing songs. Ben is telling a funny story and everyone is laughing.|Bố mẹ yêu quý, con đang ở trại hè. Buổi tối thật đẹp. Thầy Long đang nhóm lửa trại. Mấy bạn gái đang hát. Ben đang kể chuyện cười và mọi người đang cười.
+What am I doing? I'm writing this email in our tent. The tent is small but it's warm. See you on Sunday! Love, Minh|Con đang làm gì ư? Con đang viết thư này trong lều. Lều nhỏ nhưng ấm. Hẹn gặp bố mẹ vào Chủ nhật! Con yêu bố mẹ, Minh
+? What is Mr Long doing?|Building a campfire|Telling a story|Singing songs|Mr Long is building a campfire.
+? Where is Minh?|In the tent|Near the campfire|At home|I'm writing this email in our tent.
+L Gọi video về nhà.
+Dad: Hi, Linh! What are you doing?
+Linh: I'm playing card games with Mary.
+Dad: What are the boys doing?
+Linh: They're putting up a big tent. It's falling down! Ha ha!
+? Linh đang làm gì?|Chơi bài|Dựng lều|Hát|I'm playing card games.
+? What is falling down?|The tent|The tree|The campfire|A big tent. It's falling down!
+W Viết thư điện tử từ trại hè.
+Dear Grandma, I am at the summer camp. My friends are singing songs. I am taking photos. I am very happy here. Love, Nam
+/ What is she doing?|Bạn ấy đang làm gì?
+/ They are dancing around the campfire.|Các bạn đang nhảy quanh lửa trại.
+J Trại hè của lớp em|Nhóm vẽ bản đồ trại: lều, lửa trại, sân chơi.|Mỗi bạn chọn một hoạt động và diễn.|Hỏi đáp: What's he / she doing? What are they doing?

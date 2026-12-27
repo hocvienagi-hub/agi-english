@@ -20,6 +20,7 @@ const P = {
   search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',
   flip: '<path d="M4 9a8 8 0 0 1 14.5-2.500M20 15a8 8 0 0 1-14.5 2.5"/><path d="M18.5 3v4h-4M5.5 21v-4h4"/>',
+  mic: '<path d="M12 3.500a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0v-5a3 3 0 0 0-3-3z"/><path d="M5.5 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/>',
   clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.500V12l3 2"/>',
   trash: '<path d="M5 7h14M9.5 7V4.500h5V7M7 7l.8 13h8.400L17 7"/>',
   grid: '<path d="M4 4h6.500v6.500H4zM13.5 4H20v6.500h-6.500zM4 13.500h6.500V20H4zM13.5 13.500H20V20h-6.500z"/>',
@@ -126,7 +127,8 @@ A.landArt = k => A.scene({ th: 'park', cs: 'beach', pt: 'city' }[k]);
 /* Hình 3D của từ: nằm trong gói theo lớp (img/p/gN.js), gói nào cần thì tải gói đó */
 const E = {}, PX = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==', asked = {}, src = c => E[c][0] === 'd' ? E[c] : 'data:image/webp;base64,' + E[c];
 A.pk = o => { Object.assign(E, o); document.querySelectorAll('img[data-c]').forEach(i => { if (E[i.dataset.c]) { i.src = src(i.dataset.c); i.removeAttribute('data-c'); } }); };
-A.pics = g => { if (asked[g]) return; asked[g] = 1; A.script(`img/p/g${g}.js`).catch(() => { delete asked[g]; }); };
+A.pic = g => `img/p/g${g}.js?v=${A.PV?.[g] || ''}`;
+A.pics = g => { if (asked[g]) return; asked[g] = 1; A.script(A.pic(g)).catch(() => { delete asked[g]; }); };
 const need = c => { const m = A.EP[c]; if (!m) return; const gs = []; for (let g = 1; g < 13; g++) if (m >> g & 1) gs.push(g); if (!gs.some(g => asked[g])) A.pics(gs.includes(A.gc) ? A.gc : gs[0]); };
 A.img = (c, cls = '', alt = '') => {
   if (!c) return '';

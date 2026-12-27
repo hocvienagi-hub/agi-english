@@ -1,5 +1,5 @@
 @ 1|All about me!|Tất cả về mình|school|🙋 🐬 🏙️
-~ Trọng âm: CIty, COUNtry, DOLphin, SANDwich
+~ Trọng âm rơi vào âm 1: DOLphin, TENnis, CIty, COUNtry
 class|n|lớp|👩‍🏫|I'm in Class 5A.|Mình học lớp 5A.
 city|n|thành phố|🏙️|I live in the city.|Mình sống ở thành phố.
 country|n|vùng quê, đất nước|🌾|She lives in the country.|Bạn ấy sống ở vùng quê.
@@ -8,6 +8,9 @@ dolphin|n|cá heo|🐬|My favourite animal is a dolphin.|Con vật yêu thích c
 pink|a|màu hồng|🌸|My favourite colour is pink.|Màu yêu thích của mình là màu hồng.
 sandwich|n|bánh mì kẹp|🥪|My favourite food is a sandwich.|Món yêu thích của mình là bánh mì kẹp.
 table tennis|n|bóng bàn|🏓|My favourite sport is table tennis.|Môn thể thao yêu thích của mình là bóng bàn.
+countryside|n+|miền quê|🚜|I live in the countryside.|Mình sống ở miền quê.
+panda|n+|gấu trúc|🐼|My favourite animal is a panda.|Con vật mình thích nhất là gấu trúc.
+introduce|v+|giới thiệu|🙋|Let me introduce myself.|Để mình giới thiệu về mình.
 % Giới thiệu bản thân
 = Can you tell me about yourself? → I'm in Class … / I live in the …
 = What's your favourite + animal / colour / food / sport? → It's + …
@@ -21,7 +24,7 @@ table tennis|n|bóng bàn|🏓|My favourite sport is table tennis.|Môn thể th
 ? I live ___ the mountains.|in|on|at|in the mountains.
 ? What's your favourite sport? - It's ___.|table tennis|a sandwich|a dolphin|Table tennis là môn thể thao.
 @ 2|Our homes|Nhà của chúng mình|city|🏠 🏢 🗼
-~ Trọng âm: BUILding, TOwer, NEIGHbour, adDRESS
+~ Trọng âm rơi vào âm 2: thirTEEN, fifTEEN, sixTEEN, eighTEEN
 building|n|toà nhà|🏢|I live in this building.|Mình sống trong toà nhà này.
 flat|n|căn hộ|🛋️|Do you live in this flat?|Bạn sống ở căn hộ này à?
 house|n|ngôi nhà|🏠|She lives in that house.|Bạn ấy sống ở ngôi nhà kia.
@@ -30,6 +33,8 @@ address|n|địa chỉ|📍|What's your address?|Địa chỉ của bạn là g�
 street|n|đường phố|🛣️|It's 116 Tran Hung Dao Street.|Là số 116 phố Trần Hưng Đạo.
 one hundred|x|một trăm|💯|My house is number one hundred.|Nhà mình số một trăm.
 neighbour|n+|hàng xóm|👋|He's my neighbour.|Chú ấy là hàng xóm của mình.
+district|n+|quận, huyện|🗺️|I live in this district.|Mình sống ở quận này.
+far from|p+|xa|📏|My flat is far from the school.|Căn hộ của mình xa trường.
 % Hỏi nơi ở và địa chỉ
 = Do you live in this / that + nhà ở? → Yes, I do. / No, I don't.
 = What's your address? → It's + số nhà + tên phố.
@@ -43,7 +48,7 @@ neighbour|n+|hàng xóm|👋|He's my neighbour.|Chú ấy là hàng xóm của m
 ? Do you live in this building? - No, I ___.|don't|am not|doesn't|No, I don't.
 ? I live in ___ tower. (ở xa)|that|this|these|Ở xa, một vật: that.
 @ 3|My foreign friends|Bạn nước ngoài của mình|city|🌍 👩 😊
-~ Trọng âm: JapaNESE, AusTRAlian, aMErican, MaLAYsian
+~ Trọng âm rơi vào âm 1: ACtive, FRIENDly, CLEver, HELPful
 American|a|người Mỹ|flag:us|She's American.|Cô ấy là người Mỹ.
 Australian|a|người Úc|flag:au|He's Australian.|Anh ấy là người Úc.
 Japanese|a|người Nhật|flag:jp|My friend is Japanese.|Bạn mình là người Nhật.
@@ -52,6 +57,14 @@ active|a|năng động|🤸|He's active.|Bạn ấy năng động.
 clever|a|thông minh|🧠|She's clever.|Bạn ấy thông minh.
 friendly|a|thân thiện|😊|My teacher is friendly.|Cô giáo mình thân thiện.
 helpful|a|hay giúp đỡ|🤝|Tom is helpful.|Tom hay giúp đỡ người khác.
+British|a+|người Anh|flag:gb|He's British.|Bạn ấy là người Anh.
+Chinese|a+|người Trung Quốc|flag:cn|She's Chinese.|Bạn ấy là người Trung Quốc.
+Indian|a+|người Ấn Độ|flag:in|My new friend is Indian.|Bạn mới của mình là người Ấn Độ.
+nationality|n+|quốc tịch|🌐|What nationality is he?|Bạn ấy có quốc tịch gì?
+make friends|v+|kết bạn|👋|I like making friends.|Mình thích kết bạn.
+invite|v+|mời|💌|I want to invite her to my party.|Mình muốn mời bạn ấy dự tiệc.
+appearance|n+|ngoại hình|🪞|Let's talk about his appearance.|Mình nói về ngoại hình của bạn ấy nhé.
+personality|n+|tính cách|🎭|She has a nice personality.|Bạn ấy có tính cách dễ mến.
 % Hỏi quốc tịch và tính cách
 = What nationality is he / she? → He's / She's + quốc tịch.
 = What's he / she like? → He's / She's + tính cách.
@@ -74,6 +87,10 @@ water the flowers|ph|tưới hoa|🌷|I water the flowers at the weekend.|Mình 
 always|r|luôn luôn|💯|I always help my mother.|Mình luôn giúp mẹ.
 usually|r|thường xuyên|📆|I usually ride my bike.|Mình thường xuyên đạp xe.
 sometimes|r|thỉnh thoảng|🌗|I sometimes go to the cinema.|Thỉnh thoảng mình đi xem phim.
+often|r+|thường|🔁|I often read books.|Mình thường đọc sách.
+rarely|r+|hiếm khi|🌙|He rarely watches TV.|Bạn ấy hiếm khi xem ti vi.
+never|r+|không bao giờ|🚫|I never go to bed late.|Mình không bao giờ đi ngủ muộn.
+cartoon|n+|phim hoạt hình|📺|I sometimes watch cartoons.|Thỉnh thoảng mình xem phim hoạt hình.
 % Hỏi sở thích và thói quen cuối tuần
 = What do you like doing in your free time? → I like + V-ing.
 = What do you do at the weekend? → I + always / usually / often / sometimes + động từ.
@@ -87,7 +104,7 @@ sometimes|r|thỉnh thoảng|🌗|I sometimes go to the cinema.|Thỉnh thoảng
 ? What do you like ___ in your free time?|doing|do|does|like doing.
 ? Từ nào có nghĩa "luôn luôn"?|always|often|sometimes|always = luôn luôn.
 @ 5|My future job|Nghề nghiệp tương lai|city|👨‍🚒 👩‍🌾 📰
-~ Trọng âm: FIREfighter, GARdener, rePORter, WRIter
+~ Trọng âm rơi vào âm 1: TEAcher, DENtist, WRIter, FARmer
 firefighter|n|lính cứu hoả|👨‍🚒|I'd like to be a firefighter.|Mình muốn làm lính cứu hoả.
 gardener|n|người làm vườn|👩‍🌾|She'd like to be a gardener.|Bạn ấy muốn làm người làm vườn.
 reporter|n|phóng viên|🎙️|I'd like to be a reporter.|Mình muốn làm phóng viên.
@@ -96,6 +113,9 @@ grow flowers|ph|trồng hoa|🌻|Gardeners grow flowers.|Người làm vườn t
 report the news|ph|đưa tin|📰|I'd like to report the news.|Mình muốn đưa tin tức.
 teach children|ph|dạy trẻ em|👩‍🏫|I'd like to teach children.|Mình muốn dạy trẻ em.
 write stories|ph|viết truyện|📖|I'd like to write stories for children.|Mình muốn viết truyện cho trẻ em.
+dentist|n+|nha sĩ|🦷|I'd like to be a dentist.|Mình muốn làm nha sĩ.
+take care of|v+|chăm sóc|🤲|Nurses take care of people.|Y tá chăm sóc mọi người.
+survey|n+|bài khảo sát|📋|We're doing a survey about jobs.|Chúng mình đang làm khảo sát về nghề nghiệp.
 % Hỏi nghề mơ ước và lí do
 = What would you like to be in the future? → I'd like to be a / an + nghề.
 = Why would you like to be a / an + nghề? → Because I'd like to + động từ.
@@ -109,7 +129,7 @@ write stories|ph|viết truyện|📖|I'd like to write stories for children.|M�
 ? ___ would you like to be a gardener? - Because I'd like to grow flowers.|Why|What|When|Trả lời Because nên hỏi Why.
 ? Người dập lửa là:|firefighter|reporter|writer|Firefighter = lính cứu hoả.
 @ 6|Our school rooms|Các phòng ở trường|school|🏫 🧭 🪜
-~ st / th: first, third, fourth | fl: floor
+~ Trọng âm rơi vào âm 2: upSTAIRS, downSTAIRS
 ground floor|n|tầng trệt (tầng 1)|🏢|The gym is on the ground floor.|Phòng thể dục ở tầng trệt.
 first floor|n|tầng 1 (tầng 2 của Việt Nam)|1️⃣|The library is on the first floor.|Thư viện ở tầng một.
 second floor|n|tầng 2 (tầng 3 của Việt Nam)|2️⃣|The music room is on the second floor.|Phòng âm nhạc ở tầng hai.
@@ -118,6 +138,10 @@ go upstairs|ph|đi lên tầng|⬆️|Go upstairs and turn left.|Đi lên tầng
 go downstairs|ph|đi xuống tầng|⬇️|Go downstairs.|Đi xuống tầng dưới.
 go past|ph|đi qua|🚶|Go past the art room.|Đi qua phòng mĩ thuật.
 go along the corridor|ph|đi dọc hành lang|🚪|Go along the corridor.|Đi dọc hành lang.
+music room|n+|phòng âm nhạc|🎵|The music room is on the first floor.|Phòng âm nhạc ở tầng hai.
+library|n+|thư viện|📚|Go along the corridor. The library is on the left.|Đi dọc hành lang. Thư viện ở bên trái.
+turn left|v+|rẽ trái|⬅️|Turn left at the art room.|Rẽ trái ở phòng mĩ thuật.
+turn right|v+|rẽ phải|➡️|Turn right, please.|Rẽ phải nhé.
 % Hỏi vị trí phòng và chỉ đường trong trường
 = Where's the + phòng? → It's on the + số thứ tự + floor.
 = Could you tell me the way to the + phòng, please? → Go …
@@ -131,7 +155,7 @@ go along the corridor|ph|đi dọc hành lang|🚪|Go along the corridor.|Đi d�
 ? Go ___ the corridor.|along|on|in|go along the corridor.
 ? Trái nghĩa với go upstairs là:|go downstairs|go past|go along|upstairs ↔ downstairs.
 @ 7|Our favourite school activities|Hoạt động ở trường yêu thích|school|📚 🧩 👫
-~ Trọng âm: PROject, USEful, INteresting
+~ Trọng âm rơi vào âm 1: SOLving, REAding, PLAying, DRAwing
 do projects|ph|làm dự án học tập|📊|He likes doing projects.|Bạn ấy thích làm dự án.
 play games|ph|chơi trò chơi|🎲|She likes playing games.|Bạn ấy thích chơi trò chơi.
 read books|ph|đọc sách|📚|He likes reading books.|Bạn ấy thích đọc sách.
@@ -140,6 +164,9 @@ fun|a|vui|😄|I think it's fun.|Mình nghĩ nó vui.
 useful|a|hữu ích|🛠️|He thinks it's useful.|Bạn ấy nghĩ nó hữu ích.
 interesting|a|thú vị|🤩|She thinks it's interesting.|Bạn ấy nghĩ nó thú vị.
 group work|n|làm việc nhóm|👫|It's good for group work.|Nó tốt cho làm việc nhóm.
+good for|a+|tốt cho|💚|Reading is good for you.|Đọc sách tốt cho bạn.
+champion|n+|nhà vô địch|🏆|He's the maths champion.|Bạn ấy là nhà vô địch môn Toán.
+close friend|n+|bạn thân|👯|I do projects with my close friends.|Mình làm dự án với các bạn thân.
 % Hỏi hoạt động yêu thích của bạn khác
 = What school activity does he / she like? → He / She likes + V-ing.
 = Why does he / she like + V-ing? → Because he / she thinks it's + tính từ.
@@ -153,7 +180,7 @@ group work|n|làm việc nhóm|👫|It's good for group work.|Nó tốt cho làm
 ? Because she ___ it's useful.|thinks|think|thinking|she thinks.
 ? Why does he ___ playing games?|like|likes|liking|Sau does dùng like.
 @ 8|In our classroom|Trong lớp học của chúng mình|school|🖍️ 📐 ✂️
-~ Trọng âm: aBOVE, beSIDE, UNder
+~ Trọng âm rơi vào âm 2: aBOVE, beSIDE, beHIND
 crayon|n|bút sáp màu|🖍️|Whose crayon is this?|Đây là bút sáp màu của ai?
 glue stick|n|keo dán khô|🧴|The glue stick is in the box.|Thỏi keo ở trong hộp.
 pencil sharpener|n|gọt bút chì|✏️|It's Nam's pencil sharpener.|Đó là gọt bút chì của Nam.
@@ -162,6 +189,9 @@ above|p|phía trên|🔼|The picture is above the board.|Bức tranh ở phía t
 beside|p|bên cạnh|👫|The desk is beside the door.|Cái bàn ở bên cạnh cửa.
 in front of|p|phía trước|🔜|The table is in front of the board.|Cái bàn ở phía trước bảng.
 under|p|phía dưới|🔽|The bag is under the desk.|Cái cặp ở dưới bàn.
+bookcase|n+|tủ sách|🗄️|The bookcase is beside the window.|Tủ sách ở cạnh cửa sổ.
+storybook|n+|sách truyện|📖|Whose storybook is this?|Sách truyện này của ai?
+fairy tale|n+|truyện cổ tích|🧚|I like fairy tales.|Mình thích truyện cổ tích.
 % Hỏi vị trí và đồ vật của ai
 = Where are the + đồ vật? → They're + above / beside / under / in front of + the …
 = Whose + đồ vật + is this? → It's + tên's. / Whose … are these? → They're + tên's.
@@ -175,15 +205,21 @@ under|p|phía dưới|🔽|The bag is under the desk.|Cái cặp ở dưới bà
 ? It's ___ glue stick.|Mai's|Mai|Mais|Sở hữu: Mai's.
 ? The table is in front ___ the board.|of|to|at|in front of.
 @ 9|Our outdoor activities|Hoạt động ngoài trời|park|🐠 🔥 🎡
-~ -ed: watched /t/, played /d/, visited /ɪd/
+~ Từ ba âm, trọng âm rơi vào âm 1: CInema, BAkery, LIbrary
 aquarium|n|thuỷ cung|🐠|We were at the aquarium yesterday.|Hôm qua chúng mình ở thuỷ cung.
 campsite|n|khu cắm trại|⛺|Were you at the campsite?|Bạn đã ở khu cắm trại à?
 funfair|n|hội chợ vui chơi|🎡|They were at the funfair.|Họ đã ở hội chợ vui chơi.
 theatre|n|nhà hát|🎭|We were at the theatre.|Chúng mình đã ở nhà hát.
 danced|v|đã nhảy múa|💃|We danced around the campfire.|Chúng mình nhảy múa quanh lửa trại.
 listened|v|đã nghe|🎧|We listened to music.|Chúng mình đã nghe nhạc.
-played|v|đã chơi|♟️|They played chess.|Họ đã chơi cờ.
+played|v|đã chơi|⚽|They played chess.|Họ đã chơi cờ.
 watched|v|đã xem|👀|We watched the fish.|Chúng mình đã ngắm cá.
+listened to music|v+|đã nghe nhạc|🎵|We listened to music at the campsite.|Chúng mình nghe nhạc ở khu cắm trại.
+watched the fish|v+|đã xem cá|🐟|They watched the fish at the aquarium.|Các bạn xem cá ở thuỷ cung.
+played chess|v+|đã chơi cờ|♟️|He played chess with his dad.|Bạn ấy chơi cờ với bố.
+jog|v+|chạy bộ|🏃|I jog in the park every day.|Ngày nào mình cũng chạy bộ ở công viên.
+ride horses|v+|cưỡi ngựa|🐎|You can ride horses at the campsite.|Bạn có thể cưỡi ngựa ở khu cắm trại.
+wonderful|a+|tuyệt vời|🤩|The show was wonderful.|Buổi diễn thật tuyệt vời.
 % Kể việc đã làm hôm qua (quá khứ đơn, động từ thêm -ed)
 = Were you at the + nơi chốn + yesterday? → Yes, we were. / No, we weren't.
 = What did you do yesterday? → We + động từ thêm -ed.
@@ -197,7 +233,7 @@ watched|v|đã xem|👀|We watched the fish.|Chúng mình đã ngắm cá.
 ? ___ you at the funfair yesterday?|Were|Was|Did|you đi với were.
 ? They ___ to music last night.|listened|listen|listens|last night: quá khứ.
 @ 10|Our school trip|Chuyến đi cùng trường|mountain|🚌 🏞️ 🌳
-~ -ed: planted /ɪd/, walked /t/, climbed /d/
+~ Từ ba âm, trọng âm rơi vào âm 2: sepTEMber, ocTOber, noVEMber, deCEMber
 school trip|n|chuyến đi thực tế cùng trường|🚌|Our school trip was great.|Chuyến đi của trường mình rất tuyệt.
 Ba Na Hills|n|Bà Nà Hills|🚠|Did they go to Ba Na Hills?|Các bạn ấy có đi Bà Nà Hills không?
 Hoan Kiem Lake|n|hồ Hoàn Kiếm|🐢|They walked around Hoan Kiem Lake.|Các bạn ấy đi bộ quanh hồ Hoàn Kiếm.
@@ -206,6 +242,9 @@ play games|ph|chơi trò chơi|🎲|They played games on the bus.|Các bạn ấ
 visit old buildings|ph|thăm các công trình cổ|🏛️|They visited old buildings.|Các bạn ấy thăm các công trình cổ.
 walk around the lake|ph|đi bộ quanh hồ|🚶|We walked around the lake.|Chúng mình đi bộ quanh hồ.
 last month|ph|tháng trước|📆|They went to the zoo last month.|Tháng trước các bạn ấy đi sở thú.
+theme park|n+|công viên giải trí|🎢|They went to a theme park.|Các bạn đã đi công viên giải trí.
+famous|a+|nổi tiếng|🌟|Hoan Kiem Lake is famous.|Hồ Hoàn Kiếm nổi tiếng.
+arrive|v+|đến nơi|🚏|The bus arrives at nine o'clock.|Xe buýt đến lúc chín giờ.
 % Hỏi về chuyến đi đã qua
 = Did they go to + nơi chốn? → Yes, they did. / No, they didn't.
 = What did they do there? → They + động từ quá khứ.
@@ -219,7 +258,7 @@ last month|ph|tháng trước|📆|They went to the zoo last month.|Tháng trư�
 ? Did they visit the pagoda? - No, they ___.|didn't|don't|weren't|No, they didn't.
 ? What did they do ___?|there|their|they|there = ở đó.
 @ 11|Family time|Thời gian bên gia đình|beach|⛵ 🦐 🐚
-~ Quá khứ bất quy tắc: ate /et/, bought /bɔːt/, swam /swæm/, took /tʊk/
+~ Trọng âm câu hỏi Wh-: nhấn từ để hỏi, động từ chính và địa điểm. WHEN did you GO to LONdon?
 ate seafood|ph|đã ăn hải sản|🦐|My family ate seafood.|Gia đình mình đã ăn hải sản.
 bought souvenirs|ph|đã mua quà lưu niệm|🎁|We bought souvenirs.|Chúng mình đã mua quà lưu niệm.
 collected seashells|ph|đã nhặt vỏ sò|🐚|I collected seashells.|Mình đã nhặt vỏ sò.
@@ -228,6 +267,10 @@ swam in the sea|ph|đã tắm biển|🏊|My brother swam in the sea.|Anh mình 
 took photos|ph|đã chụp ảnh|📸|My father took photos.|Bố mình đã chụp ảnh.
 island|n|hòn đảo|🏝️|We went to an island.|Chúng mình đã đến một hòn đảo.
 family trip|n|chuyến đi gia đình|🧳|The family trip was fun.|Chuyến đi gia đình rất vui.
+walked on the beach|v+|đã đi dạo trên bãi biển|🏖️|We walked on the beach in the evening.|Buổi tối cả nhà đi dạo trên bãi biển.
+sunbathe|v+|tắm nắng|🌞|My parents like to sunbathe.|Bố mẹ mình thích tắm nắng.
+journey|n+|chuyến đi|🧭|The journey was long but fun.|Chuyến đi dài nhưng vui.
+take a long time|v+|mất nhiều thời gian|⏳|The trip takes a long time.|Chuyến đi mất nhiều thời gian.
 % Kể về chuyến đi gia đình (động từ bất quy tắc)
 = Did you go to + nơi chốn + last …? → Yes, we did. / No, we didn't. We went to …
 = What did your family do in + nơi chốn? → We + động từ quá khứ.
@@ -241,7 +284,7 @@ family trip|n|chuyến đi gia đình|🧳|The family trip was fun.|Chuyến đi
 ? What did your family ___ in Nha Trang?|do|did|does|Sau did dùng do.
 ? They ___ a boat trip last summer.|took|take|taked|take → took.
 @ 12|Our Tet holiday|Kì nghỉ Tết|party|🧧 🌹 🎆
-~ Trọng âm: FEStival, FIREwork, BOOK fair
+~ Trọng âm câu kể: nhấn động từ chính và danh từ. We'll DEcorate our HOUSE with FLOWers.
 Tet|n|Tết Nguyên đán|🧧|Will you go home for Tet?|Bạn sẽ về quê ăn Tết chứ?
 buy roses|ph|mua hoa hồng|🌹|We will buy roses for Tet.|Nhà mình sẽ mua hoa hồng cho Tết.
 decorate the house|ph|trang trí nhà cửa|🎊|I will decorate the house.|Mình sẽ trang trí nhà cửa.
@@ -250,6 +293,9 @@ do the shopping|ph|đi mua sắm|🛒|Mum will do the shopping.|Mẹ sẽ đi mu
 flower festival|n|lễ hội hoa|🌺|We will go to the flower festival.|Nhà mình sẽ đi lễ hội hoa.
 firework show|n|màn bắn pháo hoa|🎆|I will watch the firework show.|Mình sẽ xem bắn pháo hoa.
 book fair|n|hội sách|📚|They will go to the book fair.|Các bạn ấy sẽ đi hội sách.
+peach blossom|n+|hoa đào|🌸|We'll buy a branch of peach blossom.|Cả nhà sẽ mua một cành đào.
+make spring rolls|v+|làm nem|🥢|We'll make spring rolls for Tet.|Cả nhà sẽ làm nem ăn Tết.
+New Year party|n+|tiệc năm mới|🎉|Will you go to the New Year party?|Bạn sẽ đi tiệc năm mới chứ?
 % Nói về dự định ngày Tết (tương lai với will)
 = Will you + động từ + for Tet? → Yes, I will. / No, I won't.
 = Where will you go at Tet? → I'll go to + nơi chốn.
@@ -263,7 +309,7 @@ book fair|n|hội sách|📚|They will go to the book fair.|Các bạn ấy sẽ
 ? Where ___ you go at Tet?|will|did|are|Dự định tương lai: will.
 ? Bánh truyền thống gói bằng lá dong là:|banh chung|sandwich|pizza|Banh chung = bánh chưng.
 @ 13|Our special days|Những ngày đặc biệt|party|🎈 🍔 🧋
-~ Trọng âm: BIRTHday, SPEcial, CHILdren
+~ Trọng âm câu hỏi What: nhấn What và danh từ. WHAT FOOD will you HAVE at the PARty?
 special day|n|ngày đặc biệt|🌟|Today is a special day.|Hôm nay là một ngày đặc biệt.
 Children's Day|n|ngày Quốc tế Thiếu nhi|🎈|We will sing on Children's Day.|Chúng mình sẽ hát vào ngày Thiếu nhi.
 Teachers' Day|n|ngày Nhà giáo|💐|We will dance on Teachers' Day.|Chúng mình sẽ múa vào ngày Nhà giáo.
@@ -272,6 +318,9 @@ burger|n|bánh kẹp thịt|🍔|We'll have burgers at the party.|Chúng mình s
 milk tea|n|trà sữa|🧋|We'll have milk tea.|Chúng mình sẽ uống trà sữa.
 apple juice|n|nước ép táo|🍏|We'll drink apple juice.|Chúng mình sẽ uống nước táo.
 pizza|n|bánh pizza|🍕|We'll have pizza.|Chúng mình sẽ ăn pizza.
+Mid-Autumn Festival|n+|Tết Trung thu|🏮|We'll have mooncakes at the Mid-Autumn Festival.|Trung thu chúng mình sẽ ăn bánh.
+chips|n+|khoai tây chiên|🍟|We'll have pizza and chips.|Chúng mình sẽ ăn pizza và khoai tây chiên.
+lemonade|n+|nước chanh|🍋|We'll have lemonade.|Chúng mình sẽ uống nước chanh.
 % Dự định cho ngày đặc biệt
 = What will you do on + ngày đặc biệt? → We'll + động từ.
 = What food / drinks will you have at the party? → We'll have + món.
@@ -285,7 +334,7 @@ pizza|n|bánh pizza|🍕|We'll have pizza.|Chúng mình sẽ ăn pizza.
 ? We'll ___ burgers at the party.|have|has|having|will + have.
 ? What will you ___ at the party? - We'll dance.|do|did|does|will + do.
 @ 14|Staying healthy|Giữ gìn sức khoẻ|sport|🥗 🧘 🥤
-~ Trọng âm: EXercise, HEALthy, FOOtball
+~ Trọng âm câu hỏi Yes / No: nhấn động từ chính và danh từ. Does she EAT a LOT of FRUIT?
 do morning exercise|ph|tập thể dục buổi sáng|🤸|He does morning exercise.|Anh ấy tập thể dục buổi sáng.
 drink fresh juice|ph|uống nước ép tươi|🥤|She drinks fresh juice.|Cô ấy uống nước ép tươi.
 eat healthy food|ph|ăn đồ tốt cho sức khoẻ|🥗|He eats healthy food.|Anh ấy ăn thực phẩm lành mạnh.
@@ -294,6 +343,10 @@ stay healthy|ph|giữ gìn sức khoẻ|💪|How does he stay healthy?|Anh ấy 
 do yoga|ph|tập yoga|🧘|She does yoga twice a week.|Cô ấy tập yoga hai lần một tuần.
 once a week|ph|một lần một tuần|1️⃣|He goes swimming once a week.|Anh ấy đi bơi một lần một tuần.
 twice a week|ph|hai lần một tuần|2️⃣|I play tennis twice a week.|Mình chơi quần vợt hai lần một tuần.
+eat vegetables|v+|ăn rau|🥦|He eats vegetables every day.|Bạn ấy ăn rau mỗi ngày.
+three times a week|r+|ba lần một tuần|num:3|She plays sports three times a week.|Bạn ấy chơi thể thao ba lần một tuần.
+lifestyle|n+|lối sống|🌿|My grandpa has a healthy lifestyle.|Ông mình có lối sống lành mạnh.
+do judo|v+|tập nhu đạo|🥋|They do judo twice a week.|Các bạn tập nhu đạo hai lần một tuần.
 % Hỏi cách giữ sức khoẻ và mức độ thường xuyên
 = How does he / she stay healthy? → He / She + động từ thêm S/ES.
 = How often does he / she + động từ? → every day / once / twice / three times a week.
@@ -307,7 +360,7 @@ twice a week|ph|hai lần một tuần|2️⃣|I play tennis twice a week.|Mình
 ? How does he ___ healthy?|stay|stays|staying|Sau does dùng stay.
 ? "Ba lần một tuần" là:|three times a week|third a week|three a week|three times a week.
 @ 15|Our health|Sức khoẻ của chúng mình|home|🤒 🦷 💊
-~ ache /eɪk/: headache, toothache, stomach ache
+~ Trọng âm câu hỏi: nhấn từ mang nghĩa. WHAT's the MATter? WHAT should I DO?
 headache|n|đau đầu|🤕|I have a headache.|Mình bị đau đầu.
 fever|n|sốt|🤒|She has a fever.|Bạn ấy bị sốt.
 sore throat|n|đau họng|🧣|He has a sore throat.|Bạn ấy bị đau họng.
@@ -316,6 +369,11 @@ toothache|n|đau răng|🦷|You have a toothache.|Bạn bị đau răng.
 have a rest|ph|nghỉ ngơi|🛌|You should have a rest.|Bạn nên nghỉ ngơi.
 take some medicine|ph|uống thuốc|💊|You should take some medicine.|Bạn nên uống thuốc.
 go to the doctor|ph|đi khám bác sĩ|👩‍⚕️|You should go to the doctor.|Bạn nên đi khám bác sĩ.
+tired|a+|mệt|😫|I'm tired. I need a rest.|Mình mệt. Mình cần nghỉ.
+go to the dentist|v+|đi khám răng|🪥|You should go to the dentist.|Bạn nên đi khám răng.
+drink warm water|v+|uống nước ấm|🍵|You should drink warm water.|Bạn nên uống nước ấm.
+regularly|r+|đều đặn|📅|Wash your hands regularly.|Hãy rửa tay thường xuyên.
+school clinic|n+|phòng y tế trường|🏥|Let's go to the school clinic.|Mình đến phòng y tế nhé.
 % Hỏi thăm bệnh và khuyên bảo
 = What's the matter? → I have a / an + bệnh.
 = You should + động từ. / You shouldn't + động từ.
@@ -329,7 +387,7 @@ go to the doctor|ph|đi khám bác sĩ|👩‍⚕️|You should go to the doctor
 ? She ___ a fever.|has|have|is|she has.
 ? He has a toothache. He ___ eat ice cream.|shouldn't|should|will|Đau răng không nên ăn kem.
 @ 16|Seasons and the weather|Các mùa và thời tiết|mountain|🌸 ☀️ 🍂
-~ Trọng âm: SUMmer, AUtumn, WINter
+~ Ngữ điệu câu kể: xuống giọng ở cuối câu ↘. It's cloudy in autumn. ↘
 spring|n|mùa xuân|🌸|It's warm in spring.|Mùa xuân trời ấm.
 summer|n|mùa hè|☀️|It's hot in summer.|Mùa hè trời nóng.
 autumn|n|mùa thu|🍂|It's cool in autumn.|Mùa thu trời mát.
@@ -338,6 +396,14 @@ dry|a|khô ráo|🏜️|The weather is dry in winter.|Mùa đông thời tiết 
 jumper|n|áo len|🧶|I wear a jumper in winter.|Mình mặc áo len vào mùa đông.
 jeans|n|quần bò|👖|She usually wears jeans.|Bạn ấy thường mặc quần bò.
 coat|n|áo khoác|🧥|He wears a coat in winter.|Anh ấy mặc áo khoác vào mùa đông.
+hot|a+|nóng|🥵|It's hot in summer.|Mùa hè trời nóng.
+cold|a+|lạnh|🥶|It's cold in winter.|Mùa đông trời lạnh.
+warm|a+|ấm áp|🌤️|It's warm in spring.|Mùa xuân trời ấm.
+cool|a+|mát mẻ|🍃|It's cool in autumn.|Mùa thu trời mát.
+trousers|n+|quần dài|👖|I wear trousers in winter.|Mùa đông mình mặc quần dài.
+blouse|n+|áo sơ mi nữ|👚|She wears a blouse in autumn.|Mùa thu bạn ấy mặc áo sơ mi.
+humid|a+|ẩm|💧|It's humid in the north in spring.|Mùa xuân miền Bắc trời ẩm.
+climate|n+|khí hậu|🌍|The climate in the south is warm.|Khí hậu miền Nam ấm áp.
 % Hỏi thời tiết theo mùa và trang phục
 = How is the weather in + mùa? → It's + tính từ.
 = What do you usually wear in + mùa? → I usually wear + trang phục.
@@ -351,7 +417,7 @@ coat|n|áo khoác|🧥|He wears a coat in winter.|Anh ấy mặc áo khoác vào
 ? It's ___ in summer.|hot|cold|snowy|Mùa hè nóng.
 ? I wear a coat ___ winter.|in|on|at|in + mùa.
 @ 17|Stories for children|Truyện kể cho trẻ em|forest|🦊 🐢 🐜
-~ Ngữ điệu kể chuyện: lên giọng khi liệt kê, xuống giọng khi kết câu
+~ Ngữ điệu câu hỏi Yes / No: lên giọng ở cuối câu ↗. Is this your storybook? ↗
 main character|n|nhân vật chính|⭐|The main character is a fox.|Nhân vật chính là một con cáo.
 ant|n|con kiến|🐜|The ant worked hard.|Con kiến làm việc chăm chỉ.
 grasshopper|n|con châu chấu|🦗|The grasshopper sang all day.|Con châu chấu hát cả ngày.
@@ -373,29 +439,35 @@ story|n|câu chuyện|📖|I like this story.|Mình thích câu chuyện này.
 ? The ant worked ___.|hard|hardly|harder than|work hard = làm việc chăm chỉ.
 ? How did the tortoise ___?|run|ran|runs|Sau did dùng run.
 @ 18|Means of transport|Phương tiện giao thông|road|🚲 🚕 ✈️
-~ Trọng âm: BIcycle, MOtorbike, UNderground
-bicycle|n|xe đạp|🚲|I got there by bicycle.|Mình đến đó bằng xe đạp.
-motorbike|n|xe máy|🏍️|We got there by motorbike.|Chúng mình đến đó bằng xe máy.
-taxi|n|xe taxi|🚕|They went by taxi.|Họ đi bằng taxi.
+~ Ngữ điệu câu hỏi Yes / No: lên giọng ở cuối câu ↗. Is it far from here? ↗
+bicycle|n|xe đạp|🚲|You can get there by bicycle.|Bạn đến đó bằng xe đạp được.
+motorbike|n|xe máy|🏍️|You can get to the bridge by motorbike.|Bạn đến cây cầu bằng xe máy được.
+taxi|n|xe taxi|🚕|We can go to the museum by taxi.|Chúng mình đi bảo tàng bằng taxi được.
 underground|n|tàu điện ngầm|🚇|She goes to work by underground.|Cô ấy đi làm bằng tàu điện ngầm.
-plane|n|máy bay|✈️|We went to Da Nang by plane.|Chúng mình đi Đà Nẵng bằng máy bay.
-coach|n|xe khách|🚌|I went to Sa Pa by coach.|Mình đi Sa Pa bằng xe khách.
-walk|v|đi bộ|🚶|Did you walk there?|Bạn đi bộ đến đó à?
-pagoda|n|ngôi chùa|🛕|We visited One Pillar Pagoda.|Chúng mình đã thăm chùa Một Cột.
-% Hỏi đã đi đâu và đi bằng gì
-= Where did you visit? → I visited + địa điểm.
-= How did you get there? → I got there by + phương tiện.
-+ Where did you visit last week? - I visited One Pillar Pagoda.|Tuần trước bạn thăm đâu? - Chùa Một Cột.
-+ How did you get there? - By taxi.|Bạn đến đó bằng gì? - Bằng taxi.
+plane|n|máy bay|✈️|You can get to Da Nang by plane.|Bạn đến Đà Nẵng bằng máy bay được.
+coach|n|xe khách|🚌|You can get to Sa Pa by coach.|Bạn đến Sa Pa bằng xe khách được.
+walk|v|đi bộ|🚶|It's near here. You can walk.|Chỗ đó gần đây. Bạn đi bộ được.
+pagoda|n|ngôi chùa|🛕|I want to visit One Pillar Pagoda.|Mình muốn thăm chùa Một Cột.
+means of transport|n+|phương tiện giao thông|🚦|What means of transport do you like?|Bạn thích phương tiện nào?
+Opera House|n+|Nhà hát Lớn|🎭|I want to visit the Opera House.|Mình muốn thăm Nhà hát Lớn.
+museum|n+|bảo tàng|🏛️|You can get to the museum by bus.|Bạn đến bảo tàng bằng xe buýt được.
+ferry|n+|phà|⛴️|You can get to the island by ferry.|Bạn ra đảo bằng phà được.
+explore|v+|khám phá|🔎|I want to explore the city.|Mình muốn khám phá thành phố.
+sunset|n+|hoàng hôn|🌇|Let's watch the sunset from the bridge.|Mình ngắm hoàng hôn từ trên cầu nhé.
+% Hỏi muốn thăm nơi nào và cách đi đến đó
+= Where do you want to visit? → I want to visit + địa điểm.
+= How can I get to + địa điểm? → You can get there by + phương tiện. / You can walk there.
++ Where do you want to visit? - I want to visit One Pillar Pagoda.|Bạn muốn thăm nơi nào? - Mình muốn thăm chùa Một Cột.
++ How can I get to the museum? - You can get there by taxi.|Mình đến bảo tàng bằng cách nào? - Bạn đi taxi được.
+* want to + động từ: I want to visit Dragon Bridge.
 * by + phương tiện, không có a / the: by bus, by plane.
-* Đi bộ là on foot (không dùng by).
-* get → got.
-? How did you ___ there? - By coach.|get|got|gets|Sau did dùng get.
-? We went to Hue ___ plane.|by|on|in|by + phương tiện.
-? I go to school ___ foot.|on|by|with|on foot = đi bộ.
+* Đi bộ là on foot hoặc dùng động từ walk (không nói by foot).
+? Where do you want ___ visit? - Dragon Bridge.|to|for|at|want to + động từ.
+? How ___ I get to Hoan Kiem Lake? - By bus.|can|am|is|How can I get to …? hỏi cách đi.
+? You can get to Hue ___ plane.|by|on|in|by + phương tiện.
 ? Phương tiện chạy dưới lòng đất là:|underground|taxi|motorbike|Underground = tàu điện ngầm.
 @ 19|Places of interest|Địa điểm tham quan|city|🗼 🏞️ 📸
-~ Trọng âm: atTRACtive, BEAUtiful, exCIting, PEACEful
+~ Ngữ điệu câu hỏi Wh-: xuống giọng ở cuối câu ↘. How far is it from here? ↘
 place of interest|n|địa điểm tham quan|📸|Ha Long Bay is a place of interest.|Vịnh Hạ Long là một địa điểm tham quan.
 attractive|a|hấp dẫn|🤩|The bridge is attractive.|Cây cầu rất hấp dẫn.
 beautiful|a|đẹp|🌺|The bay is beautiful.|Vịnh rất đẹp.
@@ -404,6 +476,10 @@ peaceful|a|yên bình|🕊️|The village is peaceful.|Ngôi làng yên bình.
 kilometre|n|ki-lô-mét|📏|It's about ten kilometres.|Khoảng mười ki-lô-mét.
 far|r|xa|🗺️|How far is it from here?|Từ đây đến đó bao xa?
 bridge|n|cây cầu|🌉|I like Dragon Bridge.|Mình thích cầu Rồng.
+fantastic|a+|tuyệt vời|👏|I think it's fantastic.|Mình thấy nơi đó tuyệt vời.
+walking street|n+|phố đi bộ|🚶|The walking street is near the lake.|Phố đi bộ ở gần hồ.
+centre|n+|trung tâm|🎯|It's far from the city centre.|Nơi đó xa trung tâm thành phố.
+a variety of|x+|nhiều loại|🍱|There is a variety of food here.|Ở đây có nhiều loại đồ ăn.
 % Hỏi ý kiến và khoảng cách
 = What do you think of + địa điểm? → I think it's + tính từ.
 = How far is it from + A + to + B? → It's about + số + kilometres.
@@ -417,7 +493,7 @@ bridge|n|cây cầu|🌉|I like Dragon Bridge.|Mình thích cầu Rồng.
 ? It's far ___ here to the beach.|from|of|by|from … to …
 ? Nơi yên tĩnh, thanh bình gọi là:|peaceful|exciting|noisy|Peaceful = yên bình.
 @ 20|Our summer holidays|Kì nghỉ hè của chúng mình|beach|🏖️ 🎶 🏊
-~ Trọng âm: hisTOric, ISland, FEStival
+~ Ngữ điệu câu hỏi Wh-: xuống giọng ở cuối câu ↘. What are you going to do? ↘
 eat seafood|ph|ăn hải sản|🦀|I'm going to eat seafood.|Mình sẽ ăn hải sản.
 join a music festival|ph|tham gia lễ hội âm nhạc|🎶|She's going to join a music festival.|Bạn ấy sẽ tham gia lễ hội âm nhạc.
 practise swimming|ph|tập bơi|🏊|I'm going to practise swimming.|Mình sẽ tập bơi.
@@ -426,6 +502,14 @@ bay|n|vịnh|🌊|We're going to visit Ha Long Bay.|Chúng mình sẽ thăm vị
 cave|n|hang động|🦇|They're going to visit a cave.|Họ sẽ thăm một hang động.
 island|n|hòn đảo|🏝️|I'm going to visit an island.|Mình sẽ thăm một hòn đảo.
 plan|n|kế hoạch|📝|What's your plan for this summer?|Kế hoạch hè này của bạn là gì?
+aquarium|n+|thuỷ cung|🐠|We're going to visit the aquarium.|Chúng mình sẽ đi thuỷ cung.
+join a music club|v+|tham gia câu lạc bộ âm nhạc|🎸|I'm going to join a music club.|Mình sẽ tham gia câu lạc bộ âm nhạc.
+go camping|v+|đi cắm trại|⛺|We're going to go camping.|Chúng mình sẽ đi cắm trại.
+visit an eco-farm|v+|thăm nông trại sinh thái|🐄|They're going to visit an eco-farm.|Các bạn sẽ thăm nông trại sinh thái.
+grow vegetables|v+|trồng rau|🥬|I'm going to grow vegetables with my grandma.|Mình sẽ trồng rau với bà.
+waterfall|n+|thác nước|💦|We're going to see a waterfall.|Chúng mình sẽ đi xem thác nước.
+take lessons|v+|học, tham gia lớp học|🎓|She's going to take swimming lessons.|Bạn ấy sẽ đi học bơi.
+foreign language|n+|ngoại ngữ|🈯|I'm going to learn a foreign language.|Mình sẽ học một ngoại ngữ.
 % Nói về kế hoạch hè (be going to)
 = Where are you going to visit this summer? → I'm going to visit + địa điểm.
 = What are you going to do this summer? → I'm going to + động từ.

@@ -8,6 +8,7 @@ fine|a|khoẻ, ổn|😊|I'm fine, thank you.|Mình khoẻ, cảm ơn bạn.
 thank you|x|cảm ơn|🙏|Thank you, Nam.|Cảm ơn Nam.
 how|r|như thế nào|🤔|How are you?|Bạn có khoẻ không?
 class|n+|lớp học|👩‍🏫|Hello, class.|Chào cả lớp.
+thanks|x+|cảm ơn|💐|I'm fine, thanks.|Mình khoẻ, cảm ơn bạn.
 % Chào hỏi và hỏi thăm sức khoẻ
 = Hello / Hi. I'm + tên.
 = How are you? → Fine, thank you.
@@ -26,11 +27,12 @@ class|n+|lớp học|👩‍🏫|Hello, class.|Chào cả lớp.
 name|n|tên|📛|What's your name?|Tên bạn là gì?
 my|x|của mình|🙆|My name's Linh.|Tên mình là Linh.
 your|x|của bạn|👉|Your name is nice.|Tên bạn thật hay.
-years old|ph|… tuổi|🎂|I'm eight years old.|Mình tám tuổi.
+years old|ph|… tuổi|🎈|I'm eight years old.|Mình tám tuổi.
 seven|x|số 7|7️⃣|I'm seven years old.|Mình bảy tuổi.
 eight|x|số 8|8️⃣|She's eight years old.|Bạn ấy tám tuổi.
 nine|x|số 9|9️⃣|My friend is nine.|Bạn mình chín tuổi.
 ten|x|số 10|🔟|I have ten pencils.|Mình có mười cây bút chì.
+birthday cake|n+|bánh sinh nhật|🎂|This is my birthday cake.|Đây là bánh sinh nhật của mình.
 % Hỏi tên và hỏi tuổi
 = What's your name? → My name's + tên.
 = How old are you? → I'm + số + years old.
@@ -44,7 +46,7 @@ ten|x|số 10|🔟|I have ten pencils.|Mình có mười cây bút chì.
 ? I'm eight ___ old.|years|year|name|Tám tuổi là số nhiều: eight years old.
 ? My name ___ Ben.|is|am|are|My name is + tên.
 @ 3|Our friends|Bạn bè của chúng mình|park|👫 👩‍🏫 😄
-~ th: this, that, they | y: yes, you, your
+~ th /ð/: that, this, they | th /θ/: thank, three, thirteen
 friend|n|bạn|👫|This is my friend.|Đây là bạn của mình.
 teacher|n|thầy giáo, cô giáo|👩‍🏫|That's my teacher.|Kia là cô giáo của mình.
 this|x|này, đây|👇|This is Tony.|Đây là Tony.
@@ -67,7 +69,7 @@ Ms|x|cô, bà|👩‍💼|That's Ms Hoa.|Kia là cô Hoa.
 ? Is this Ben? - No, it ___.|isn't|is|not|Trả lời không: No, it isn't.
 ? ___ Mr Long. (ở xa)|That's|This|Is|Người ở xa dùng That's.
 @ 4|Our bodies|Cơ thể của chúng mình|home|👂 👁️ 👃
-~ ea: ear, year | f: face, fine, friend
+~ air: hair, chair | ear: ear, year
 ear|n|cái tai|👂|Touch your ears!|Hãy chạm vào tai của bạn!
 eye|n|con mắt|👁️|Open your eyes!|Hãy mở mắt ra!
 face|n|khuôn mặt|🙂|This is my face.|Đây là khuôn mặt của mình.
@@ -89,7 +91,7 @@ open|v|mở|📖|Open your book!|Hãy mở sách ra!
 ? What's this? - It's ___ nose.|a|an|am|nose bắt đầu bằng n nên dùng a.
 ? Em dùng gì để nghe?|ears|eyes|hands|Ears là đôi tai.
 @ 5|My hobbies|Sở thích của mình|stage|🎨 🏊 💃
-~ s: singing, swimming | r: running, reading
+~ p: painting, pen, pet | r: running, reading, red
 hobby|n|sở thích|⭐|What's your hobby?|Sở thích của bạn là gì?
 cooking|n|nấu ăn|🧑‍🍳|I like cooking.|Mình thích nấu ăn.
 dancing|n|nhảy múa|💃|It's dancing.|Đó là nhảy múa.
@@ -111,7 +113,7 @@ swimming|n|bơi lội|🏊|I like swimming.|Mình thích bơi.
 ? ___ your hobby?|What's|How's|Who's|Hỏi sở thích: What's your hobby?
 ? swim thêm -ing là:|swimming|swiming|swimeing|Gấp đôi chữ m: swimming.
 @ 6|Our school|Trường học của chúng mình|school|🏫 📚 🎵
-~ g: gym (/dʒ/), go (/ɡ/) | m: music, computer
+~ pl: playground, play, please | cl: classroom, class, close
 school|n|trường học|🏫|This is our school.|Đây là trường của chúng mình.
 classroom|n|phòng học|🪑|Is this our classroom?|Đây là phòng học của chúng mình à?
 library|n|thư viện|📚|Let's go to the library.|Chúng mình đến thư viện đi.
@@ -120,6 +122,8 @@ playground|n|sân chơi|🛝|That's our playground.|Kia là sân chơi của ch�
 art room|n|phòng mĩ thuật|🎨|Is that our art room?|Kia là phòng mĩ thuật của chúng mình à?
 music room|n|phòng âm nhạc|🎵|Let's go to the music room.|Chúng mình đến phòng âm nhạc đi.
 computer room|n|phòng máy tính|💻|This is the computer room.|Đây là phòng máy tính.
+poster|n+|tấm áp phích|🖼️|This is a poster of our school.|Đây là tấm áp phích về trường mình.
+welcome|x+|chào mừng|🎉|Welcome to our school!|Chào mừng bạn đến trường mình!
 % Hỏi về phòng ở trường và rủ bạn đi
 = Is this / that our + nơi chốn? → Yes, it is. / No, it isn't.
 = Let's go to the + nơi chốn. → OK, let's go.
@@ -133,7 +137,7 @@ computer room|n|phòng máy tính|💻|This is the computer room.|Đây là phò
 ? Let's go ___ the gym.|to|at|in to|go to + nơi chốn.
 ? Nơi có nhiều sách để đọc là:|library|gym|playground|Library là thư viện.
 @ 7|Classroom instructions|Hiệu lệnh trong lớp|school|📖 🙋 🤫
-~ o: open, close, go | c: come, class
+~ sp: speak, sport, spell | st: stand, stop, story
 stand up|ph|đứng lên|🧍|Stand up, please!|Mời em đứng lên!
 sit down|ph|ngồi xuống|🪑|Sit down, please!|Mời em ngồi xuống!
 come in|ph|đi vào|🚪|May I come in?|Em vào lớp được không ạ?
@@ -142,6 +146,7 @@ open|v|mở|📖|Open your book, please!|Hãy mở sách ra!
 close|v|đóng, gập lại|📕|Close your book, please!|Hãy gập sách lại!
 speak English|ph|nói tiếng Anh|🗣️|May I speak English?|Em nói tiếng Anh được không ạ?
 ask a question|ph|đặt câu hỏi|❓|May I ask a question?|Em hỏi một câu được không ạ?
+read aloud|v+|đọc to|📢|Please read aloud.|Em hãy đọc to lên.
 % Yêu cầu và xin phép trong lớp
 = Động từ + …, please!
 = May I + động từ? → Yes, you can. / No, you can't.
@@ -155,7 +160,7 @@ ask a question|ph|đặt câu hỏi|❓|May I ask a question?|Em hỏi một câ
 ? ___ down, please!|Sit|Stand|Come|Ngồi xuống = Sit down.
 ? Trái nghĩa với open là:|close|come|stand|open (mở) ↔ close (đóng).
 @ 8|My school things|Đồ dùng học tập|school|✏️ 📏 🎒
-~ e: pen, pencil, desk | u: ruler, blue
+~ oo /ʊ/: book, look, notebook | a /eɪ/: eraser, table, paper
 book|n|quyển sách|📕|I have a book.|Mình có một quyển sách.
 eraser|n|cục tẩy|🧽|I have an eraser.|Mình có một cục tẩy.
 notebook|n|quyển vở|📓|Do you have a notebook?|Bạn có quyển vở không?
@@ -177,7 +182,7 @@ school bag|n|cặp sách|🎒|I have a school bag.|Mình có một cái cặp s�
 ? Do you have a ruler? - No, I ___.|don't|do|not|Trả lời không: No, I don't.
 ? Em kẻ đường thẳng bằng gì?|a ruler|an eraser|a notebook|Ruler là thước kẻ.
 @ 9|Colours|Màu sắc|stage|🔴 🔵 🟡
-~ b: blue, black, brown | gr: green, great
+~ bl: blue, black, blackboard | br: brown, bread, brother
 red|a|màu đỏ|🔴|It's red.|Nó màu đỏ.
 blue|a|màu xanh dương|🔵|My bag is blue.|Cặp của mình màu xanh dương.
 yellow|a|màu vàng|🟡|They're yellow.|Chúng màu vàng.
@@ -199,7 +204,7 @@ brown|a|màu nâu|🟤|The desk is brown.|Cái bàn màu nâu.
 ? The pens ___ black.|are|is|be|Nhiều cây bút dùng are.
 ? Quả chuối chín màu gì?|yellow|blue|black|Yellow là màu vàng.
 @ 10|Break time activities|Giờ ra chơi|sport|🏸 ♟️ 🏀
-~ ch: chess, chair | v: volleyball, very
+~ f: football, fine, friend | v: volleyball, very, five
 break time|n|giờ ra chơi|⏰|I play chess at break time.|Mình chơi cờ vào giờ ra chơi.
 badminton|n|cầu lông|🏸|I play badminton.|Mình chơi cầu lông.
 basketball|n|bóng rổ|🏀|I play basketball at break time.|Mình chơi bóng rổ vào giờ ra chơi.
@@ -208,6 +213,7 @@ football|n|bóng đá|⚽|I play football with Nam.|Mình đá bóng cùng Nam.
 table tennis|n|bóng bàn|🏓|I play table tennis.|Mình chơi bóng bàn.
 volleyball|n|bóng chuyền|🏐|We play volleyball.|Chúng mình chơi bóng chuyền.
 word puzzles|n|trò chơi ô chữ|🧩|I do word puzzles.|Mình chơi giải ô chữ.
+chat|v+|trò chuyện|💬|I chat with my friends at break time.|Giờ ra chơi mình trò chuyện với bạn.
 % Hỏi bạn làm gì vào giờ ra chơi
 = What do you do at break time?
 = I play + môn thể thao / trò chơi.
@@ -221,7 +227,7 @@ word puzzles|n|trò chơi ô chữ|🧩|I do word puzzles.|Mình chơi giải ô
 ? What ___ you do at break time?|do|are|is|What do you do …?
 ? Trò chơi cần suy nghĩ trên bàn cờ là:|chess|football|volleyball|Chess là cờ vua.
 @ 11|My family|Gia đình mình|home|👨‍👩‍👧‍👦 👦 👧
-~ th: mother, father, brother | w: who (/h/), white
+~ o /əʊ/: old, go, nose | ure /ʊə/: sure
 family|n|gia đình|👨‍👩‍👧‍👦|This is my family.|Đây là gia đình mình.
 father|n|bố|👨|This is my father.|Đây là bố mình.
 mother|n|mẹ|👩|That's my mother.|Kia là mẹ mình.
@@ -230,6 +236,13 @@ sister|n|chị gái, em gái|👧|She's my sister.|Em ấy là em gái mình.
 who|x|ai|🕵️|Who's this?|Đây là ai?
 twelve|x|số 12|num:12|My brother is twelve.|Anh mình 12 tuổi.
 twenty|x|số 20|num:20|My sister is twenty.|Chị mình 20 tuổi.
+thirteen|n+|mười ba|num:13|She's thirteen years old.|Chị ấy mười ba tuổi.
+fourteen|n+|mười bốn|num:14|He's fourteen years old.|Anh ấy mười bốn tuổi.
+fifteen|n+|mười lăm|num:15|My sister is fifteen years old.|Chị mình mười lăm tuổi.
+sixteen|n+|mười sáu|num:16|My brother is sixteen years old.|Anh mình mười sáu tuổi.
+seventeen|n+|mười bảy|num:17|She's seventeen years old.|Chị ấy mười bảy tuổi.
+eighteen|n+|mười tám|num:18|He's eighteen years old.|Anh ấy mười tám tuổi.
+nineteen|n+|mười chín|num:19|She's nineteen years old.|Chị ấy mười chín tuổi.
 % Hỏi về người thân và tuổi
 = Who's this / that? → It's my + người thân.
 = How old is he / she? → He's / She's + số + years old.
@@ -243,7 +256,7 @@ twenty|x|số 20|num:20|My sister is twenty.|Chị mình 20 tuổi.
 ? How old ___ she?|is|are|am|she đi với is.
 ? 12 đọc là:|twelve|twenty|two|12 = twelve.
 @ 12|Jobs|Nghề nghiệp|city|👩‍⚕️ 👨‍🌾 👨‍🍳
-~ d: doctor, driver | er: farmer, singer, worker
+~ er: mother, father, worker | or: doctor, actor, tailor
 job|n|nghề nghiệp|💼|What's his job?|Nghề của chú ấy là gì?
 cook|n|đầu bếp|👨‍🍳|He's a cook.|Chú ấy là đầu bếp.
 doctor|n|bác sĩ|👨‍⚕️|My father is a doctor.|Bố mình là bác sĩ.
@@ -265,7 +278,7 @@ worker|n|công nhân|👷|He's a worker.|Chú ấy là công nhân.
 ? Is she a singer? - No, she ___.|isn't|is|not|Trả lời không: No, she isn't.
 ? Người chữa bệnh là:|doctor|driver|cook|Doctor là bác sĩ.
 @ 13|My house|Ngôi nhà của mình|home|🏠 🛋️ 💡
-~ th: bathroom | ch: kitchen, chair
+~ ou /aʊ/: house, mouse, mouth | ow /aʊ/: brown, cow, now
 house|n|ngôi nhà|🏠|This is my house.|Đây là nhà mình.
 bathroom|n|phòng tắm|🛁|Where's the bathroom?|Phòng tắm ở đâu?
 bedroom|n|phòng ngủ|🛏️|The bedroom is there.|Phòng ngủ ở kia.
@@ -287,8 +300,8 @@ table|n|cái bàn|🍽️|The table is in the kitchen.|Cái bàn ở trong bếp
 ? Where's the bathroom? - ___ there.|It's|They're|I'm|Một phòng: It's.
 ? Em nấu ăn ở đâu?|kitchen|bedroom|bathroom|Kitchen là nhà bếp.
 @ 14|My bedroom|Phòng ngủ của mình|home|🛏️ 🪟 🧸
-~ b: bed, big | w: window, water
-room|n|căn phòng|🚪|My room is small.|Phòng mình nhỏ.
+~ oo /uː/: room, school, zoo | oo /ɔː/: door, floor
+room|n|căn phòng|🏠|My room is small.|Phòng mình nhỏ.
 bed|n|cái giường|🛏️|There's a bed in the room.|Có một cái giường trong phòng.
 desk|n|bàn học|📚|There's a desk in the room.|Có một cái bàn học trong phòng.
 window|n|cửa sổ|🪟|There are two windows.|Có hai cái cửa sổ.
@@ -296,6 +309,7 @@ big|a|to, lớn|🐘|The bed is big.|Cái giường to.
 small|a|nhỏ|🐜|The door is small.|Cái cửa nhỏ.
 new|a|mới|✨|The desk is new.|Cái bàn học mới.
 old|a|cũ|🕰️|The chairs are old.|Mấy cái ghế cũ.
+door|n+|cửa ra vào|🚪|The door is big.|Cửa ra vào to.
 % Tả căn phòng
 = There's a + một vật + in the room.
 = There are + số + nhiều vật + in the room.
@@ -310,7 +324,7 @@ old|a|cũ|🕰️|The chairs are old.|Mấy cái ghế cũ.
 ? Trái nghĩa với big là:|small|new|old|big ↔ small.
 ? The chairs ___ new.|are|is|be|chairs số nhiều dùng are.
 @ 15|At the dining table|Bên bàn ăn|kitchen|🍚 🥚 🧃
-~ br: bread, brother | e: egg, desk
+~ ea /e/: bread, head, breakfast | ea /iː/: meat, tea, eat
 bread|n|bánh mì|🍞|Would you like some bread?|Bạn dùng chút bánh mì nhé?
 rice|n|cơm, gạo|🍚|I'd like some rice.|Cho mình ít cơm.
 egg|n|quả trứng|🥚|Would you like some eggs?|Bạn dùng trứng nhé?
@@ -319,6 +333,12 @@ meat|n|thịt|🥩|Would you like some meat?|Bạn dùng chút thịt nhé?
 juice|n|nước ép|🧃|I'd like some juice.|Cho mình ít nước ép.
 milk|n|sữa|🥛|Would you like some milk?|Bạn uống sữa nhé?
 water|n|nước|💧|I'd like some water.|Cho mình ít nước.
+chicken|n+|thịt gà|🍗|I'd like some chicken.|Mình muốn ăn thịt gà.
+bean|n+|hạt đậu|🫘|Would you like some beans?|Bạn ăn chút đậu nhé?
+dining table|n+|bàn ăn|🍽️|There's some fish on the dining table.|Trên bàn ăn có món cá.
+food|n+|đồ ăn|🍱|I like this food.|Mình thích món này.
+drink|n+|đồ uống|🥤|What drink would you like?|Bạn muốn đồ uống nào?
+healthy|a+|tốt cho sức khoẻ|💪|Rice and fish are healthy.|Cơm và cá tốt cho sức khoẻ.
 % Mời và nói món mình muốn
 = Would you like some + đồ ăn? → Yes, please. / No, thanks.
 = What would you like to eat / drink? → I'd like some + đồ ăn.
@@ -332,7 +352,7 @@ water|n|nước|💧|I'd like some water.|Cho mình ít nước.
 ? I'd like ___ rice.|some|a|an|Cơm không đếm được: some rice.
 ? Would you like some fish? - No, ___.|thanks|please|yes|Từ chối: No, thanks.
 @ 16|My pets|Thú cưng của mình|home|🐱 🐶 🐰
-~ a: cat, parrot | o: dog, goldfish
+~ o /ɒ/: dog, doll, clock | o /əʊ/: goldfish, go, old
 pet|n|thú cưng|🐾|Do you have any pets?|Bạn có nuôi thú cưng không?
 bird|n|con chim|🐦|I have two birds.|Mình có hai con chim.
 cat|n|con mèo|🐱|My cat is white.|Con mèo của mình màu trắng.
@@ -354,7 +374,7 @@ many|x|nhiều|🔢|I have many birds.|Mình có nhiều chim.
 ? I have three ___.|birds|bird|a bird|Ba con thì thêm s.
 ? Con vật nào biết bắt chước tiếng người?|parrot|rabbit|goldfish|Parrot là con vẹt.
 @ 17|Our toys|Đồ chơi của chúng mình|party|🧸 🚂 ✈️
-~ t: toy, teddy, train | pl: plane, play
+~ i /aɪ/: kite, bike, like | oy /ɔɪ/: toy, boy
 toy|n|đồ chơi|🪀|He has many toys.|Bạn ấy có nhiều đồ chơi.
 bus|n|xe buýt|🚌|She has a bus.|Bạn ấy có một chiếc xe buýt.
 kite|n|con diều|🪁|They have three kites.|Các bạn ấy có ba con diều.
@@ -363,6 +383,9 @@ ship|n|tàu thuỷ|🚢|They have a ship.|Các bạn ấy có một chiếc tàu
 teddy bear|n|gấu bông|🧸|She has a teddy bear.|Bạn ấy có một chú gấu bông.
 train|n|tàu hoả|🚂|He has a train.|Bạn ấy có một đoàn tàu hoả.
 truck|n|xe tải|🚚|They have two trucks.|Các bạn ấy có hai chiếc xe tải.
+car|n+|ô tô đồ chơi|🚗|He has a red car.|Bạn ấy có ô tô màu đỏ.
+doll|n+|búp bê|🪆|She has a new doll.|Bạn ấy có búp bê mới.
+game|n+|trò chơi|🎲|They have a fun game.|Các bạn có một trò chơi vui.
 % Nói bạn khác có đồ chơi gì
 = He / She has + đồ chơi.
 = They have + đồ chơi.
@@ -376,7 +399,7 @@ truck|n|xe tải|🚚|They have two trucks.|Các bạn ấy có hai chiếc xe t
 ? He has two ___.|trucks|truck|a truck|Hai chiếc thêm s.
 ? Cái gì bay trên trời?|a plane|a ship|a train|Plane là máy bay.
 @ 18|Playing and doing|Chơi và làm|stage|📺 🎧 📖
-~ ing: singing, reading | w: watching, writing
+~ n: listen, pen, sun | ng /ŋ/: singing, long, king
 drawing a picture|ph|đang vẽ tranh|🎨|I'm drawing a picture.|Mình đang vẽ tranh.
 listening to music|ph|đang nghe nhạc|🎧|She's listening to music.|Bạn ấy đang nghe nhạc.
 reading|v|đang đọc|📖|He's reading.|Bạn ấy đang đọc sách.
@@ -385,6 +408,7 @@ watching TV|ph|đang xem ti vi|📺|He's watching TV.|Bạn ấy đang xem ti vi
 writing|v|đang viết|✍️|She's writing.|Bạn ấy đang viết.
 dancing|v|đang nhảy múa|💃|I'm dancing.|Mình đang nhảy.
 playing basketball|ph|đang chơi bóng rổ|🏀|He's playing basketball.|Bạn ấy đang chơi bóng rổ.
+activity|n+|hoạt động|🎯|What's your favourite activity?|Hoạt động bạn thích nhất là gì?
 % Hỏi ai đó đang làm gì
 = What are you doing? → I'm + V-ing.
 = What's he / she doing? → He's / She's + V-ing.
@@ -398,7 +422,7 @@ playing basketball|ph|đang chơi bóng rổ|🏀|He's playing basketball.|Bạn
 ? What's ___ doing? - He's singing.|he|she|you|Trả lời He's nên hỏi he.
 ? She ___ watching TV.|is|are|am|she đi với is.
 @ 19|Outdoor activities|Hoạt động ngoài trời|park|🚴 ⛸️ 🪁
-~ sk: skating, skipping | c: cycling (/s/)
+~ pl: playing, plane, please | fl: flying, flower, floor
 cycling|v|đang đạp xe|🚴|They're cycling.|Các bạn ấy đang đạp xe.
 flying kites|ph|đang thả diều|🪁|They're flying kites.|Các bạn ấy đang thả diều.
 running|v|đang chạy|🏃|He's running in the park.|Bạn ấy đang chạy trong công viên.
@@ -407,6 +431,9 @@ skipping|v|đang nhảy dây|🤸|They're skipping.|Các bạn ấy đang nhảy
 walking|v|đang đi bộ|🚶|He's walking.|Bạn ấy đang đi bộ.
 playing badminton|ph|đang chơi cầu lông|🏸|They're playing badminton.|Các bạn ấy đang chơi cầu lông.
 park|n|công viên|🌳|We are in the park.|Chúng mình đang ở công viên.
+outdoor activity|n+|hoạt động ngoài trời|🏕️|I like outdoor activities.|Mình thích các hoạt động ngoài trời.
+painting|v+|tô màu, vẽ tranh|🎨|She's painting in the park.|Bạn ấy đang vẽ trong công viên.
+whisper|v+|nói thầm|🤫|Shh! Whisper, please.|Suỵt! Nói thầm thôi nhé.
 % Hỏi nhiều người đang làm gì
 = What are they doing? → They're + V-ing.
 = He's / She's + V-ing.
@@ -420,7 +447,7 @@ park|n|công viên|🌳|We are in the park.|Chúng mình đang ở công viên.
 ? He's ___ in the park.|running|runing|run|run gấp đôi n: running.
 ? ___ cycling. (Nam và Ben)|They're|He's|I'm|Hai bạn là They're.
 @ 20|At the zoo|Ở sở thú|forest|🐘 🦚 🐯
-~ m: monkey, many | cl: climbing, class
+~ a /æ/: parrot, cat, hat | a /ɑː/: dancing, class, father
 elephant|n|con voi|🐘|I can see an elephant.|Mình nhìn thấy một con voi.
 horse|n|con ngựa|🐴|I can see a horse.|Mình nhìn thấy một con ngựa.
 monkey|n|con khỉ|🐒|The monkey is swinging.|Con khỉ đang đu dây.
@@ -429,6 +456,8 @@ tiger|n|con hổ|🐯|I can see a tiger.|Mình nhìn thấy một con hổ.
 climbing|v|đang trèo|🧗|The monkey is climbing the tree.|Con khỉ đang trèo cây.
 counting|v|đang đếm|🔢|The parrot is counting.|Con vẹt đang đếm.
 swinging|v|đang đu đưa|🌴|It's swinging.|Nó đang đu đưa.
+zoo|n+|sở thú|🦁|We are at the zoo.|Chúng mình đang ở sở thú.
+animal|n+|con vật|🐾|I like animals.|Mình thích các con vật.
 % Nói về động vật ở sở thú
 = What can you see? → I can see a / an + con vật.
 = What's the + con vật + doing? → It's + V-ing.

@@ -1,0 +1,616 @@
+# Lớp 3
+@0
+D Đếm từ 1 đến 10 cùng cô giáo.
+Ms Hoa: Let's count! One, two, three.|Chúng ta cùng đếm nào! Một, hai, ba.
+Minh: Four, five, six.|Bốn, năm, sáu.
+Lucy: Seven, eight, nine.|Bảy, tám, chín.
+Ms Hoa: Ten! Well done!|Mười! Giỏi lắm!
+? Sau số six là số nào?|seven|five|nine|Six, seven: sáu, bảy.
+? "Eight" là số mấy?|8|6|10|Eight là 8.
+C The alphabet|Bảng chữ cái
+A, B, C, D, E, F, G,|A, B, C, D, E, F, G,
+H, I, J, K, L, M, N, O, P,|H, I, J, K, L, M, N, O, P,
+Q, R, S and T, U, V,|Q, R, S và T, U, V,
+W, X, Y, Z. Sing with me!|W, X, Y, Z. Hát cùng mình!
+J Đố chữ, đố số|Viết các chữ cái và số 1–10 ra thẻ giấy.|Úp thẻ xuống, mỗi lượt lật một thẻ.|Đọc to chữ hoặc số vừa lật.
+@1
+D Ngày đầu tiên ở lớp mới.
+Ben: Hello. I'm Ben.|Xin chào. Mình là Ben.
+Mai: Hi, Ben. I'm Mai.|Chào Ben. Mình là Mai.
+Ben: This is Lucy.|Đây là Lucy.
+Mai: Hello, Lucy!|Chào Lucy!
+? Có mấy bạn trong đoạn hội thoại?|3|2|4|Ben, Mai và Lucy.
+D Gặp cô giáo ở cổng trường.
+Mai: Hello, Ms Hoa. How are you?|Em chào cô Hoa. Cô có khoẻ không ạ?
+Ms Hoa: Fine, thank you. And you?|Cô khoẻ, cảm ơn em. Còn em?
+Mai: Fine, thank you. Goodbye, Ms Hoa.|Em khoẻ, cảm ơn cô. Em chào cô ạ.
+Ms Hoa: Bye, Mai.|Chào em, Mai.
+? Cô Hoa có khoẻ không?|Có, cô khoẻ|Không, cô mệt|Cô không nói|Cô nói "Fine, thank you."
+R My first day|Ngày đầu tiên của mình
+Hello! I'm Mai. I'm in Class 3A.|Xin chào! Mình là Mai. Mình học lớp 3A.
+Ben and Lucy are in my class, too. "How are you?" says Ben. "Fine, thank you," I say. It is a good day!|Ben và Lucy cũng học lớp mình. "Bạn khoẻ không?" Ben hỏi. "Mình khoẻ, cảm ơn bạn," mình nói. Hôm nay là một ngày vui!
+? What class is Mai in?|Class 3A|Class 3B|Class 4A|Mai học lớp 3A.
+? Who says "How are you?"|Ben|Lucy|Mai|Ben hỏi thăm Mai.
+L Nam gọi điện cho Lucy.
+Nam: Hi, Lucy. It's Nam.
+Lucy: Hello, Nam. How are you?
+Nam: Fine, thanks. And you?
+Lucy: Fine, thank you. Bye, Nam.
+? Ai đang nói chuyện với Nam?|Lucy|Mai|Ben|Nam chào "Hi, Lucy".
+? Cuối cùng Lucy nói gì?|Bye, Nam.|Hello, Nam.|Hi, Ben.|Bye là tạm biệt.
+W Viết lời chào làm quen.
+Hello. I'm Minh. I'm in Class 3B. How are you?
+/ How are you?|Bạn có khoẻ không?
+/ I'm fine, thank you.|Mình khoẻ, cảm ơn bạn.
+J Thẻ tên của em|Cắt một tấm thẻ và viết tên em.|Trang trí bằng hình em thích.|Đeo thẻ và chào: Hello. I'm …
+@2
+D Hai bạn mới làm quen.
+Lucy: What's your name?|Bạn tên là gì?
+Nam: My name's Nam.|Mình tên là Nam.
+Lucy: Hi, Nam. My name's Lucy.|Chào Nam. Mình tên là Lucy.
+Nam: Nice name!|Tên hay quá!
+? Lucy hỏi Nam điều gì?|Tên|Tuổi|Lớp|What's your name? hỏi tên.
+D Hỏi tuổi nhau.
+Nam: How old are you, Lucy?|Bạn mấy tuổi, Lucy?
+Lucy: I'm eight years old. And you?|Mình tám tuổi. Còn bạn?
+Nam: I'm nine years old.|Mình chín tuổi.
+Lucy: Oh, my brother is nine, too.|Ồ, anh mình cũng chín tuổi.
+? How old is Lucy?|Eight|Nine|Ten|Lucy nói "I'm eight years old".
+R My birthday|Sinh nhật mình
+Hi. My name's Bill. Today is my birthday. I'm nine years old.|Chào bạn. Mình tên là Bill. Hôm nay là sinh nhật mình. Mình chín tuổi.
+I have a big birthday cake. My friend Mary is here. She is eight years old.|Mình có một cái bánh sinh nhật to. Bạn Mary của mình cũng ở đây. Bạn ấy tám tuổi.
+? How old is Bill?|Nine|Eight|Seven|I'm nine years old.
+? What does Bill have?|A birthday cake|A school bag|A ball|Bánh sinh nhật to.
+L Cô giáo hỏi học sinh mới.
+Ms Hoa: Hello. What's your name?
+Linh: My name's Linh.
+Ms Hoa: How old are you, Linh?
+Linh: I'm ten years old.
+? What's the girl's name?|Linh|Mai|Lucy|My name's Linh.
+? How old is she?|Ten|Seven|Nine|I'm ten years old.
+W Giới thiệu tên và tuổi.
+Hello. My name's Mai. I'm eight years old.
+/ What's your name?|Tên bạn là gì?
+/ I'm eight years old.|Mình tám tuổi.
+J Bảng tên và tuổi|Kẻ bảng hai cột: Name và Age.|Hỏi năm bạn: What's your name? How old are you?|Điền vào bảng rồi đọc cho cả lớp nghe.
+@3
+D Ben giới thiệu bạn với Mai.
+Ben: Mai, this is Bill.|Mai ơi, đây là Bill.
+Mai: Hello, Bill.|Chào Bill.
+Ben: And that's Mary.|Còn kia là Mary.
+Mai: Hi, Mary! Come and play.|Chào Mary! Lại đây chơi nào.
+? Ben giới thiệu mấy bạn?|2|1|3|Bill và Mary.
+D Nhìn ảnh lớp.
+Lucy: Is this your teacher, Minh?|Đây là thầy giáo của bạn à, Minh?
+Minh: Yes, it is. It's Mr Long.|Đúng rồi. Đó là thầy Long.
+Lucy: Is that Nam?|Kia có phải Nam không?
+Minh: No, it isn't. It's Ben.|Không phải. Đó là Ben.
+? Who is the teacher?|Mr Long|Ben|Nam|It's Mr Long.
+R My friends|Bạn của mình
+This is my friend Lucy. That is my friend Ben. We are in Class 3A.|Đây là bạn Lucy của mình. Kia là bạn Ben. Chúng mình học lớp 3A.
+Our teacher is Ms Hoa. Is that Mr Long? Yes, it is. He is a teacher, too.|Cô giáo của chúng mình là cô Hoa. Kia có phải thầy Long không? Đúng rồi. Thầy cũng là giáo viên.
+? Who is the teacher of Class 3A?|Ms Hoa|Mr Long|Lucy|Our teacher is Ms Hoa.
+? Who is Ben?|A friend|A teacher|A brother|That is my friend Ben.
+L Ở sân trường, Linh hỏi Bill.
+Linh: Is that Ms Hoa?
+Bill: No, it isn't. It's Ms Lan.
+Linh: Is that your friend?
+Bill: Yes, it is. It's Minh.
+? Người đầu tiên là ai?|Cô Lan|Cô Hoa|Thầy Long|It's Ms Lan.
+? Bill's friend is …|Minh|Nam|Ben|It's Minh.
+W Giới thiệu bạn và thầy cô.
+This is my friend Nam. That is my teacher, Ms Hoa.
+/ Is this your friend?|Đây là bạn của bạn à?
+/ That is my teacher.|Kia là cô giáo của mình.
+J Khung ảnh tình bạn|Vẽ hoặc dán ảnh hai người bạn.|Viết tên mỗi bạn bên dưới.|Giới thiệu: This is … That's …
+@4
+D Trò chơi đoán bộ phận khuôn mặt.
+Mary: What's this?|Đây là gì?
+Bill: It's an eye.|Đó là con mắt.
+Mary: And what's this?|Còn đây là gì?
+Bill: It's a nose. A big nose!|Đó là cái mũi. Mũi to quá!
+? Bộ phận đầu tiên là gì?|👁️|👃|👂|It's an eye.
+D Đi khám bác sĩ.
+Doctor: Open your mouth!|Cháu há miệng ra nào!
+Minh: Ahhh!|Aaaa!
+Doctor: Good. Now touch your ear.|Tốt. Giờ chạm vào tai nhé.
+Minh: Here it is.|Đây ạ.
+? What does Minh open?|His mouth|His eyes|His book|Open your mouth!
+R My robot|Rô-bốt của mình
+This is my robot, Rob. He has a big face and small ears. He has two red eyes and a long nose.|Đây là rô-bốt Rob của mình. Nó có khuôn mặt to và đôi tai nhỏ. Nó có hai mắt đỏ và cái mũi dài.
+"Open your mouth, Rob!" I say. Rob opens his mouth and sings!|"Há miệng ra nào, Rob!" mình nói. Rob há miệng và hát!
+? What colour are the robot's eyes?|Red|Blue|Green|Two red eyes.
+? What does Rob do?|He sings.|He runs.|He sleeps.|Rob opens his mouth and sings.
+L Cô giáo dạy bài thể dục.
+Ms Hoa: Touch your hair!
+Nam: OK. My hair.
+Ms Hoa: Good! Now touch your hands.
+Nam: Like this?
+Ms Hoa: Yes! Very good.
+? Cô bảo chạm vào đâu trước?|Tóc|Tay|Miệng|Touch your hair!
+? Sau đó chạm vào đâu?|Tay|Tai|Mũi|Touch your hands.
+W Viết về khuôn mặt của em.
+This is my face. This is my nose. These are my eyes.
+/ Open your mouth, please.|Bạn hãy há miệng ra.
+/ What's this? It's an ear.|Đây là gì? Là cái tai.
+J Mặt nạ vui nhộn|Vẽ khuôn mặt lên đĩa giấy.|Dán tóc, mắt, mũi, miệng, tai.|Chỉ từng phần và nói: It's a … / an …
+@5
+D Nói về sở thích.
+Lucy: What's your hobby?|Sở thích của bạn là gì?
+Minh: It's swimming.|Là bơi lội.
+Lucy: Great! It's my hobby, too.|Tuyệt! Mình cũng thích thế.
+Minh: Let's swim on Sunday.|Chủ nhật mình đi bơi nhé.
+? What's Minh's hobby?|Swimming|Running|Singing|It's swimming.
+D Trong giờ vẽ.
+Ben: I like drawing. And you, Mai?|Mình thích vẽ. Còn bạn, Mai?
+Mai: I like singing.|Mình thích hát.
+Ben: You sing and I draw!|Bạn hát, mình vẽ nhé!
+Mai: OK. La, la, la!|Được. La, la, la!
+? Mai likes …|singing|drawing|cooking|I like singing.
+R My family's hobbies|Sở thích của nhà mình
+I'm Linh. I like painting. My mother likes cooking. Her cakes are very good.|Mình là Linh. Mình thích tô màu. Mẹ mình thích nấu ăn. Bánh của mẹ rất ngon.
+My brother likes running. My father likes dancing. He is funny!|Anh mình thích chạy bộ. Bố mình thích nhảy. Bố vui tính lắm!
+? Who likes cooking?|Linh's mother|Linh's father|Linh's brother|My mother likes cooking.
+? What does Linh's father like?|Dancing|Running|Painting|My father likes dancing.
+L Phỏng vấn ở câu lạc bộ.
+Teacher: Hello, Nam. What's your hobby?
+Nam: It's running. I like running in the park.
+Teacher: And you, Mary?
+Mary: I like dancing.
+? What's Nam's hobby?|Running|Dancing|Drawing|It's running.
+? Mary likes …|dancing|running|cooking|I like dancing.
+W Viết về sở thích của em.
+My name's Mai. My hobby is singing. I like dancing, too.
+/ What's your hobby?|Sở thích của bạn là gì?
+/ I like painting.|Mình thích tô màu.
+J Góc sở thích|Vẽ em đang làm điều em thích.|Viết: My hobby is … I like …|Dán tranh lên tường và kể cho bạn nghe.
+@6
+D Bạn mới hỏi đường trong trường.
+Mary: Is this our classroom?|Đây là lớp mình à?
+Nam: Yes, it is.|Đúng rồi.
+Mary: Is that our library?|Kia là thư viện trường mình à?
+Nam: No, it isn't. It's our gym.|Không phải. Đó là phòng thể dục.
+? "That" là nơi nào?|Phòng thể dục|Thư viện|Lớp học|It's our gym.
+D Rủ nhau trong giờ nghỉ.
+Bill: Let's go to the playground.|Mình ra sân chơi đi.
+Linh: OK, let's go.|Được, đi thôi.
+Bill: Oh, it's raining!|Ôi, trời mưa rồi!
+Linh: Let's go to the library.|Vậy mình đến thư viện đi.
+? Cuối cùng hai bạn đi đâu?|Thư viện|Sân chơi|Phòng nhạc|Let's go to the library.
+R Welcome to our school|Chào mừng đến trường mình
+Hello! Welcome to our school. This is our classroom. It's big. That's our library. I like books.|Xin chào! Chào mừng bạn đến trường mình. Đây là lớp học. Lớp rộng lắm. Kia là thư viện. Mình thích sách.
+Do you like singing? Let's go to the music room!|Bạn thích hát không? Mình đến phòng âm nhạc đi!
+? What is big?|The classroom|The library|The music room|This is our classroom. It's big.
+? Where do they go to sing?|The music room|The gym|The art room|Let's go to the music room!
+L Tham quan trường.
+Lucy: Is this our art room?
+Minh: Yes, it is.
+Lucy: Is that our computer room?
+Minh: No, it isn't. It's our music room. Let's go!
+? Phòng thứ nhất là phòng gì?|Phòng mĩ thuật|Phòng tin học|Phòng nhạc|Is this our art room? – Yes, it is.
+? Phòng thứ hai là phòng gì?|Phòng nhạc|Phòng tin học|Thư viện|It's our music room.
+W Giới thiệu trường em.
+This is our school. This is our library. That is our playground.
+/ Let's go to the gym.|Mình đến phòng thể dục đi.
+/ Is this our school?|Đây là trường mình à?
+J Áp phích trường em|Vẽ trường em lên khổ giấy lớn.|Ghi tên các phòng bằng tiếng Anh.|Giới thiệu: This is our … Welcome!
+@7
+D Vào lớp học.
+Ms Hoa: Good morning. Sit down, please!|Chào các em. Mời các em ngồi xuống!
+Class: Good morning, Ms Hoa.|Chúng em chào cô Hoa ạ.
+Ms Hoa: Open your books, please!|Các em mở sách ra nhé!
+Ben: Yes, Ms Hoa.|Vâng, thưa cô.
+? Cô bảo mở gì?|Sách|Cửa|Cặp|Open your books, please!
+D Xin phép cô giáo.
+Lucy: May I go out, please?|Em xin phép ra ngoài được không ạ?
+Ms Hoa: Yes, you can.|Được, em ra đi.
+Nam: May I open the window?|Em mở cửa sổ được không ạ?
+Ms Hoa: No, you can't. It's cold.|Không được. Trời lạnh lắm.
+? May Nam open the window?|No, he can't.|Yes, he can.|Yes, she can.|Cô nói "No, you can't."
+R Our class rules|Nội quy lớp mình
+In our class, we stand up and say "Good morning" to the teacher.|Trong lớp, chúng mình đứng lên và chào cô "Good morning".
+We say "May I come in?" and "May I speak?" We don't chat in class. We listen, read aloud and learn.|Chúng mình nói "May I come in?" và "May I speak?" Chúng mình không nói chuyện riêng. Chúng mình lắng nghe, đọc to và học bài.
+? What do they say to come in?|May I come in?|Sit down, please!|Close the book!|Xin vào lớp: May I come in?
+? In class, they don't …|chat|listen|read|We don't chat in class.
+L Một bạn đến lớp muộn.
+Bill: May I come in, please?
+Ms Hoa: Yes, you can. Sit down, please.
+Bill: Thank you, Ms Hoa.
+Ms Hoa: Now close the door, please.
+? Bill xin phép làm gì?|Vào lớp|Ra ngoài|Nói|May I come in?
+? Cô bảo Bill đóng gì?|Cửa ra vào|Cửa sổ|Quyển sách|Close the door, please.
+W Viết ba câu lệnh lịch sự trong lớp.
+Stand up, please! Open your book, please! Don't talk!
+/ May I go out, please?|Em xin phép ra ngoài ạ?
+/ Close your book, please.|Em đóng sách lại nhé.
+J Nội quy lớp học|Nghĩ ba điều nên làm trong lớp.|Viết bằng tiếng Anh và vẽ minh hoạ.|Dán ở góc lớp hoặc góc học tập.
+@8
+D Kiểm tra cặp sách.
+Mai: I have a pen and a ruler.|Mình có bút mực và thước kẻ.
+Ben: I have a pencil case.|Mình có hộp bút.
+Mai: Is it big?|Nó to không?
+Ben: Yes. I have ten pencils in it!|Có. Mình có mười cây bút chì trong đó!
+? Ben có mấy cây bút chì?|10|9|8|Ten pencils.
+D Mượn đồ dùng.
+Linh: Do you have an eraser?|Bạn có cục tẩy không?
+Bill: Yes, I do. Here you are.|Có. Của bạn đây.
+Linh: Thank you. Do you have a ruler?|Cảm ơn. Bạn có thước kẻ không?
+Bill: No, I don't. Sorry!|Mình không có. Xin lỗi nhé!
+? Bill không có gì?|Thước kẻ|Cục tẩy|Bút chì|Do you have a ruler? – No, I don't.
+R My new school bag|Cặp mới của mình
+This is my new school bag. It's blue. I have five books and two notebooks in it.|Đây là cặp mới của mình. Nó màu xanh. Trong cặp có năm quyển sách và hai quyển vở.
+I have a pencil case, too. Do I have a ruler? No, I don't. My ruler is at school!|Mình có cả hộp bút. Mình có thước không? Không. Thước của mình ở trường!
+? How many books are in the bag?|Five|Two|Seven|Five books and two notebooks.
+? Where is the ruler?|At school|In the bag|In the pencil case|My ruler is at school!
+L Ở cửa hàng đồ dùng học tập.
+Lucy: Do you have a notebook?
+Man: Yes, I do. Here you are.
+Lucy: Thank you. Do you have an eraser?
+Man: No, I don't. But I have a red pen.
+? Cửa hàng có gì?|Vở và bút đỏ|Tẩy và thước|Hộp bút|Có notebook và a red pen.
+? Chú bán hàng không có gì?|Cục tẩy|Quyển vở|Bút đỏ|Do you have an eraser? – No, I don't.
+W Kể đồ dùng học tập của em.
+I have a school bag. I have a pen, a pencil and a ruler. I don't have an eraser.
+/ Do you have a pencil case?|Bạn có hộp bút không?
+/ I have an eraser.|Mình có một cục tẩy.
+J Bảng đồ dùng học tập|Kẻ bảng năm đồ dùng.|Hỏi ba bạn: Do you have a …?|Đánh dấu ✓ rồi báo cáo: Nam has a …
+@9
+D Tìm bút của mình.
+Ms Hoa: What colour is your pen?|Bút của em màu gì?
+Minh: It's black.|Màu đen ạ.
+Ms Hoa: Is it this one?|Có phải cây này không?
+Minh: Yes! Thank you, Ms Hoa.|Đúng rồi ạ! Em cảm ơn cô.
+? What colour is Minh's pen?|Black|Blue|Brown|It's black.
+D Xem đồ dùng của Lucy.
+Nam: What colour are they?|Chúng màu gì vậy?
+Lucy: They're orange. I like orange.|Màu cam. Mình thích màu cam.
+Nam: And your school bag?|Còn cặp của bạn?
+Lucy: It's orange, too!|Cũng màu cam luôn!
+? Lucy likes …|orange|yellow|green|I like orange.
+R My colours|Màu sắc của mình
+I'm Mary. I have many pencils. They're red, blue, green and yellow.|Mình là Mary. Mình có nhiều bút chì. Chúng màu đỏ, xanh dương, xanh lá và vàng.
+I like drawing. My house is white. The door is brown. The flowers are red. What colour is the sky? It's blue!|Mình thích vẽ. Ngôi nhà màu trắng. Cửa màu nâu. Hoa màu đỏ. Bầu trời màu gì? Màu xanh!
+? What colour is the door?|Brown|White|Red|The door is brown.
+? What colour are the flowers?|Red|Yellow|Blue|The flowers are red.
+L Đoán đồ vật trong hộp.
+Ben: What is it?
+Linh: It's a ruler.
+Ben: What colour is it?
+Linh: It's yellow. And I have two pens. They're green.
+? Thước kẻ màu gì?|Vàng|Xanh lá|Đỏ|It's yellow.
+? What colour are the pens?|Green|Yellow|White|They're green.
+W Tả màu đồ dùng của em.
+My school bag is blue. My pencils are yellow. My eraser is white.
+/ What colour is your ruler?|Thước của bạn màu gì?
+/ They are red and black.|Chúng màu đỏ và đen.
+J Bánh xe màu sắc|Cắt hình tròn, chia tám phần, tô tám màu.|Gắn kim quay ở giữa.|Quay và nói: It's … Tìm đồ vật cùng màu.
+@10
+D Giờ ra chơi.
+Mai: What do you do at break time?|Giờ ra chơi bạn làm gì?
+Bill: I play football.|Mình chơi bóng đá.
+Mai: Do you like it?|Bạn thích không?
+Bill: Yes! It's fun.|Có! Vui lắm.
+? Bill plays …|football|chess|volleyball|I play football.
+D Rủ bạn chơi cùng.
+Linh: I play badminton at break time. And you?|Giờ ra chơi mình chơi cầu lông. Còn bạn?
+Mary: I chat with my friends.|Mình trò chuyện với bạn.
+Linh: Let's play badminton today.|Hôm nay mình chơi cầu lông đi.
+Mary: Great! Let's go.|Tuyệt! Đi thôi.
+? Hôm nay hai bạn làm gì?|Chơi cầu lông|Chơi cờ|Đọc sách|Let's play badminton today.
+R Break time|Giờ ra chơi
+It's break time. The playground is very noisy. Nam and Ben play basketball. Lucy and Mai do word puzzles.|Đến giờ ra chơi. Sân trường rất ồn. Nam và Ben chơi bóng rổ. Lucy và Mai giải ô chữ.
+Minh plays chess with Mr Long. Mr Long is very good at chess. Oh, the bell! It's time for class.|Minh chơi cờ với thầy Long. Thầy Long chơi cờ rất giỏi. Ồ, chuông reo rồi! Đến giờ vào lớp.
+? Who plays chess with Minh?|Mr Long|Nam|Lucy|Minh plays chess with Mr Long.
+? What do Lucy and Mai do?|Word puzzles|Basketball|Chess|Lucy and Mai do word puzzles.
+L Khảo sát giờ ra chơi.
+Teacher: What do you do at break time, Nam?
+Nam: I play table tennis.
+Teacher: And you, Lucy?
+Lucy: I play volleyball with Mary.
+? Nam chơi môn gì?|Bóng bàn|Bóng chuyền|Bóng đá|I play table tennis.
+? Lucy plays with …|Mary|Nam|Mai|I play volleyball with Mary.
+W Kể giờ ra chơi của em.
+At break time, I play chess with Minh. I play football, too. I like break time.
+/ What do you do at break time?|Giờ ra chơi bạn làm gì?
+/ I play basketball with my friends.|Mình chơi bóng rổ với bạn.
+J Biểu đồ giờ ra chơi|Hỏi mười bạn: What do you do at break time?|Vẽ cột cho mỗi trò chơi.|Báo cáo trò chơi có nhiều bạn chơi.
+@11
+D Xem ảnh gia đình.
+Ben: Who's this?|Đây là ai vậy?
+Mai: It's my father.|Đó là bố mình.
+Ben: Who's that?|Kia là ai?
+Mai: It's my brother. He's funny.|Đó là anh mình. Anh ấy vui tính.
+? "That" là ai?|Anh của Mai|Bố của Mai|Mẹ của Mai|It's my brother.
+D Hỏi tuổi người thân.
+Lucy: How old is your sister?|Chị bạn mấy tuổi?
+Minh: She's thirteen years old.|Chị ấy mười ba tuổi.
+Lucy: And your brother?|Còn anh bạn?
+Minh: He's eighteen years old.|Anh ấy mười tám tuổi.
+? How old is Minh's sister?|Thirteen|Eighteen|Eleven|She's thirteen years old.
+R A family photo|Bức ảnh gia đình
+Look at this photo. This is my family. This is my father and that's my mother.|Nhìn bức ảnh này nhé. Đây là gia đình mình. Đây là bố và kia là mẹ mình.
+The girl is my sister, Hoa. She's twelve years old. The boy is me. I'm eight. And the cat is Tom. He's two!|Bạn gái là chị Hoa của mình. Chị mười hai tuổi. Bạn trai là mình. Mình tám tuổi. Còn con mèo là Tom. Nó hai tuổi!
+? How old is Hoa?|Twelve|Eight|Two|She's twelve years old.
+? Who is Tom?|The cat|The brother|The father|The cat is Tom.
+L Bill hỏi về ảnh của Linh.
+Bill: Who's that, Linh?
+Linh: It's my brother.
+Bill: How old is he?
+Linh: He's fifteen years old.
+? Người trong ảnh là ai?|Anh của Linh|Bố của Linh|Bạn của Linh|It's my brother.
+? How old is he?|Fifteen|Fourteen|Nineteen|He's fifteen years old.
+W Viết về gia đình em.
+This is my family. My father is Hung. My sister is Lan. She's eleven years old.
+/ Who's that? It's my mother.|Kia là ai? Là mẹ mình.
+/ How old is your brother?|Anh bạn mấy tuổi?
+J Album gia đình|Vẽ hoặc dán ảnh từng người.|Ghi: This is my … He's / She's … years old.|Mở album và kể cho bạn nghe.
+@12
+D Nói về nghề của bố mẹ.
+Mary: What's your father's job?|Bố bạn làm nghề gì?
+Nam: He's a driver.|Bố mình là tài xế.
+Mary: What's her job?|Còn mẹ bạn làm nghề gì?
+Nam: She's a nurse.|Mẹ mình là y tá.
+? Bố của Nam làm nghề gì?|Tài xế|Y tá|Đầu bếp|He's a driver.
+D Đoán nghề qua ảnh.
+Ben: Is she a teacher?|Cô ấy là giáo viên à?
+Mai: No, she isn't. She's a doctor.|Không. Cô ấy là bác sĩ.
+Ben: Is he a farmer?|Chú ấy là nông dân à?
+Mai: Yes, he is. He has many cows.|Đúng rồi. Chú ấy có nhiều bò.
+? Cô trong ảnh làm nghề gì?|Bác sĩ|Giáo viên|Ca sĩ|She's a doctor.
+R Uncle Tom's job|Nghề của chú Tom
+This is my uncle Tom. Is he a doctor? No, he isn't. He's a cook.|Đây là chú Tom của mình. Chú là bác sĩ à? Không. Chú là đầu bếp.
+He has a big white hat. His fish and rice are very good. My aunt is a singer. She sings and he cooks!|Chú có chiếc mũ trắng to. Món cá và cơm của chú rất ngon. Cô mình là ca sĩ. Cô hát, còn chú nấu ăn!
+? What's Uncle Tom's job?|He's a cook.|He's a doctor.|He's a singer.|He's a cook.
+? What colour is his hat?|White|Red|Black|A big white hat.
+L Nói về hai cô trong ảnh.
+Linh: What's her job, Bill?
+Bill: She's a singer.
+Linh: Is that your mother?
+Bill: Yes, it is. She's a worker.
+? Người đầu tiên làm nghề gì?|Ca sĩ|Y tá|Công nhân|She's a singer.
+? Bill's mother is a …|worker|singer|nurse|She's a worker.
+W Viết về nghề của người thân.
+My mother is a teacher. My father is a worker. I like their jobs.
+/ What's his job?|Chú ấy làm nghề gì?
+/ She is a doctor.|Cô ấy là bác sĩ.
+J Đoán nghề|Mỗi bạn chọn một nghề và diễn bằng động tác.|Cả nhóm hỏi: Is he / she a …?|Bạn diễn trả lời Yes hoặc No.
+@13
+D Ben đến nhà Mai.
+Ben: Where's the bathroom?|Phòng tắm ở đâu vậy?
+Mai: It's there, near the kitchen.|Ở kia, gần nhà bếp.
+Ben: Where's your mother?|Mẹ bạn đâu?
+Mai: She's in the living room.|Mẹ mình ở phòng khách.
+? Mẹ của Mai ở đâu?|Phòng khách|Nhà bếp|Phòng tắm|She's in the living room.
+D Tìm đồ trong nhà.
+Nam: Where are the chairs, Mum?|Ghế đâu rồi mẹ?
+Mum: They're in the kitchen.|Ghế ở trong bếp.
+Nam: And where's my book?|Còn sách của con đâu ạ?
+Mum: It's on the table.|Ở trên bàn.
+? Where are the chairs?|In the kitchen|On the table|In the bedroom|They're in the kitchen.
+R My house|Ngôi nhà của mình
+This is my house. This is the living room. The lamp is on the table. My father is here.|Đây là nhà mình. Đây là phòng khách. Cái đèn ở trên bàn. Bố mình ở đây.
+That's the kitchen. My mother is there. Where's my cat? It's on my bed in the bedroom. Oh, Tom!|Kia là nhà bếp. Mẹ mình ở đó. Con mèo đâu nhỉ? Nó ở trên giường mình trong phòng ngủ. Ôi, Tom!
+? Where is the lamp?|On the table|On the bed|In the kitchen|The lamp is on the table.
+? Where is the cat?|On the bed|On the chair|In the living room|It's on my bed.
+L Lucy tìm em trai.
+Lucy: Where's Bobby, Mum?
+Mum: He's in the bathroom.
+Lucy: And where are my pencils?
+Mum: They're on the chair.
+? Bobby ở đâu?|Phòng tắm|Phòng ngủ|Nhà bếp|He's in the bathroom.
+? Where are the pencils?|On the chair|On the table|In the bag|They're on the chair.
+W Tả ngôi nhà của em.
+This is my house. The living room is big. The table is in the kitchen. The lamp is in my bedroom.
+/ Where is the lamp?|Cái đèn ở đâu?
+/ The chairs are in the living room.|Mấy cái ghế ở phòng khách.
+J Mô hình ngôi nhà|Dùng hộp giấy làm bốn phòng.|Đặt bàn, ghế, giường, đèn bằng giấy.|Bạn hỏi Where's …? em chỉ và trả lời.
+@14
+D Kể về phòng ngủ.
+Linh: There's a big bed in my room.|Phòng mình có một cái giường to.
+Mary: Is there a desk?|Có bàn học không?
+Linh: Yes. There are two desks.|Có. Có hai cái bàn học.
+Mary: One for you and one for your sister!|Một cho bạn, một cho chị bạn!
+? Trong phòng có mấy bàn học?|2|1|3|There are two desks.
+D Căn phòng mới.
+Minh: Is your room new?|Phòng bạn mới à?
+Bill: Yes. The windows are big.|Ừ. Cửa sổ to lắm.
+Minh: And the door?|Còn cửa ra vào?
+Bill: The door is small and old.|Cửa ra vào nhỏ và cũ.
+? The door is …|small and old|big and new|big and old|The door is small and old.
+R My bedroom|Phòng ngủ của mình
+There is a bed, a desk and a chair in my bedroom. The bed is small but the desk is big.|Phòng ngủ của mình có một cái giường, một cái bàn học và một cái ghế. Giường nhỏ nhưng bàn học to.
+There are two windows. They are new. There are many books on my desk. I like my room.|Có hai cửa sổ. Chúng còn mới. Trên bàn có nhiều sách. Mình thích phòng của mình.
+? How many windows are there?|Two|One|Three|There are two windows.
+? The bed is …|small|big|old|The bed is small.
+L Mai tả phòng cho Ben.
+Ben: Is your bedroom big, Mai?
+Mai: No, it's small.
+Ben: How many chairs are there?
+Mai: There are three chairs. They're old.
+? Phòng của Mai thế nào?|Nhỏ|To|Mới|No, it's small.
+? Có mấy cái ghế?|3|2|4|There are three chairs.
+W Tả phòng ngủ của em.
+There is a bed in my bedroom. There are two chairs. The bed is new. The chairs are old.
+/ There are two windows in the room.|Trong phòng có hai cửa sổ.
+/ The desk is big.|Bàn học to.
+J Nhớ đồ vật|Nhìn tranh một căn phòng trong một phút.|Úp tranh xuống.|Viết lại: There is … There are …
+@15
+D Mời bạn ăn trưa.
+Mum: Would you like some rice, Ben?|Cháu ăn cơm nhé, Ben?
+Ben: Yes, please.|Vâng, cháu xin ạ.
+Mum: Would you like some meat?|Cháu ăn thịt không?
+Ben: No, thanks. I'd like some fish.|Dạ không, cảm ơn cô. Cháu muốn ăn cá ạ.
+? Ben không ăn món gì?|Thịt|Cơm|Cá|Meat – No, thanks.
+D Chọn đồ uống.
+Dad: What would you like to drink?|Con muốn uống gì?
+Lucy: I'd like some juice.|Con muốn uống nước ép.
+Dad: And you, Bobby?|Còn con, Bobby?
+Bobby: Some milk, please.|Cho con sữa ạ.
+? What would Lucy like to drink?|Juice|Milk|Water|I'd like some juice.
+R Lunch at my house|Bữa trưa nhà mình
+It's lunch time. There's rice, fish and chicken on the dining table. There are some beans, too.|Đến giờ ăn trưa. Trên bàn ăn có cơm, cá và gà. Có cả đậu nữa.
+"Would you like some beans?" says my mother. "Yes, please," I say. Beans are healthy. My brother says, "I'd like some cake!"|"Con ăn đậu không?" mẹ hỏi. "Có ạ," mình nói. Đậu tốt cho sức khoẻ. Em trai mình nói: "Con muốn ăn bánh!"
+? What is healthy?|Beans|Cake|Juice|Beans are healthy.
+? What would the brother like?|Cake|Fish|Rice|I'd like some cake!
+L Ở quán ăn.
+Waiter: What would you like to eat?
+Minh: I'd like some bread and an egg, please.
+Waiter: Would you like some milk?
+Minh: No, thanks. I'd like some water.
+? Minh muốn ăn gì?|Bánh mì và trứng|Cơm và cá|Thịt và trứng|Some bread and an egg.
+? What would Minh like to drink?|Water|Milk|Juice|I'd like some water.
+W Viết lời gọi món.
+I'd like some rice and some fish. I'd like some juice, please.
+/ Would you like some bread?|Bạn ăn bánh mì nhé?
+/ What would you like to drink?|Bạn muốn uống gì?
+J Thực đơn của lớp|Vẽ thực đơn có đồ ăn và đồ uống.|Một bạn làm phục vụ, hỏi: What would you like …?|Khách gọi món: I'd like some …
+@16
+D Hỏi về thú cưng.
+Nam: Do you have any pets?|Bạn có nuôi thú cưng không?
+Mary: Yes, I do. I have a parrot.|Có. Mình có một con vẹt.
+Nam: Do you have any dogs?|Bạn có nuôi chó không?
+Mary: No, I don't.|Mình không.
+? Mary nuôi con gì?|🦜|🐶|🐱|I have a parrot.
+D Đếm cá vàng.
+Bill: How many goldfish do you have?|Bạn có mấy con cá vàng?
+Linh: I have six goldfish.|Mình có sáu con.
+Bill: How many cats do you have?|Bạn có mấy con mèo?
+Linh: One. She looks at the fish all day!|Một con. Nó ngắm cá suốt ngày!
+? How many goldfish does Linh have?|Six|One|Five|I have six goldfish.
+R Minh's pets|Thú cưng của Minh
+I'm Minh. I have three pets: a dog and two rabbits. The dog is Lucky. He's brown and very big.|Mình là Minh. Mình có ba thú cưng: một chú chó và hai chú thỏ. Chú chó tên là Lucky. Nó màu nâu và rất to.
+The rabbits are white. They like carrots. Do I have any birds? No, I don't. But there are many birds in our garden.|Hai chú thỏ màu trắng. Chúng thích cà rốt. Mình có chim không? Không. Nhưng trong vườn nhà mình có nhiều chim.
+? How many rabbits does Minh have?|Two|Three|One|A dog and two rabbits.
+? What colour is Lucky?|Brown|White|Black|He's brown.
+L Lucy hỏi Ben về thú cưng.
+Lucy: Do you have any cats, Ben?
+Ben: Yes, I do.
+Lucy: How many cats do you have?
+Ben: Four. And I have a bird, too.
+? Ben có mấy con mèo?|4|3|1|Four.
+? Ben còn có con gì?|🐦|🐶|🐰|I have a bird, too.
+W Viết về thú cưng.
+I have a dog and two cats. My dog is black. My cats are white. I like my pets.
+/ How many rabbits do you have?|Bạn có mấy con thỏ?
+/ Do you have any pets?|Bạn có thú cưng nào không?
+J Hội thú cưng|Vẽ thú cưng em có hoặc muốn có.|Hỏi bạn: Do you have any …? How many …?|Viết kết quả thành ba câu.
+@17
+D Phòng đồ chơi.
+Mai: He has a train.|Bạn ấy có một đoàn tàu.
+Lucy: Wow! It's long.|Ồ! Nó dài thật.
+Mai: She has a teddy bear.|Bạn ấy có gấu bông.
+Lucy: It's cute!|Dễ thương quá!
+? Bạn trai có đồ chơi gì?|🚂|🧸|🪁|He has a train.
+D Hai anh em có nhiều đồ chơi.
+Nam: They have a ship and two planes.|Các bạn ấy có một con tàu thuỷ và hai máy bay.
+Linh: Do they have any kites?|Các bạn ấy có diều không?
+Nam: Yes, they have five kites!|Có, tận năm con diều!
+Linh: Let's play with them.|Mình ra chơi với các bạn đi.
+? How many kites do they have?|Five|Two|One|They have five kites!
+R A toy box|Hộp đồ chơi
+Tony and Peter are brothers. They have a big toy box. Tony has a red truck and a bus.|Tony và Peter là anh em. Hai bạn có một hộp đồ chơi to. Tony có xe tải đỏ và xe buýt.
+Peter has a plane and a ship. They have a game, too. Every day, they play and then put the toys in the box.|Peter có máy bay và tàu thuỷ. Hai bạn còn có một trò chơi. Ngày nào các bạn cũng chơi rồi cất đồ vào hộp.
+? What does Tony have?|A truck and a bus|A plane and a ship|A kite and a doll|Tony has a red truck and a bus.
+? Where do they put the toys?|In the box|On the bed|On the desk|Put the toys in the box.
+L Nói về đồ chơi của bạn bè.
+Bill: Mary has a new doll.
+Minh: And Nam has a car.
+Bill: What do Linh and Lucy have?
+Minh: They have three teddy bears.
+? Mary có đồ chơi gì?|Búp bê|Ô tô|Gấu bông|Mary has a new doll.
+? How many teddy bears do they have?|Three|Two|Four|They have three teddy bears.
+W Viết về đồ chơi.
+I have a kite. My brother has a train. My friends have two planes.
+/ She has a teddy bear.|Bạn ấy có gấu bông.
+/ They have a big ship.|Các bạn ấy có tàu thuỷ to.
+J Góc đồ chơi|Mang đồ chơi hoặc tranh đồ chơi đến lớp.|Xếp theo nhóm: xe, thú bông, trò chơi.|Giới thiệu: He has … She has … They have …
+@18
+D Gọi điện hỏi thăm.
+Ben: Hi, Mai. What are you doing?|Chào Mai. Bạn đang làm gì thế?
+Mai: I'm reading.|Mình đang đọc sách.
+Ben: Is it a good book?|Sách hay không?
+Mai: Yes. It's about dogs.|Hay. Sách kể về các chú chó.
+? What is Mai doing?|Reading|Writing|Singing|I'm reading.
+D Tìm bạn trong nhà.
+Linh: What's Nam doing?|Nam đang làm gì vậy?
+Mum: He's writing in his room.|Bạn ấy đang viết bài trong phòng.
+Linh: What's Mary doing?|Còn Mary?
+Mum: She's singing. Listen!|Bạn ấy đang hát. Nghe này!
+? Ai đang hát?|Mary|Nam|Linh|She's singing.
+R Sunday morning|Sáng Chủ nhật
+It's Sunday morning. My family is at home. My father is cooking. He's making a cake.|Sáng Chủ nhật, cả nhà mình ở nhà. Bố mình đang nấu ăn. Bố đang làm bánh.
+My mother is listening to music and dancing. My sister is drawing a cat. And me? I'm writing to you!|Mẹ mình đang nghe nhạc và nhảy. Chị mình đang vẽ con mèo. Còn mình? Mình đang viết cho bạn đây!
+? What is the father doing?|Cooking|Dancing|Drawing|My father is cooking.
+? What is the sister drawing?|A cat|A cake|A dog|My sister is drawing a cat.
+L Ở câu lạc bộ cuối tuần.
+Teacher: What are you doing, Bill?
+Bill: I'm drawing a plane.
+Teacher: What's Lucy doing?
+Bill: She's dancing.
+? Bill đang vẽ gì?|Máy bay|Con tàu|Con mèo|I'm drawing a plane.
+? What's Lucy doing?|She's dancing.|She's singing.|She's reading.|She's dancing.
+W Viết người thân đang làm gì.
+I am writing. My mother is reading. My brother is playing with his toys.
+/ What are you doing?|Bạn đang làm gì?
+/ He is singing a song.|Bạn ấy đang hát.
+J Diễn và đoán|Bốc một thẻ hành động.|Diễn không lời.|Cả nhóm hỏi What are you doing? rồi đoán.
+@19
+D Trong công viên.
+Mary: What are they doing?|Các bạn ấy đang làm gì thế?
+Nam: They're skating.|Các bạn đang trượt pa-tanh.
+Mary: And Bill?|Còn Bill?
+Nam: He's cycling.|Bạn ấy đang đạp xe.
+? Bill is …|cycling|skating|running|He's cycling.
+D Ngày trời nắng.
+Lucy: What's Linh doing?|Linh đang làm gì vậy?
+Minh: She's skipping.|Bạn ấy đang nhảy dây.
+Lucy: What are your parents doing?|Bố mẹ bạn đang làm gì?
+Minh: They're walking near the lake.|Bố mẹ mình đang đi dạo gần hồ.
+? Bố mẹ Minh đang làm gì?|Đi dạo|Chạy bộ|Đạp xe|They're walking.
+R In the park|Trong công viên
+Today my class is in the park. The sun is out and we are happy.|Hôm nay lớp mình ở công viên. Trời nắng và chúng mình rất vui.
+Ben and Nam are running. Lucy is flying a kite. Two girls are skipping. Ms Hoa is painting under a big tree. She's painting us!|Ben và Nam đang chạy. Lucy đang thả diều. Hai bạn gái đang nhảy dây. Cô Hoa đang vẽ dưới gốc cây to. Cô đang vẽ chúng mình!
+? What is Lucy doing?|Flying a kite|Skipping|Running|Lucy is flying a kite.
+? Where is Ms Hoa?|Under a tree|Near a lake|In the classroom|Under a big tree.
+L Nhìn qua cửa sổ.
+Mai: Look! What's Ben doing?
+Linh: He's running with his dog.
+Mai: And what are Mary and Bill doing?
+Linh: They're flying kites.
+? Ben đang chạy cùng ai?|Con chó|Bạn Bill|Bố|He's running with his dog.
+? Mary and Bill are …|flying kites|cycling|skating|They're flying kites.
+W Tả cảnh công viên.
+We are in the park. Nam is cycling. Mai and Lucy are skipping. I am flying a kite.
+/ What are they doing?|Các bạn ấy đang làm gì?
+/ She is walking in the park.|Cô ấy đang đi dạo trong công viên.
+J Tranh công viên|Cả nhóm vẽ một công viên lớn.|Mỗi bạn vẽ một người đang hoạt động.|Kể: He's … She's … They're …
+@20
+D Tham quan sở thú.
+Ben: What can you see, Mai?|Bạn thấy gì, Mai?
+Mai: I can see an elephant.|Mình thấy một con voi.
+Ben: Wow, it's big! I can see a peacock.|Ồ, to thật! Mình thấy một con công.
+Mai: Where? Oh, it's beautiful!|Đâu? Ồ, nó đẹp quá!
+? Ben thấy con gì?|🦚|🐘|🐯|I can see a peacock.
+D Đàn khỉ nghịch ngợm.
+Lucy: What's the monkey doing?|Con khỉ đang làm gì vậy?
+Nam: It's swinging.|Nó đang đu.
+Lucy: What's that monkey doing?|Còn con khỉ kia?
+Nam: It's counting bananas!|Nó đang đếm chuối!
+? What is the monkey counting?|Bananas|Apples|Birds|It's counting bananas!
+R A day at the zoo|Một ngày ở sở thú
+We are at the zoo with Mr Long. I can see many animals. The tiger is sleeping. The horse is running.|Chúng mình ở sở thú với thầy Long. Mình thấy nhiều con vật. Hổ đang ngủ. Ngựa đang chạy.
+One monkey is climbing a tree. It has a hat. Oh no! It's Mr Long's hat!|Một con khỉ đang trèo cây. Nó có một chiếc mũ. Ôi không! Đó là mũ của thầy Long!
+? What is the tiger doing?|Sleeping|Running|Climbing|The tiger is sleeping.
+? What does the monkey have?|Mr Long's hat|A banana|A book|It's Mr Long's hat!
+L Linh gọi điện từ sở thú.
+Bill: Where are you, Linh?
+Linh: I'm at the zoo. I can see a parrot.
+Bill: What's it doing?
+Linh: It's dancing!
+? Linh nhìn thấy con gì?|Con vẹt|Con công|Con khỉ|I can see a parrot.
+? What is it doing?|Dancing|Singing|Swinging|It's dancing!
+W Viết về chuyến đi sở thú.
+I am at the zoo. I can see a tiger and an elephant. The elephant is dancing.
+/ What can you see?|Bạn nhìn thấy gì?
+/ The monkey is climbing a tree.|Con khỉ đang trèo cây.
+J Sở thú bằng giấy|Mỗi bạn vẽ một con vật đang hoạt động.|Dán lên tờ giấy lớn thành sở thú.|Hỏi đáp: What can you see? What's it doing?

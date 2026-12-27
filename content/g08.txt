@@ -295,7 +295,7 @@ video conference|n|hội nghị trực tuyến|💻|The teachers are having a vi
 ? I read the news ___ the Internet every day.|on|in|at|by|on the Internet.
 ? We can't talk to them because of the language ___.|barrier|translation|conference|emoji|language barrier = rào cản ngôn ngữ.
 @ 11|Science and technology|Khoa học và công nghệ|tech|🔬 🤖 🧑‍🔬
-~ Trọng âm từ tận cùng -ion và -ity: nhấn vào âm tiết ngay trước đó (inVENtion, soLUtion, aBIlity, elecTRIcity)
+~ Trọng âm câu: nhấn vào danh từ, động từ, tính từ, trạng từ và từ phủ định. We WON'T have a ROBOT TEAcher NEXT YEAR.
 application|n|ứng dụng|📲|This application helps us learn English.|Ứng dụng này giúp chúng ta học tiếng Anh.
 attendance|n|sự có mặt, chuyên cần|✅|The machine checks students' attendance.|Chiếc máy điểm danh học sinh.
 biometric|a|thuộc sinh trắc học|👆|Biometric technology uses fingerprints.|Công nghệ sinh trắc học dùng dấu vân tay.
@@ -324,7 +324,7 @@ robot teacher|n|rô-bốt giáo viên|🤖|Will robot teachers replace human tea
 ? Minh said that he ___ a new app at that moment.|was using|is using|uses|will use|is using → was using.
 ? Alexander Graham Bell ___ the telephone.|invented|discovered|experimented|complained|Phát minh ra: invent.
 @ 12|Life on other planets|Sự sống trên hành tinh khác|space|🪐 👽 🚀
-~ Ngữ điệu câu gợi ý: Let's … / Shall we …? đi xuống hoặc lên rồi xuống ở từ nhấn
+~ Ngữ điệu khi liệt kê: các mục đầu lên giọng ↗, mục cuối xuống giọng ↘. food ↗, water ↗ and clothes ↘
 alien|n|người ngoài hành tinh|👽|Do you believe in aliens?|Bạn có tin có người ngoài hành tinh không?
 crater|n|miệng hố (trên hành tinh)|🌑|There are many craters on the Moon.|Có nhiều hố lõm trên Mặt Trăng.
 creature|n|sinh vật|🐙|Strange creatures may live on other planets.|Sinh vật lạ có thể sống trên hành tinh khác.

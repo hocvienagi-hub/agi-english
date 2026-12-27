@@ -18,9 +18,12 @@ def items(g):
     for u in U:
         for i,w in enumerate(u['w']):
             t=w['en']; t=SPOKEN.get(t.lower(),t) if t in('Mr','Ms','TV','IT','PE','CV','UFO','DIY') else clean(t)
+            if t=='live' and w['pos'][0] in 'ar': t='Live'
             out.append((f'w{u["n"]}.{i}',t+('.' if t[-1] not in '.?!' else ''),'bf_emma',sp-.04))
             v='bf_emma' if i%2==0 else 'bm_george'
             out.append((f'x{u["n"]}.{i}',clean(w['ex']),v,sp))
+        for a,x in enumerate(phon(u['ph'],g,u['n'])):
+            for b,(_,t) in enumerate(x['w']): out.append((f'h{u["n"]}.{a}.{b}',t+('' if t[-1] in '.?!' else '.'),'bm_george' if a%2 else 'bf_emma',sp-.06))
         for a,gr in enumerate(u['gr']):
             for b,e in enumerate(gr['ex']): out.append((f'g{u["n"]}.{a}.{b}',clean(e[0]),'bm_george' if b%2 else 'bf_emma',sp))
     return out,[(f'p.{k}',p['x'],'bf_emma' if k[0]=='g' else 'bm_george',sp) for k,p in P.items()]
@@ -37,7 +40,11 @@ def extra():
     for i,t in enumerate(ns['TENSES']):
         for j,e in enumerate(t['ex']): out.append((f't{i}.{j}',e[0],'bf_emma',.95))
     return out
-def path(t,v,s): return f"{CACHE}/{hashlib.md5(f'{t}|{v}|{s:.2f}'.encode()).hexdigest()}.mp3"
+import json
+try: AM=json.load(open(f'{ROOT}/tools/am.json',encoding='utf8')) # cách đọc đã sửa, xem am.py
+except FileNotFoundError: AM={}
+def path(t,v,s): return f"{CACHE}/{hashlib.md5((f'{t}|{v}|{s:.2f}'+('|'+AM[t] if t in AM else '')).encode()).hexdigest()}.mp3"
+def create(K,t,v,s): return K.create(AM[t],voice=v,speed=s,lang='en-gb',is_phonemes=True) if t in AM else K.create(t,voice=v,speed=s,lang='en-gb')
 if __name__=='__main__':
     import numpy as np, onnxruntime as ort
     k,n=int(sys.argv[1]),int(sys.argv[2])
@@ -56,7 +63,7 @@ if __name__=='__main__':
     L=L[k::n]
     for i,(t,v,s,p) in enumerate(L):
         if os.path.exists(p): continue
-        try: a,sr=K.create(t,voice=v,speed=s,lang='en-gb')
+        try: a,sr=create(K,t,v,s)
         except Exception as e: print('ERR',t[:60],e,flush=True);continue
         r=np.sqrt(np.mean(a[np.abs(a)>.01]**2)) if (np.abs(a)>.01).any() else .1; a=a*min(.13/r,.92/max(1e-3,np.abs(a).max()))
         a=np.concatenate([np.zeros(int(sr*.05),dtype=np.float32),a,np.zeros(int(sr*.12),dtype=np.float32)])

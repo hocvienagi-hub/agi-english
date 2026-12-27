@@ -128,7 +128,7 @@ various|a|đa dạng|🎨|There are various ways to help.|Có nhiều cách đ�
 ? She is a ___ driver. She never pays attention to the road.|careless|careful|caring|carefully|careless = bất cẩn.
 ? Students are involved ___ many volunteer activities.|in|on|at|for|involved in.
 @ 5|Inventions|Phát minh|tech|💡 🖨️ 🤖
-~ Trọng âm từ ba âm tiết: DIgital, VAluable nhấn âm 1; imAgine, comPUter, disCOver nhấn âm 2
+~ Trọng âm danh từ ba âm tiết: nhấn âm 1 (Internet, HOliday, CAmera), nhấn âm 2 (comPUter, inVENtion), một số nhấn âm 3 (engiNEER)
 apply|v|áp dụng|🛠️|AI is applied in many fields.|AI được áp dụng trong nhiều lĩnh vực.
 artificial intelligence|n|trí tuệ nhân tạo|🤖|Artificial intelligence can recognise faces.|Trí tuệ nhân tạo có thể nhận diện khuôn mặt.
 button|n|nút bấm|🔘|Press this button to start the machine.|Nhấn nút này để khởi động máy.
@@ -161,7 +161,7 @@ valuable|a|có giá trị|💎|The computer is a valuable invention.|Máy tính 
 ? I turned on the computer ___ my email.|to check|checking|check|for check|to V chỉ mục đích.
 ? Programs used by a computer are called ___.|software|hardware|button|laboratory|software = phần mềm.
 @ 6|Gender equality|Bình đẳng giới|city|⚖️ 👩‍✈️ 👨‍🍳
-~ Trọng âm danh từ ba âm tiết: COMpany, SURgery, VIolence nhấn âm 1; emPLOYment, enGAGEment nhấn âm 2
+~ Trọng âm tính từ và động từ ba âm tiết: nhấn âm 1 (DIfficult, POPular, CElebrate), nhấn âm 2 (imPORtant, eLECtric, conSIder)
 cosmonaut|n|phi hành gia (Nga)|👩‍🚀|Valentina Tereshkova was the first female cosmonaut.|Valentina Tereshkova là nữ phi hành gia đầu tiên.
 discrimination|n|sự phân biệt đối xử|🚫|We must end gender discrimination.|Chúng ta phải chấm dứt phân biệt giới tính.
 domestic violence|n|bạo lực gia đình|🆘|Victims of domestic violence need support.|Nạn nhân bạo lực gia đình cần được hỗ trợ.
